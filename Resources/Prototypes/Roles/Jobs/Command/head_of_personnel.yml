@@ -68,6 +68,8 @@
   - Cargo
   - Atmospherics
   - Medical
+  - GenpopEnter
+  - GenpopLeave
   special:
   # Dusk Change Start - Mindshield Tweaks
   # - !type:AddImplantSpecial
