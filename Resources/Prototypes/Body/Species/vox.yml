@@ -276,6 +276,7 @@
   - type: FootprintOwner
     footprint: lizardFootprint
   # End Dusk Change
+  - type: Wagging
 
 - type: entity
   parent: OrganBaseOrganic
