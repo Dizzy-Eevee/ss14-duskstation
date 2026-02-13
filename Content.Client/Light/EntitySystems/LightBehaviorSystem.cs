@@ -36,6 +36,7 @@ public sealed class LightBehaviorSystem : EntitySystem
             container.LightBehaviour.UpdatePlaybackValues(container.Animation);
             _player.Play(uid, container.Animation, container.FullKey);
         }
+        else
         {
             StopLightBehaviour((uid, component), container.LightBehaviour.ID);
         }
