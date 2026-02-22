@@ -595,6 +595,8 @@
   - GroupTankHarness
   - HeadsetsService # Dusk Change - Headsets
   - ReporterJumpsuit
+  - ReporterHead
+  - ReporterOuterClothing
   - CommonBackpack
   - Glasses
   - Survival
