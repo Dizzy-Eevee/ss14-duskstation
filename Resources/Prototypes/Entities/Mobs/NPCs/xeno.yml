@@ -78,12 +78,9 @@
      collection: AlienClaw
     animation: WeaponArcBite
     damage:
-      groups:
-        Brute: 6
-      # Start Dusk Change: Add structural damage
       types:
-        Structural: 20
-      # End Dusk Change
+        Piercing: 6
+        Structural: 20 # Dusk Change: Add structural damage
   - type: DamageStateVisuals
     states:
       Alive:
@@ -188,12 +185,9 @@
       40: 0.7
   - type: MeleeWeapon
     damage:
-      groups:
-        Brute: 6
-      # Start Dusk Change: Add structural damage
       types:
-        Structural: 5
-      # End Dusk Change
+        Slash: 6
+        Structural: 5 # Dusk Change: Add structural damage
   - type: MovementSpeedModifier
     baseSprintSpeed: 4
   - type: Fixtures
@@ -230,12 +224,9 @@
   - type: MovementSpeedModifier
   - type: MeleeWeapon
     damage:
-     groups:
-       Brute: 12
-     # Start Dusk Change: Add structural damage
-     types:
-       Structural: 30
-     # End Dusk Change
+      types:
+        Slash: 12
+       Structural: 30 # Dusk Change: Add structural damage
   - type: Fixtures
     fixtures:
       fix1:
@@ -280,12 +271,9 @@
     baseSprintSpeed: 4
   - type: MeleeWeapon
     damage:
-     groups:
-       Brute: 10
-     # Start Dusk Change: Add structural damage
-     types:
-       Structural: 30
-     # End Dusk Change
+      types:
+        Slash: 10
+       Structural: 30 # Dusk Change: Add structural damage
   - type: SlowOnDamage
     speedModifierThresholds:
       50: 0.7
@@ -317,12 +305,9 @@
     baseSprintSpeed: 6.0
   - type: MeleeWeapon
     damage:
-     groups:
-       Brute: 5
-     # Start Dusk Change: Add structural damage
-     types:
-       Structural: 20
-     # End Dusk Change
+      types:
+        Slash: 5
+       Structural: 20 # Dusk Change: Add structural damage
   - type: Fixtures
     fixtures:
       fix1:
@@ -543,8 +528,8 @@
      collection: AlienClaw
     animation: WeaponArcBite
     damage:
-     groups:
-       Brute: 5
+      types:
+        Slash: 5
   - type: DamageStateVisuals
     states:
       Alive:

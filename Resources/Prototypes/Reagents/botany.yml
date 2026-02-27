@@ -268,7 +268,7 @@
           type: [ Thaven ]
           inverted: true
 #End Dusk Change - Imp - Allows Thaven to breathe any gas
-      - !type:HealthChange
+      - !type:EvenHealthChange
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Rat ]
@@ -277,11 +277,9 @@
           min: 1
         ignoreResistances: true
         damage:
-          groups:
-            Brute: -2.5
-            Burn: -2.5
-          types:
-            Bloodloss: -5
+          Brute: -2.5
+          Burn: -2.5
+          Airloss: -5
       - !type:ModifyBloodLevel
         amount: 1
         conditions:
