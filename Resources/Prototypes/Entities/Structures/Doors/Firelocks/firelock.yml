@@ -110,6 +110,10 @@
       fuel: 5
       time: 3
     - type: Firelock
+    # Start Dusk Change: Forky firelock overhaul
+    - type: DoorBolt # Funky change
+    - type: FirelockBoltControl # Funky change
+    # End Dusk Change
     - type: Appearance
     - type: WiresVisuals
     - type: WiresPanel
@@ -117,6 +121,10 @@
       interfaces:
         enum.WiresUiKey.Key:
           type: WiresBoundUserInterface
+        # Start Dusk Change: Forky firelock overhaul
+        enum.FirelockOverrideUiKey.Key: # Funky change
+          type: FirelockOverrideBoundUserInterface # Funky change
+        # End Dusk Change
     - type: Physics
       canCollide: false
     - type: Airtight
