@@ -185,6 +185,9 @@
     sound:
       collection: sparks
   # End Dusk Change
+  - type: Tag
+    tags:
+      - Windoor # Dusk Change: Paradise Content - Tag used by access helpers to help them tell between a windoor and airlock
 
 - type: entity
   id: BaseSecureWindoor
