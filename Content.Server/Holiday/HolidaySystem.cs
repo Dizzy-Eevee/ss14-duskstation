@@ -8,7 +8,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.Holiday
 {
-    public sealed class HolidaySystem : EntitySystem
+    public sealed partial class HolidaySystem : SharedHolidaySystem
     {
         [Dependency] private readonly IConfigurationManager _configManager = default!;
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
@@ -72,7 +72,7 @@ namespace Content.Server.Holiday
             return _currentHolidays;
         }
 
-        public bool IsCurrentlyHoliday(string holiday)
+        public override bool IsCurrentlyHoliday(ProtoId<HolidayPrototype>? holiday)
         {
             if (!_prototypeManager.TryIndex(holiday, out HolidayPrototype? prototype))
                 return false;
