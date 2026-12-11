@@ -1,0 +1,25 @@
+- type: entity
+  name: library scanner thing
+  parent: BaseItem
+  id: HandheldLibraryDatabaseScanner
+  description: awawa
+  components:
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Items/multitool_drop.ogg
+  - type: Sprite
+    sprite: _Harmony/Objects/Tools/multitool.rsi
+    layers:
+    - state: icon
+    - state: green-unlit
+      shader: unshaded
+  - type: Item
+    size: Small
+  - type: Clothing
+    sprite: _Harmony/Objects/Tools/multitool.rsi # Harmony texture replacement
+    quickEquip: false
+    slots:
+    - Belt
+  - type: LibraryDatabaseScanner
+  - type: UseDelay
+    delay: 1

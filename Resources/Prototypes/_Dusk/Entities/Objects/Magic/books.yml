@@ -21,6 +21,7 @@
       delay: 1
     - type: Tag
       tags:
+      - Book
       - Spellbook
 
 # On-use

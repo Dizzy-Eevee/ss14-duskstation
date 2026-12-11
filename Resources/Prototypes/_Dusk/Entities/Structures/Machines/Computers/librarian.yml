@@ -1,0 +1,18 @@
+- type: entity
+  parent: BaseComputer
+  id: ComputerLibraryDatabase
+  name: library database computer
+  components:
+  - type: LibraryDatabaseScanner
+  - type: UseDelay
+    delay: 1
+  
+- type: entity
+  parent: [ BaseStructureComputerTabletop, BaseComputer ]
+  id: ComputerTabletopLibraryDatabase
+  name: library database computer
+  suffix: Tabletop
+  components:
+  - type: LibraryDatabaseScanner
+  - type: UseDelay
+    delay: 1

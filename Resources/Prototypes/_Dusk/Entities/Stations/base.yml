@@ -1,0 +1,5 @@
+- type: entity
+  id: BaseStationLibraryDatabase
+  abstract: true
+  components:
+    - type: LibraryDatabase
