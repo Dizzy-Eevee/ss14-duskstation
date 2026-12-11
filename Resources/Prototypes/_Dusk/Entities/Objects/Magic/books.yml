@@ -98,7 +98,21 @@
   id: DuskCatPolymorphSpellbook
   name: cat polymorph spellbook
   description: Transforms you into a cat.
-  components:   
+  components:  
+    - type: Sprite
+      layers: 
+      - state: paper
+      - state: cover_strong
+        color: "#285182"
+      - state: decor_middle
+        color: maroon
+      - state: decor_wingette_circle
+        color: gold
+      - state: detail_rivets
+        color: gold
+      - state: icon_shittylittlecat
+        sprite: &duskBookRsi _Dusk/Objects/Misc/books.rsi
+        color: black
     - type: SpellOnUse
       event: !type:PolymorphActionEvent
         protoId: LibrarianCat
@@ -109,6 +123,20 @@
   name: cancer mouse polymorph spellbook
   description: Transforms you into a cancerous mouse. While moving, you will leave a constant trail of glowing radium footprints.
   components:   
+    - type: Sprite
+      layers:
+      - state: paper
+      - state: cover_old
+        color: seagreen
+      - state: decor_wingette_circle
+        color: gold
+      - state: detail_rivets
+        color: gold
+      - state: overlay_dirt
+      - state: icon_mouse
+        sprite: *duskBookRsi
+        color: limegreen
+        shader: unshaded #radioactive
     - type: SpellOnUse
       event: !type:PolymorphActionEvent
         protoId: LibrarianMouseCancer
@@ -120,6 +148,21 @@
   name: sharkminnow polymorph spellbook
   description: Transforms you into a sharkminnow.
   components:   
+    - type: Sprite
+      layers:
+      - state: paper
+      - state: cover_old
+        color: white
+      - state: decor_wingette_circle
+        color: gold
+      - state: detail_rivets
+        color: gold
+      - state: detail_bookmark
+        color: red
+      - state: icon_fish
+        sprite: *duskBookRsi
+        color: "#911200"
+      - state: overlay_blood
     - type: SpellOnUse
       event: !type:PolymorphActionEvent
         protoId: LibrarianShark
@@ -290,6 +333,23 @@
   name: cluwne curse spellbook
   description: Curses the target with a fate worse than death. Has a fairly long range, but requires that the target remain within that range for its entire lengthy cast period.
   components:
+    - type: Sprite
+      layers: 
+      - state: paper
+      - state: cover_old
+        color: darkgreen
+      - state: decor_wingette_flat
+        color: white
+      - state: decor_wingette_circle
+        color: gold
+      - state: detail_rivets
+        color: gold
+      - state: overlay_dirt
+        color: "#ffffff77"
+      - state: icon_banana
+        sprite: *duskBookRsi
+        color: "#1C8F4D"
+        shader: unshaded
     - type: SpellOnTouch
       event: !type:ChangeComponentsSpellEvent
         toAdd:
