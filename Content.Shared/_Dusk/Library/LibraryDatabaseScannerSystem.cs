@@ -1,6 +1,4 @@
-using Content.Shared.DeviceLinking.Systems;
 using Content.Shared.Interaction;
-using Content.Shared.Interaction.Events;
 using Content.Shared.Popups;
 using Content.Shared.Station;
 using Content.Shared.Tag;
@@ -9,7 +7,6 @@ using Robust.Shared.Audio.Systems;
 using Robust.Shared.Network;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
-using Robust.Shared.Timing;
 
 namespace Content.Shared._Dusk.Library;
 
@@ -20,7 +17,6 @@ public sealed partial class LibraryDatabaseScannerSystem : EntitySystem
     [Dependency] private SharedPopupSystem _popup = default!;
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private SharedStationSystem _station = default!;
-    [Dependency] private IGameTiming _timing = default!;
     [Dependency] private TagSystem _tag = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
     private ProtoId<TagPrototype> _bookTag = "Book";
@@ -35,9 +31,8 @@ public sealed partial class LibraryDatabaseScannerSystem : EntitySystem
     private void OnMapInit(Entity<LibraryDatabaseScannerComponent> ent, ref MapInitEvent args)
     {
         var station = _station.GetOwningStation(ent.Owner);
-        if (station == null || !TryComp<LibraryDatabaseComponent>(station, out var database))
-            return;
-        ent.Comp.LinkedDatabase = database;
+        if (station != null && !TryComp<LibraryDatabaseComponent>(station, out var database))
+            ent.Comp.LinkedDatabase = database;
     }
 
     private void OnAfterIteract(Entity<LibraryDatabaseScannerComponent> ent, ref AfterInteractEvent args)
@@ -106,6 +101,9 @@ public sealed partial class LibraryDatabaseScannerSystem : EntitySystem
                 ID = id,
                 Name = metadata != null ? metadata.EntityName : "Invalid"
             };
+
+            data.Entry = entry;
+            data.Database = ent.Comp.LinkedDatabase;
 
             ent.Comp.LinkedDatabase.Entries.Add(entry);
         }
