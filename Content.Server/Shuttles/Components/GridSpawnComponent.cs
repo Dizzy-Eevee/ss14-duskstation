@@ -1,8 +1,10 @@
 using Content.Server.Shuttles.Systems;
 using Content.Shared.Dataset;
 using Content.Shared.Procedural;
+using NetCord;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
+using System.Xml.Linq;
 
 namespace Content.Server.Shuttles.Components;
 
@@ -104,7 +106,7 @@ public sealed partial class DungeonSpawnGroup : IGridSpawnGroup
 
     // Start Dusk Change: Allow better grid name customization
     /// <inheritdoc />
-    public LocId NameFormat { get; }
+    public LocId NameFormat { get; } = "grid-name-format-default";
     // End Dusk Change
 }
 
@@ -128,7 +130,7 @@ public sealed partial class GridSpawnGroup : IGridSpawnGroup
 
     // Start Dusk Change: Allow better grid name customization
     /// <inheritdoc />
-    public LocId NameFormat { get; }
+    public LocId NameFormat { get; } = "grid-name-format-default";
     // End Dusk Change
 }
 
