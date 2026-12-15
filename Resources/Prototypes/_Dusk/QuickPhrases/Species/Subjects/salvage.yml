@@ -1,0 +1,9 @@
+- type: quickPhrase
+  id: AbandonResearchComplexPhrase
+  parent: BaseLogisticsSubjectPhrase
+  text: phrase-abandoned-research-complex
+
+- type: quickPhrase
+  id: ARCPhrase
+  parent: BaseLogisticsSubjectPhrase
+  text: phrase-arc
