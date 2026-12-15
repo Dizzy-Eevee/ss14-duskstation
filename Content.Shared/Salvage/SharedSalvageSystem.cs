@@ -25,10 +25,14 @@ public abstract partial class SharedSalvageSystem : EntitySystem
     /// </summary>
     public static readonly ProtoId<SalvageLootPrototype> ExpeditionsLootProto = "SalvageLoot";
 
-    public string GetFTLName(LocalizedDatasetPrototype dataset, int seed)
+    public string GetFTLName(LocalizedDatasetPrototype dataset, int seed, string format = "grid-name-format-default")
     {
         var random = new System.Random(seed);
-        return $"{Loc.GetString(dataset.Values[random.Next(dataset.Values.Count)])}-{random.Next(10, 100)}-{(char) (65 + random.Next(26))}";
+        // Start Dusk Change: Enable greater grid name customization
+        //return $"{Loc.GetString(dataset.Values[random.Next(dataset.Values.Count)])}-{random.Next(10, 100)}-{(char) (65 + random.Next(26))}";
+        var name = $"{Loc.GetString(dataset.Values[random.Next(dataset.Values.Count)])}-{random.Next(10, 100)}-{(char)(65 + random.Next(26))}";
+        return Loc.GetString(format, ("name", name));
+        // End Dusk Change
     }
 
     public SalvageMission GetMission(SalvageDifficultyPrototype difficulty, int seed)

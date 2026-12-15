@@ -114,6 +114,7 @@
           minimumDistance: 300
           maximumDistance: 350
           nameDataset: NamesBorer
+          nameFormat: grid-name-format-arc # Dusk Change: ARC name formatting
           stationGrid: false
           addComponents:
           - type: Gravity
