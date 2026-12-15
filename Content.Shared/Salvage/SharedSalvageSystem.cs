@@ -25,7 +25,7 @@ public abstract partial class SharedSalvageSystem : EntitySystem
     /// </summary>
     public static readonly ProtoId<SalvageLootPrototype> ExpeditionsLootProto = "SalvageLoot";
 
-    public string GetFTLName(LocalizedDatasetPrototype dataset, int seed, string format = "grid-name-format-default")
+    public string GetFTLName(LocalizedDatasetPrototype dataset, int seed, string format = "grid-name-format-default") // Dusk Change: Add "format" field for semi-static grid names
     {
         var random = new System.Random(seed);
         // Start Dusk Change: Enable greater grid name customization
