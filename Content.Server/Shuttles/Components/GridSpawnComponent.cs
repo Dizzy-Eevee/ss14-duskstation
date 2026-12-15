@@ -1,10 +1,8 @@
 using Content.Server.Shuttles.Systems;
 using Content.Shared.Dataset;
 using Content.Shared.Procedural;
-using NetCord;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
-using System.Xml.Linq;
 
 namespace Content.Server.Shuttles.Components;
 
