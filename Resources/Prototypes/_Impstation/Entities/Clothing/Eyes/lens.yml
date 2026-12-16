@@ -13,6 +13,7 @@
   - type: Tag
     tags:
     - Lens
+  - type: NoThrowOnStun # Dusk Change: Contact lenses are immune to Velma Mode.
 
 - type: entity
   parent: PrescriptionLens

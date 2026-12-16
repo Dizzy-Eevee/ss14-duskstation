@@ -9,3 +9,14 @@
     components:  
     - type: MessyDrinker
       spillChance: 0.33
+
+- type: trait
+  id: VelmaMode
+  name: trait-velmamode-name
+  description: trait-velmamode-desc
+  cost: 0
+  category: Quirks
+  effects:
+  - !type:AddCompsEffect
+    components:  
+    - type: ThrowEquipmentOnStun
