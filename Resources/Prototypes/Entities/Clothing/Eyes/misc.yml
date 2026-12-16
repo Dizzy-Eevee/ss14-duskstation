@@ -15,6 +15,7 @@
     graph: Blindfold
     node: blindfold
   - type: FlashImmunity
+  - type: NoThrowOnStun # Dusk Change: Immune to Velma Mode, since they're strapped to your head.
 
 - type: entity
   parent: ClothingHeadEyeBaseFlippable
@@ -28,6 +29,7 @@
     sprite: Clothing/Eyes/Misc/eyepatch.rsi
   - type: EyeProtection
     protectionTime: 5
+  - type: NoThrowOnStun # Dusk Change: Immune to Velma Mode, since they're strapped to your head.
 
 - type: entity
   parent: [ClothingEyesEyepatch, ClothingHeadEyeBaseFlipped]

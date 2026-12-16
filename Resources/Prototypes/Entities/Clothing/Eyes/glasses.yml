@@ -69,6 +69,7 @@
     tags:
     - PetWearable
     - WhitelistChameleon
+  - type: NoThrowOnStun # Dusk Change: Immune to Velma Mode, since they're strapped to your head.
 
 - type: entity
   parent: [ClothingEyesBase, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
@@ -328,6 +329,7 @@
       tags:
       - PetWearable
       - WhitelistChameleon
+    - type: NoThrowOnStun # Dusk Change: Immune to Velma Mode, since they're strapped to your head.
 
 - type: entity
   parent: [ClothingEyesBase, BaseHighlyIllegalContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
@@ -340,6 +342,7 @@
   - type: Clothing
     sprite: Clothing/Eyes/Glasses/ninjavisor.rsi
   - type: FlashImmunity
+  - type: NoThrowOnStun # Dusk Change: Immune to Velma Mode, since they're strapped to your head.
 
 - type: entity
   parent: [ClothingEyesBase, ShowSecurityIcons, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp

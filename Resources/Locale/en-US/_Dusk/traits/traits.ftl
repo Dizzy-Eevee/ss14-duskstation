@@ -77,4 +77,4 @@ trait-messydrinker-name = Messy Drinker
 trait-messydrinker-desc = You seem to have a bit of a drinking problem. You will occasionally spill a bit of whatever you're trying to drink.
 
 trait-velmamode-name = Optician's Nightmare
-trait-velmamode-desc = Your glasses never seem to fit quite right. [color=yellow]When stunned or slipped, your glasses will go flying.[/color]
+trait-velmamode-desc = Your glasses never seem to fit quite right. [color=yellow]When stunned or slipped, your glasses will go flying.[/color] Contact lenses and secured eyewear like goggles are not affected.

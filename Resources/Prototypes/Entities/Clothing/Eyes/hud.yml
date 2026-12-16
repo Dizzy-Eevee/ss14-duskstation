@@ -235,6 +235,7 @@
     tags:
     - PetWearable
     - WhitelistChameleon
+  - type: NoThrowOnStun # Dusk Change: Immune to Velma Mode, since they're strapped to your head.
 
 - type: entity
   parent: [ClothingEyesHudBase, ShowSecurityIcons, BaseSyndicateContraband]
@@ -252,6 +253,7 @@
     tags:
     - PetWearable
     - WhitelistChameleon
+  - type: NoThrowOnStun # Dusk Change: Immune to Velma Mode, since they're strapped to your head.
 
 - type: entity
   parent: [ClothingEyesGlassesSunglasses, ShowSecurityIcons]
