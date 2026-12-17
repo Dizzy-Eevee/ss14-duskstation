@@ -25,7 +25,7 @@ public sealed class LyrebirdSystem : EntitySystem
             RemCompDeferred(ent, ent.Comp); // If LyrebirdComponent is added to a non-instrument, remove it to avoid issues.
             return;
         }
-        ent.Comp.DefaultPercussion = instrument.AllowPercussion; // Store the user's pre-implanting percussive ability, so they don't lose it when the implant is toggled or removed.
+        ent.Comp.DefaultPercussion = instrument.AllowPercussion; // Store the user's natural percussive ability, to revert to when DAW mode is toggled off.
         _sharedInstrument.SetProgramChange(ent, instrument, true, true);
         CloseUi(ent, instrument);
     }
