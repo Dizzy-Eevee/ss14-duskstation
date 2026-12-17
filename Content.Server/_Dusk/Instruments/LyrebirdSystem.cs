@@ -21,8 +21,13 @@ public sealed class LyrebirdSystem : EntitySystem
     private void OnMapInit(Entity<LyrebirdComponent> ent, ref MapInitEvent args)
     {
         if (!TryComp<InstrumentComponent>(ent.Owner, out var instrument))
+        {
+            RemCompDeferred(ent, ent.Comp); // If LyrebirdComponent is added to a non-instrument, remove it to avoid issues.
             return;
+        }
         ent.Comp.DefaultPercussion = instrument.AllowPercussion; // Store the user's pre-implanting percussive ability, so they don't lose it when the implant is toggled or removed.
+        _sharedInstrument.SetProgramChange(ent, instrument, true, true);
+        CloseUi(ent, instrument);
     }
 
     private void AddVerb(Entity<LyrebirdComponent> ent, ref GetVerbsEvent<AlternativeVerb> args)
@@ -39,8 +44,9 @@ public sealed class LyrebirdSystem : EntitySystem
         var user = args.User;
         AlternativeVerb selection = new()
         {
-            Text = "Toggle DAW mode",
+            Text = Loc.GetString("lyrebird-verb"),
             Priority = -1,
+            Message = Loc.GetString("lyrebird-verb-tooltip"),
             Act = () =>
             {
                 bool state = false;
@@ -59,21 +65,6 @@ public sealed class LyrebirdSystem : EntitySystem
             }
         };
         args.Verbs.Add(selection);
-    }
-    public void AddImplant(EntityUid ent)
-    {
-        if (!TryComp<InstrumentComponent>(ent, out var instrument) || !TryComp<LyrebirdComponent>(ent, out var lyrebird))
-            return;
-        _sharedInstrument.SetProgramChange(ent, instrument, true, true);
-        CloseUi(ent, instrument);
-    }
-
-    public void RemoveImplant(EntityUid ent)
-    {
-        if (!TryComp<InstrumentComponent>(ent, out var instrument) || !TryComp<LyrebirdComponent>(ent, out var lyrebird))
-            return;
-        _sharedInstrument.SetProgramChange(ent, instrument, false, lyrebird.DefaultPercussion);
-        CloseUi(ent, instrument);
     }
 
     /// <summary>

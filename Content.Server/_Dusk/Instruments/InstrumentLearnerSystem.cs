@@ -41,7 +41,6 @@ public sealed class InstrumentLearnerSystem : EntitySystem
             return;
         EnsureComp<LyrebirdComponent>(ent);
         _popup.PopupEntity(Loc.GetString(ent.Comp.LyrebirdSuccess), ent, ent, PopupType.Medium);
-        _lyrebird.AddImplant(ent);
         args.Handled = true;
     }
 }
