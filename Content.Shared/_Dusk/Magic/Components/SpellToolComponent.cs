@@ -180,3 +180,6 @@ public sealed partial class SpellOnTouchComponent : SpellToolComponent
     [DataField]
     public PopupType StartCastPopupTargetType = PopupType.LargeCaution;
 }
+
+[RegisterComponent]
+public sealed partial class SpellToolExaminableComponent : Component;

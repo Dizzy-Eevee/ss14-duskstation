@@ -19,6 +19,7 @@
         color: "#f7e19f"
     - type: UseDelay
       delay: 1
+    - type: SpellToolExaminable
     - type: Tag
       tags:
       - Spellbook
