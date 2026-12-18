@@ -276,6 +276,21 @@
   name: summon magicarp spellbook
   description: Summons a single magical carp at the chosen location, which will immediately begin to attack anything in the area. Has no cooldown between casts.
   components:
+    - type: Sprite
+      layers:
+      - state: paper_blood
+      - state: cover_old
+        color: white
+      - state: decor_wingette_flat
+        color: "#911200"
+      - state: decor_wingette_circle
+        color: gold
+      - state: detail_rivets
+        color: gold
+      - state: icon_fish
+        sprite: *duskBookRsi
+        color: white
+      - state: overlay_blood
     - type: SpellOnClick
       event: !type:WorldSpawnSpellEvent      
         prototypes:
