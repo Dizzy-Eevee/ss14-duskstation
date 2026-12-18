@@ -2890,4 +2890,65 @@
   id: 305
   time: '2026-12-10T23:12:27.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/469
+- author: CollectionOfBones128, Arimah, JojyAsmir
+  changes:
+  - message: All xenoartifact effects are now obscured by default. Activating a node
+      unobscures its effect.
+    type: Tweak
+  id: 306
+  time: '2026-12-12T03:41:12.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/471
+- author: CollectionOfBones128
+  changes:
+  - message: Artifact effects and triggers have received a minor cleanup
+    type: Tweak
+  id: 307
+  time: '2026-12-12T04:49:40.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/473
+- author: BlueMoon059
+  changes:
+  - message: Stun Batons no longer do stamina damage on throwing.
+    type: Remove
+  - message: Disablers now have 12 shots in their magazine (up from 10).
+    type: Tweak
+  - message: Disablers now stun in 4 shots, up from 3.
+    type: Tweak
+  - message: Stun Batons now stun in 4 hits, up from 3.
+    type: Tweak
+  id: 308
+  time: '2026-12-15T17:19:15.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/476
+- author: Dizzy-Eevee
+  changes:
+  - message: The iron rock asteroid that spawns at the start of each round will now
+      include the phrase "Abandoned Research Complex" in its name.
+    type: Tweak
+  - message: Added AAC tablet phrases to refer to the ARC.
+    type: Add
+  id: 309
+  time: '2026-12-16T00:46:35.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/481
+- author: Dizzy-Eevee
+  changes:
+  - message: Most nonhumanoid mobs will now face towards the item they're dragging,
+      rather than away from it. Kobolds, monkeys, and scurrets still utilize their
+      tails and thus face away.
+    type: Tweak
+  id: 310
+  time: '2026-12-17T21:29:52.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/483
+- author: Dizzy-Eevee
+  changes:
+  - message: Removed the Weh-pet and Lyrebird implanters.
+    type: Remove
+  - message: Harpies can now learn to mimic the sounds of any instrument in the game
+      by right-clicking them and selecting "Memorize Sound". Memorizing the sound
+      of a DAW allows toggling of DAW mode at will.
+    type: Add
+  - message: Adjusted the names of Harpies' starting instruments to match the format
+      of instruments learned through the new mimicry system.
+    type: Tweak
+  id: 311
+  time: '2026-12-17T21:29:18.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/484
 Order: -1

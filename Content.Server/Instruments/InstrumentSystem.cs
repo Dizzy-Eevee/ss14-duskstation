@@ -1,17 +1,22 @@
 using System.Linq;
+using Content.Server._Dusk.Instruments; // Dusk Change: Harpy instrument learner system
 using Content.Server.Administration;
 using Content.Server.Administration.Logs;
 using Content.Server.Interaction;
 using Content.Server.Popups;
 using Content.Server.Stunnable;
+using Content.Shared._Dusk.Instruments; // Dusk Change: Harpy instrument learner system
 using Content.Shared.Administration;
 using Content.Shared.CCVar;
 using Content.Shared.Database;
+using Content.Shared.DoAfter; // Dusk Change: Harpy instrument learner system
 using Content.Shared.Examine;
 using Content.Shared.Instruments;
 using Content.Shared.Instruments.UI;
+using Content.Shared.Mobs.Components; // Dusk Change: Harpy instrument learner system
 using Content.Shared.Physics;
 using Content.Shared.Popups;
+using Content.Shared.Verbs; // Dusk Change: Harpy instrument learner system
 using JetBrains.Annotations;
 using Robust.Server.GameObjects;
 using Robust.Shared.Audio.Midi;
@@ -37,6 +42,7 @@ public sealed partial class InstrumentSystem : SharedInstrumentSystem
     [Dependency] private readonly TransformSystem _transform = default!;
     [Dependency] private readonly ExamineSystemShared _examineSystem = default!;
     [Dependency] private readonly IAdminLogManager _admingLogSystem = default!;
+    [Dependency] private  SharedDoAfterSystem _doAfterSystem = default!; // Dusk Change: Harpy instrument learner system
 
     private const float MaxInstrumentBandRange = 10f;
 
@@ -57,6 +63,7 @@ public sealed partial class InstrumentSystem : SharedInstrumentSystem
         SubscribeNetworkEvent<InstrumentSetMasterEvent>(OnMidiSetMaster);
         SubscribeNetworkEvent<InstrumentSetFilteredChannelEvent>(OnMidiSetFilteredChannel);
         SubscribeNetworkEvent<InstrumentSetChannelsEvent>(OnMidiSetChannels);
+        SubscribeLocalEvent<InstrumentComponent, GetVerbsEvent<AlternativeVerb>>(AddLearnVerb); // Dusk Change: Harpy instrument learner system
 
         Subs.BuiEvents<InstrumentComponent>(InstrumentUiKey.Key, subs =>
         {
@@ -502,4 +509,71 @@ public sealed partial class InstrumentSystem : SharedInstrumentSystem
         component = localComp;
         return component != null;
     }
+
+    // Start Dusk Change: Harpy instrument learner system
+    private void AddLearnVerb(Entity<InstrumentComponent> ent, ref GetVerbsEvent<AlternativeVerb> args)
+    {
+        if (HasComp<SwappableInstrumentComponent>(ent) || HasComp<MobStateComponent>(ent)) // Let swappableinstrument handle multiple soundfonts, don't allow "stealing" learned instruments from another mob.
+            return;
+
+        var user = args.User;
+
+        if (!TryComp<InstrumentLearnerComponent>(user, out var learner) || !TryComp<SwappableInstrumentComponent>(user, out var instrument))
+            return;
+
+        // DAW/Lyrebird behavior
+        if (ent.Comp.AllowProgramChange)
+        {
+            if (!HasComp<LyrebirdComponent>(user))
+            {
+                AlternativeVerb learn = new()
+                {
+                    Text = Loc.GetString(learner.VerbText),
+                    Priority = 1,
+                    Act = () =>
+                    {
+                        if (_doAfterSystem.TryStartDoAfter(new DoAfterArgs(EntityManager, user, learner.Delay, new InstrumentLearnerLyrebirdDoAfterEvent() { }, user)
+                        {
+                            BreakOnMove = true,
+                            BreakOnWeightlessMove = true,
+                            BreakOnDamage = true,
+                            CancelDuplicate = true
+                        }))
+                            _popup.PopupEntity(Loc.GetString(learner.DoAfterStart), user, user);
+                    }
+                };
+                args.Verbs.Add(learn);
+            }
+            return;
+        }
+
+        // Normal instrument behavior
+        if (!instrument.InstrumentList.Values.ToList().Contains((ent.Comp.InstrumentProgram, ent.Comp.InstrumentBank)))
+        {
+            if (!TryComp(ent, out MetaDataComponent? metadata))
+                return;
+            AlternativeVerb learn = new()
+            {
+                Text = Loc.GetString(learner.VerbText),
+                Priority = 1,
+                Act = () =>
+                {
+                    var ev = new InstrumentLearnerDoAfterEvent();
+                    ev.InstrumentsToLearn.Add(string.Concat(metadata.EntityName[0].ToString().ToUpper(), metadata.EntityName.AsSpan(1)), (ent.Comp.InstrumentProgram, ent.Comp.InstrumentBank));
+                    if (_doAfterSystem.TryStartDoAfter(new DoAfterArgs(EntityManager, user, learner.Delay, ev, user)
+                    {
+                        BreakOnMove = true,
+                        BreakOnWeightlessMove = true,
+                        BreakOnDamage = true,
+                        CancelDuplicate = true
+                    }))
+                        _popup.PopupEntity(Loc.GetString(learner.DoAfterStart), user, user);
+                }
+            };
+            args.Verbs.Add(learn);
+
+        }
+
+    }
+    // End Dusk Change
 }

@@ -129,6 +129,7 @@
   components:
   - type: Puller
     needsHands: false
+    faceTowards: false # Dusk Change: Lizards pull with their tails
   - type: Butcherable
     butcheringType: Spike
     spawned:

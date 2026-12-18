@@ -18,7 +18,7 @@ public abstract class SharedInstrumentSystem : EntitySystem
         component.InstrumentProgram = program;
         Dirty(uid, component);
     }
-    // Start Dusk Change: Harpy DAW implant
+    // Start Dusk Change: Harpy DAW mode
     public void SetProgramChange(EntityUid uid, SharedInstrumentComponent component, bool program, bool percussion)
     {
         component.AllowProgramChange = program;

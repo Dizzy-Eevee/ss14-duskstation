@@ -26,7 +26,8 @@
 /Resources/Textures/_Dusk/LobbyScreens/          	@CollectionOfBones128
 
 # Maps
-/Resources/Maps/                                    @CollectionOfBones128 @BlueMoon059
-/Resources/Prototypes/Maps/                         @CollectionOfBones128 @BlueMoon059
-/Resources/Prototypes/_Dusk/Maps/                    @CollectionOfBones128 @BlueMoon059
-/Content.IntegrationTests/Tests/PostMapInitTest.cs  @CollectionOfBones128 @BlueMoon059
+/Resources/Maps/                                            @CollectionOfBones128 @BlueMoon059
+/Resources/Prototypes/Maps/                                 @CollectionOfBones128 @BlueMoon059
+/Resources/Prototypes/_Dusk/Maps/                           @CollectionOfBones128 @BlueMoon059
+/Content.IntegrationTests/Tests/PostMapInitTest.cs          @CollectionOfBones128 @BlueMoon059 @Dizzy-Eevee
+/Content.IntegrationTests/Tests/Power/StationPowerTests.cs  @CollectionOfBones128 @BlueMoon059 @Dizzy-Eevee

@@ -194,7 +194,7 @@ public sealed partial class ShuttleSystem
 
                 if (_protoManager.Resolve(group.NameDataset, out var dataset))
                 {
-                    _metadata.SetEntityName(spawned, _salvage.GetFTLName(dataset, _random.Next()));
+                    _metadata.SetEntityName(spawned, _salvage.GetFTLName(dataset, _random.Next(), group.NameFormat)); // Dusk Change: group.NameFormat for grid name customization
                 }
 
                 if (group.Hide)

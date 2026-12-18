@@ -153,6 +153,8 @@
     - CanPilot
     - VimPilot
     - AnomalyHost
+  - type: Puller # Dusk Change: Scurrets pull with their tails
+    faceTowards: false
 
 # Spawnable scurrets have a random name and colour.
 

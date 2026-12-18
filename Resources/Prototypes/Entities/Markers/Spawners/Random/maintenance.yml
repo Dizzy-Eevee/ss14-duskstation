@@ -303,7 +303,6 @@
       - id: DrinkMopwataBottleRandom
       - id: SpectralLocator
       - id: WehpetInstrument  # Harmony change to add weh-pet to rare maints loot
-      - id: WehpetImplanter # Dusk Change: Add wehpet harpy implanter
       # Start Dusk Change: Remove Salami Lid
       #- id: LidSalami
       #  weight: 0.05
