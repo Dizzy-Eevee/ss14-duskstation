@@ -195,7 +195,7 @@
 #end imp & harmony changes
 
 - type: marking
-  id: VoxTailAnimated
+  id: VoxTailBackAnimated # Dusk Change: VoxTailAnimated -> VoxTailBackAnimated
   bodyPart: Tail
   groupWhitelist: []
   forcedColoring: true
