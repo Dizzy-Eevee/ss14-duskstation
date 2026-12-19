@@ -27,6 +27,7 @@ public sealed partial class CluwneComponent : Component
         DamageDict = new()
         {
             { "Cellular", 100.0 }, // Dusk Change: 300 -> 100
+            { "Data", 100 } // Dusk Change: Data for IPCs
         },
     };
 
