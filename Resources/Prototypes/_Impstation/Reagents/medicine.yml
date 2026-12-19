@@ -9,7 +9,7 @@
   metabolisms:
     # Start Dusk Change: Move from digestion to bloodstream; this way it can actually purge the theobromine metabolized from hot cocoa, coffee, &c. Metabolize into itself at 100% to bypass the stomach-to-bloodstream transfer loss.
     Digestion:
-      metabolismRate: 0.25
+      metabolismRate: 10 # Metabolize at 10u/s to match our increased transfer rate
       metabolites:
         Caramexinin: 1
     Bloodstream:
