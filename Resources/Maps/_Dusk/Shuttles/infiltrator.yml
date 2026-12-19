@@ -1,16 +1,16 @@
 meta:
   format: 7
-  category: Grid
-  engineVersion: 272.0.1
+  category: Map
+  engineVersion: 276.0.8
   forkId: ""
   forkVersion: ""
-  time: 10/06/2026 02:31:56
-  entityCount: 829
-maps: []
+  time: 12/19/2026 03:02:29
+  entityCount: 831
+maps:
+- 634
 grids:
 - 1
-orphans:
-- 1
+orphans: []
 nullspace: []
 tilemap:
   0: Space
@@ -37,7 +37,7 @@ entities:
       name: GX-13 Infiltrator
     - type: Transform
       pos: 0.64252126,4.1776605
-      parent: invalid
+      parent: 634
     - type: Tag
       tags:
       - Syndicate
@@ -527,6 +527,16 @@ entities:
     - type: TileHistory
       chunkHistory: {}
     - type: ExplosionAirtightGrid
+  - uid: 634
+    components:
+    - type: MetaData
+      name: Map Entity
+    - type: Transform
+    - type: Map
+      mapPaused: True
+    - type: GridTree
+    - type: Broadphase
+    - type: OccluderTree
 - proto: AirlockExternalGlassShuttleSyndicateLocked
   entities:
   - uid: 8
@@ -3716,7 +3726,14 @@ entities:
   - uid: 519
     components:
     - type: Transform
-      pos: -2.4942985,-13.37949
+      pos: -2.3925214,-13.487539
+      parent: 1
+- proto: PinpointerUniversal
+  entities:
+  - uid: 635
+    components:
+    - type: Transform
+      pos: -2.6737714,-13.320757
       parent: 1
 - proto: PlasmaReinforcedWindowDirectional
   entities:
