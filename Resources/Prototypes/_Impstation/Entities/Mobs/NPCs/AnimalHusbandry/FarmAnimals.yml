@@ -27,7 +27,7 @@
 
 - type: entity
   name: bull
-  parent: [ SimpleMobBase, BaseMobRuminant ]
+  parent: [ BaseMobRuminant, SimpleMobBase ] # Dusk Change: Swap parents to restore ruminant stomach
   id: MobBull
   description: Mooscle.
   components:

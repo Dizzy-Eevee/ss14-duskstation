@@ -201,7 +201,7 @@
 
 - type: entity
   name: hen # Imp
-  parent: [ SimpleMobBase, BaseMobVegetarian ] # Impstation - Animal Husbandry Rewrite
+  parent: [ BaseMobVegetarian, SimpleMobBase ] # Impstation - Animal Husbandry Rewrite
   id: MobChicken
   description: Comes before an egg, and IS a dinosaur!
   components:
@@ -900,7 +900,7 @@
 
 - type: entity
   name: cow
-  parent: [ SimpleMobBase, BaseMobRuminant ]
+  parent: [ BaseMobRuminant, SimpleMobBase ] # Dusk Change: Swap parents to restore ruminant stomach
   id: MobCow
   description: Moo.
   components:
@@ -1056,7 +1056,7 @@
 
 - type: entity
   name: goat
-  parent: [ SimpleMobBase, BaseMobRuminant ]
+  parent: [ BaseMobRuminant, SimpleMobBase ] # Dusk Change: Swap parents to restore ruminant stomach
   id: MobGoat
   description: Her spine consists of long sharp segments, no wonder she is so grumpy.
   components:
