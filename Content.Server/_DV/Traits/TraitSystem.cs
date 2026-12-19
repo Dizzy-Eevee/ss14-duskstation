@@ -26,7 +26,7 @@ namespace Content.Server._DV.Traits;
 public sealed class TraitSystem : EntitySystem
 {
     [Dependency] private readonly IComponentFactory _factory = default!;
-    [Dependency] private readonly IConfigurationManager _config = default!;
+    //[Dependency] private readonly IConfigurationManager _config = default!; // Dusk Change: No longer used
     [Dependency] private readonly ILogManager _log = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly SharedHandsSystem _hands = default!;

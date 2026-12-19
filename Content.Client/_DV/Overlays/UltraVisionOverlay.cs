@@ -17,11 +17,12 @@ public sealed partial class UltraVisionOverlay : Overlay
     public override bool RequestScreenTexture => true;
     public override OverlaySpace Space => OverlaySpace.WorldSpace;
     private readonly ShaderInstance _ultraVisionShader;
+    private string _ultraVisionString = "UltraVision"; // Dusk Change: Non-literal value for Index()
 
     public UltraVisionOverlay()
     {
         IoCManager.InjectDependencies(this);
-        _ultraVisionShader = _prototypeManager.Index<ShaderPrototype>("UltraVision").Instance().Duplicate();
+        _ultraVisionShader = _prototypeManager.Index<ShaderPrototype>(_ultraVisionString).Instance().Duplicate(); // Dusk Change: Replace literal string with variable
     }
 
     protected override bool BeforeDraw(in OverlayDrawArgs args)

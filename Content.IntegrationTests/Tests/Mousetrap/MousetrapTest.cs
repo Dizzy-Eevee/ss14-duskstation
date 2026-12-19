@@ -29,7 +29,7 @@ public sealed class MousetrapMouseMoveOverTest : MovementTest
     private static readonly EntProtoId MouseProtoId = "MobMouse";
     protected override string PlayerPrototype => MouseProtoId.Id; // use a mouse as the player entity
 
-    [SidedDependency(Side.Server)] private DamageableSystem _sDamageableSystem = default!;
+    //[SidedDependency(Side.Server)] private DamageableSystem _sDamageableSystem = default!; // Dusk Change: Not used yet
     [SidedDependency(Side.Server)] private ItemToggleSystem _sItemToggleSystem = default!;
 
     [Test]
@@ -55,6 +55,8 @@ public sealed class MousetrapMouseMoveOverTest : MovementTest
         // Start Dusk Change: No Damageable refactor
         Assert.That(SEntMan.TryGetComponent<DamageableComponent>(SPlayer, out var damageComp),
             $"Player does not have a DamageableComponent.");
+        if (damageComp == null)
+            return;
         var startingDamage = damageComp.TotalDamage;
         //var startingDamage = _sDamageableSystem.GetTotalDamage(SPlayer);
         // End  Dusk Change
@@ -113,7 +115,7 @@ public sealed class MousetrapHumanMoveOverTest : MovementTest
         sprite: Clothing/Shoes/Boots/workboots.rsi
     ";
 
-    [SidedDependency(Side.Server)] private DamageableSystem _sDamageableSystem = default!;
+    //[SidedDependency(Side.Server)] private DamageableSystem _sDamageableSystem = default!; // Dusk Change: Not used yet
     [SidedDependency(Side.Server)] private ItemToggleSystem _sItemToggleSystem = default!;
 
     [Test]
@@ -139,6 +141,8 @@ public sealed class MousetrapHumanMoveOverTest : MovementTest
         // Start Dusk Change: No Damageable refactor
         Assert.That(SEntMan.TryGetComponent<DamageableComponent>(SPlayer, out var damageComp),
             $"Player does not have a DamageableComponent.");
+        if (damageComp == null)
+            return;
         var startingDamage = damageComp.TotalDamage;
         //var startingDamage = _sDamageableSystem.GetTotalDamage(SPlayer);
         // End Dusk Change

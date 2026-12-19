@@ -1,4 +1,4 @@
-﻿using Content.Shared._Impstation.Xenoarchaeology.Artifact.XAT.Components;
+using Content.Shared._Impstation.Xenoarchaeology.Artifact.XAT.Components;
 using Content.Shared.Dice;
 using Content.Shared.Mobs;
 using Content.Shared.Xenoarchaeology.Artifact.Components;
@@ -29,7 +29,10 @@ public sealed class XATDiceRolledSystem : BaseXATSystem<XATDiceRolledComponent>
     {
 
         // Not going to assume that there will never be an entity with DiceComp but not with TransformComp.
-        if (!TryComp<TransformComponent>(args.Dice.Owner, out var diceTransform))
+        // Start Dusk Change: Use nongeneric TryComp
+        //if (!TryComp<TransformComponent>(args.Dice.Owner, out var diceTransform))
+        if (!TryComp(args.Dice.Owner, out TransformComponent? diceTransform))
+        // End Dusk Change
             return;
 
         var targetCoords = diceTransform.Coordinates;

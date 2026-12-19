@@ -7,7 +7,6 @@ namespace Content.Server._Dusk.Instruments;
 
 public sealed class InstrumentLearnerSystem : EntitySystem
 {
-    [Dependency] private LyrebirdSystem _lyrebird = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
 
     public override void Initialize()

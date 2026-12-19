@@ -1,5 +1,4 @@
 using Content.Server.Instruments;
-using Content.Server.Instruments;
 using Content.Server.Speech.Components;
 using Content.Shared.Instruments;
 using Content.Shared.ActionBlocker;

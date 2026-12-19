@@ -19,9 +19,8 @@ namespace Content.Server._EE.Silicon.Death;
 
 public sealed class SiliconDeathSystem : EntitySystem
 {
-    [Dependency] private readonly SleepingSystem _sleep = default!;
+    //[Dependency] private readonly SleepingSystem _sleep = default!; // Dusk Change: Unused
     [Dependency] private readonly SiliconChargeSystem _silicon = default!;
-    [Dependency] private readonly StatusEffectsSystem _statusEffect = default!; // starcup
     // Dusk Change Start - IPC No Battery Refactor
     [Dependency] private readonly SharedStunSystem _stun = default!;
     [Dependency] private readonly PopupSystem _popupSystem = default!;

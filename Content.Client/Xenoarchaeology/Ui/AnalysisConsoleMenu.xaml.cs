@@ -45,7 +45,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
 
     // Dusk Change Start - Imp - Xenoarch Unification: Advanced Node Scanner
     private Entity<AdvancedNodeScannerComponent> _advancedNodeScanner; //imp: advanced node scanner
-    private TimeSpan? _unlockEndTime; //imp: advanced node scanner (reticulated only) display remaining unlock session time
+    //private TimeSpan? _unlockEndTime; //imp: advanced node scanner (reticulated only) display remaining unlock session time // Dusk Change: Hey so this just gets assigned to null so it does nothing
     // Dusk Change End
 
     public event Action? OnServerSelectionButtonPressed;
@@ -301,7 +301,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
 
         if (arti is { Comp.Natural: true })
         {
-            _unlockEndTime = null;
+            //_unlockEndTime = null; // Dusk Change: This does nothing?
             ShallowBiasButton.Pressed = false;
             DeepRandomBiasButton.Pressed = false;
             DeepLeftBiasButton.Pressed = false;

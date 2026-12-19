@@ -10,7 +10,6 @@ namespace Content.Client._Dusk.Particles;
 public sealed class FireParticleSystem : EntitySystem
 {
     [Dependency] private readonly ParticleSystem _particles = default!;
-    [Dependency] private readonly AppearanceSystem _appearance = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
 
 

@@ -21,13 +21,13 @@ namespace Content.Server._EE.Power;
 
 public sealed class BatteryDrinkerSystem : EntitySystem
 {
-    [Dependency] private readonly ItemSlotsSystem _slots = default!;
+    //[Dependency] private readonly ItemSlotsSystem _slots = default!; // Dusk Change: Unused
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly SharedBatterySystem _battery = default!; // Dusk Change: Battery system got refactored
     [Dependency] private readonly SiliconChargeSystem _silicon = default!;
     [Dependency] private readonly PopupSystem _popup = default!;
-    [Dependency] private readonly PowerCellSystem _powerCell = default!;
+    //[Dependency] private readonly PowerCellSystem _powerCell = default!; // Dusk Change: Unused
     [Dependency] private readonly SharedContainerSystem _container = default!;
 
     public override void Initialize()
@@ -110,8 +110,8 @@ public sealed class BatteryDrinkerSystem : EntitySystem
 
         DebugTools.AssertNotNull(drinkerBattery);
 
-        if (drinkerBattery == null)
-            return;
+        //if (drinkerBattery == null) // Dusk Change: This is always true
+        //    return;
 
         var amountToDrink = drinkerComp.DrinkMultiplier * 1000;
 

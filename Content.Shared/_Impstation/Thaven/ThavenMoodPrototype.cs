@@ -77,7 +77,7 @@ public partial class ThavenMood
 }
 
 [Prototype]
-[Serializable, NetSerializable]
+//[Serializable, NetSerializable] // Dusk Change: Prototypes shouldn't be serialized
 public sealed partial class ThavenMoodPrototype : ThavenMood, IPrototype
 {
     /// <inheritdoc/>

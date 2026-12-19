@@ -1,4 +1,4 @@
-﻿using Content.Shared._Funkystation.Fluids;
+using Content.Shared._Funkystation.Fluids;
 using Content.Shared._Funkystation.Stains.Components;
 using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.EntitySystems;
@@ -32,7 +32,7 @@ public abstract class SharedStainSystem : EntitySystem
     [Dependency] private readonly SharedPuddleSystem _puddle = null!;
     [Dependency] private readonly SharedPopupSystem _popup = null!;
 
-    [Dependency] private EntityQuery<AttachedClothingComponent> _attachedClothingQuery; // Moff
+    [Dependency] private EntityQuery<AttachedClothingComponent> _attachedClothingQuery = default!; // Moff // Dusk Change: Assign
 
     public override void Initialize()
     {

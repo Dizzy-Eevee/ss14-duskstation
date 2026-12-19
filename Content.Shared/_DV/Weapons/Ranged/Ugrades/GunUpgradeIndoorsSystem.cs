@@ -24,7 +24,7 @@ public sealed class GunUpgradeIndoorsSystem : EntitySystem
         if (args.Cancelled)
             return;
 
-        var count = 0;
+        // var count = 0; // Dusk Change: Not used
         foreach (var upgrade in _upgrade.GetCurrentUpgrades(args.Gun))
         {
             // only allow 2 of them to be installed max to prevent doing double damage

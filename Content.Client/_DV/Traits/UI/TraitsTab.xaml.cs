@@ -14,7 +14,7 @@ namespace Content.Client._DV.Traits.UI;
 [GenerateTypedNameReferences]
 public sealed partial class TraitsTab : BoxContainer
 {
-    [Dependency] private readonly IConfigurationManager _cfg = default!;
+    //[Dependency] private readonly IConfigurationManager _cfg = default!; // Dusk Change: Unused
     [Dependency] private readonly IPrototypeManager _prototype = default!;
 
     /// <summary>
@@ -25,13 +25,15 @@ public sealed partial class TraitsTab : BoxContainer
     private readonly Dictionary<ProtoId<TraitCategoryPrototype>, TraitCategory> _categoryUis = new();
     private readonly HashSet<ProtoId<TraitPrototype>> _selectedTraits = new();
 
-    private int _maxGlobalTraits;
-    private int _maxGlobalPoints;
-    private int _currentTraitCount;
-    private int _currentPointsSpent;
+    // Start Dusk Change: Kill point-buy
+    //private int _maxGlobalTraits;
+    //private int _maxGlobalPoints;
+    //private int _currentTraitCount;
+    //private int _currentPointsSpent;
+    // End Dusk Change
 
     private string _currentSearchText = string.Empty;
-    private bool _awaitingLayoutUpdate;
+    //private bool _awaitingLayoutUpdate; // Dusk Change: Unused
 
     private HumanoidCharacterProfile? _profile;
 
@@ -176,14 +178,18 @@ public sealed partial class TraitsTab : BoxContainer
             }
 
             _selectedTraits.Add(traitId);
-            _currentTraitCount++;
-            _currentPointsSpent += trait.Cost;
+            // Start Dusk Change: Kill point-buy
+            //_currentTraitCount++;
+            //_currentPointsSpent += trait.Cost;
+            // End Dusk Change
         }
         else
         {
             _selectedTraits.Remove(traitId);
-            _currentTraitCount--;
-            _currentPointsSpent -= trait.Cost;
+            // Start Dusk Change: Kill point-buy
+            //_currentTraitCount--;
+            //_currentPointsSpent -= trait.Cost;
+            // End Dusk Change
         }
 
         // UpdateGlobalStats(); // Dusk Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
@@ -256,11 +262,13 @@ public sealed partial class TraitsTab : BoxContainer
     // }
 	// End Dusk Change
 
-    private void OnProgressBarParentResized()
-    {
-        _awaitingLayoutUpdate = false;
-        // UpdateGlobalStats(); // Dusk Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
-    }
+     // Start Dusk Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
+    //private void OnProgressBarParentResized()
+    //{
+    //    _awaitingLayoutUpdate = false;
+    //    UpdateGlobalStats();
+    //}
+    // End Dusk Change
 
     private void UpdateCategoryStats(ProtoId<TraitCategoryPrototype> categoryId)
     {
@@ -318,8 +326,10 @@ public sealed partial class TraitsTab : BoxContainer
 
     private void RecalculateStats()
     {
-        _currentTraitCount = 0;
-        _currentPointsSpent = 0;
+        // Start Dusk Change: Kill point-buy
+        //_currentTraitCount = 0;
+        //_currentPointsSpent = 0;
+        // End Dusk Change
 
         // Rebuild selected traits based on what's actually selected in the UI
         var previouslySelected = new HashSet<ProtoId<TraitPrototype>>(_selectedTraits);
@@ -336,8 +346,10 @@ public sealed partial class TraitsTab : BoxContainer
                     continue;
 
                 _selectedTraits.Add(traitId);
-                _currentTraitCount++;
-                _currentPointsSpent += trait.Cost;
+                // Start Dusk Change: Kill point-buy
+                //_currentTraitCount++;
+                //_currentPointsSpent += trait.Cost;
+                // End Dusk Change
             }
         }
 
@@ -366,8 +378,10 @@ public sealed partial class TraitsTab : BoxContainer
         }
 
         _selectedTraits.Clear();
-        _currentTraitCount = 0;
-        _currentPointsSpent = 0;
+        // Start Dusk Change: Kill point-buy
+        //_currentTraitCount = 0;
+        //_currentPointsSpent = 0;
+        // End Dusk Change
 
         // Apply new selection
         foreach (var traitId in traits)
@@ -376,8 +390,10 @@ public sealed partial class TraitsTab : BoxContainer
                 continue;
 
             _selectedTraits.Add(traitId);
-            _currentTraitCount++;
-            _currentPointsSpent += trait.Cost;
+            // Start Dusk Change: Kill point-buy
+            //_currentTraitCount++;
+            //_currentPointsSpent += trait.Cost;
+            // End Dusk Change
 
             if (_categoryUis.TryGetValue(trait.Category, out var categoryUi))
             {

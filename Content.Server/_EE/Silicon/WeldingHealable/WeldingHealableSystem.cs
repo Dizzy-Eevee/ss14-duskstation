@@ -74,8 +74,8 @@ public sealed class WeldingHealableSystem : SharedWeldingHealableSystem
    private async void Repair(EntityUid uid, WeldingHealableComponent healableComponent, InteractUsingEvent args)
     {
         if (args.Handled
-            || !EntityManager.TryGetComponent(args.Used, out WeldingHealingComponent? component)
-            || !EntityManager.TryGetComponent(args.Target, out DamageableComponent? damageable)
+            || !TryComp(args.Used, out WeldingHealingComponent? component) // Dusk Change: EntityManager.TryGetComponent -> TryComp (they literally used it elsewhere why is EE code like this)
+            || !TryComp(args.Target, out DamageableComponent? damageable) // Dusk Change: EntityManager.TryGetComponent -> TryComp (i am an ee coder i moved one line so i forgot why i did this)
             || damageable.DamageContainerID is null
             || !component.DamageContainers.Contains(damageable.DamageContainerID)
             || !HasDamage((args.Target, damageable), component, args.User)

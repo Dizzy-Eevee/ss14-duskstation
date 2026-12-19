@@ -207,9 +207,9 @@ public sealed class CryostorageSystem : SharedCryostorageSystem
             return;
         }
         //Dusk Change - Delete CD Records
-        if (comp.Owner != null)
+        if (ent.Owner != EntityUid.Invalid)
         {
-            var body = comp.Owner;
+            var body = ent.Owner;
             if (TryComp<CharacterRecordKeyStorageComponent>(body, out var recordKey))
             {
                 _characterRecords.DeleteAllRecords(body, recordKey);
