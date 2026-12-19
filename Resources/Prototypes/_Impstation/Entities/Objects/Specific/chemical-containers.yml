@@ -11,7 +11,7 @@
         maxVol: 150
         reagents:
         - ReagentId: Caramexinin
-          Quantity: 40
+          Quantity: 150 # Dusk Change: 40 -> 150, poison healing was removed so we don't need to heavily limit the quantity now.
   - type: Label
     currentLabel: reagent-name-caramexinin
 

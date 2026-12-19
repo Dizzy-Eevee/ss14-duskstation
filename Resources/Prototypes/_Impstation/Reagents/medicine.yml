@@ -19,7 +19,9 @@
       - !type:AdjustReagent
         reagent: Theobromine
         amount: -0.25
-      - !type:HealthChange
-        damage:
-          types:
-            Poison: -0.2
+      # Start Dusk Change: Remove poison healing - above changes allow a proper ratio to filter theobromine without allowing any poison to go through.
+      #- !type:HealthChange
+      #  damage:
+      #    types:
+      #      Poison: -0.2
+      # End Dusk Change
