@@ -3,11 +3,29 @@
   id: Broken
   
 - type: Tag
+  id: Boar
+
+- type: Tag
+  id: BoarWild
+
+- type: Tag
+  id: Buck
+
+- type: Tag
+  id: Bull
+
+- type: Tag
   id: Glowstick
   
 - type: Tag
   id: Guidebook
   
+- type: Tag
+  id: Hen
+
+- type: Tag
+  id: Incubated
+
 - type: Tag
   id: Lens
 
@@ -64,6 +82,9 @@
 
 - type: Tag
   id: LightYellow
+
+- type: Tag
+  id: Rooster
 
 - type: Tag
   id: SunTube
