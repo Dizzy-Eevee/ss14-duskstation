@@ -207,14 +207,13 @@ public sealed partial class DamageableSystem
         ent.Comp.HealthBarThreshold = state.HealthBarThreshold;
 
         // Has the damage actually changed?
-        var newDamage = state.Damage.Clone();
-        var delta = newDamage - ent.Comp.Damage;
+        var delta = state.Damage - ent.Comp.Damage;
         delta.TrimZeros();
 
         if (delta.Empty)
             return;
 
-        ent.Comp.Damage = newDamage;
+        ent.Comp.Damage = state.Damage;
 
         OnEntityDamageChanged(ent, delta);
     }
