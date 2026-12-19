@@ -6,11 +6,11 @@ meta:
   forkVersion: ""
   time: 12/19/2026 03:02:29
   entityCount: 831
-maps:
-- 634
+maps: []
 grids:
 - 1
-orphans: []
+orphans:
+- 1
 nullspace: []
 tilemap:
   0: Space
@@ -37,7 +37,7 @@ entities:
       name: GX-13 Infiltrator
     - type: Transform
       pos: 0.64252126,4.1776605
-      parent: 634
+      parent: invalid
     - type: Tag
       tags:
       - Syndicate
@@ -527,16 +527,6 @@ entities:
     - type: TileHistory
       chunkHistory: {}
     - type: ExplosionAirtightGrid
-  - uid: 634
-    components:
-    - type: MetaData
-      name: Map Entity
-    - type: Transform
-    - type: Map
-      mapPaused: True
-    - type: GridTree
-    - type: Broadphase
-    - type: OccluderTree
 - proto: AirlockExternalGlassShuttleSyndicateLocked
   entities:
   - uid: 8
