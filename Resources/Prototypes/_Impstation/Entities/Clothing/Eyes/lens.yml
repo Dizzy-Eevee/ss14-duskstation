@@ -9,7 +9,7 @@
       - sprite: _Impstation/Clothing/Eyes/Misc/lenses.rsi
         state: clear-small
   - type: VisionCorrection
-    correctionPower: 2
+    correctionPower: 4 # Dusk Change: Default value is now 7
   - type: Tag
     tags:
     - Lens
@@ -24,7 +24,7 @@
       - sprite: _Impstation/Clothing/Eyes/Misc/lenses.rsi
         state: clear-large
   - type: VisionCorrection
-    correctionPower: 4
+    #correctionPower: 4 # Dusk Change: Default value is now 7
 
 - type: entity
   parent: PrescriptionLens
