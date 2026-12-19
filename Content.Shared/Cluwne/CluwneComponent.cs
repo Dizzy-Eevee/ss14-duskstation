@@ -26,7 +26,7 @@ public sealed partial class CluwneComponent : Component
     {
         DamageDict = new()
         {
-            { "Cellular", 100.0 }, // Dusk Change: 300 -> 100
+            { "Genetic", 100.0 }, // Harmony: 300 -> 100
         },
     };
 

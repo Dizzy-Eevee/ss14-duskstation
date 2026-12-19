@@ -25,13 +25,14 @@
           - !type:MetabolizerTypeCondition
             type: [ Human ]
             inverted: true
-      - !type:EvenHealthChange
+      - !type:HealthChange
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Bloodsucker ]
         damage:
-          Brute: -3
-          Burn: -1.25
+          groups:
+            Brute: -3
+            Burn: -1.25
     Bloodstream: # Don't inject someone else's blood into yourself! Your own blood won't actually metabolise.
       effects:
       - !type:HealthChange
