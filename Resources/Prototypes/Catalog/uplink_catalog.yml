@@ -1190,22 +1190,24 @@
         - DieCondition
   # Dusk Change End
 
-- type: entity
-  parent: [BoxCardboardSmall, BaseSyndicateContraband]
-  id: SyndimovCircuitKit
-  name: syndimov circuit kit
-  description: A kit containing an electronics board with the Syndimov lawset and a Syndicate ID.
-  components:
-  - type: Sprite
-    layers:
-    - state: box_of_doom
-    - state: circuit
-  - type: EntityTableContainerFill
-    containers:
-      storagebase: !type:AllSelector
-        children:
-        - id: SyndimovCircuitBoard
-        - id: SyndicateIDCard
+- type: listing
+  id: UplinkSyndimovCircuitKit
+  name: uplink-syndimov-law-name
+  description: uplink-syndimov-law-desc
+  icon: { sprite: /Textures/Objects/Storage/boxicons.rsi, state: syndicate_circuit }
+  productEntity: SyndimovCircuitKit
+  discountCategory: usualDiscounts
+  discountDownTo:
+    Telecrystal: 6
+  cost:
+    Telecrystal: 8
+  categories:
+  - UplinkDisruption
+  conditions:
+  - !type:StoreWhitelistCondition
+     blacklist:
+       tags:
+       - NukeOpsUplink
 
 - type: listing
   id: UplinkNukieAntimovCircuitBoard

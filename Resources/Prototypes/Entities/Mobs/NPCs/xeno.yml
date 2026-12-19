@@ -226,7 +226,7 @@
     damage:
       types:
         Slash: 12
-       Structural: 30 # Dusk Change: Add structural damage
+        Structural: 30 # Dusk Change: Add structural damage
   - type: Fixtures
     fixtures:
       fix1:
@@ -273,7 +273,7 @@
     damage:
       types:
         Slash: 10
-       Structural: 30 # Dusk Change: Add structural damage
+        Structural: 30 # Dusk Change: Add structural damage
   - type: SlowOnDamage
     speedModifierThresholds:
       50: 0.7
@@ -307,7 +307,7 @@
     damage:
       types:
         Slash: 5
-       Structural: 20 # Dusk Change: Add structural damage
+        Structural: 20 # Dusk Change: Add structural damage
   - type: Fixtures
     fixtures:
       fix1:

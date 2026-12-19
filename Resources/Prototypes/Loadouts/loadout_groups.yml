@@ -1799,6 +1799,7 @@
   loadouts:
   - LizardPlushieReporter
   
+- type: loadoutGroup
   id: ReporterHead
   name: loadout-group-reporter-head
   minLimit: 0
