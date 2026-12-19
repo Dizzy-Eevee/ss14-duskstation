@@ -171,3 +171,16 @@
   effects:
   - !type:ChangeBloodReagentEffect
     reagent: AvaliBlood
+
+- type: trait
+  id: SulfurBlood
+  name: trait-sulfurblood-name
+  description: trait-sulfurblood-desc
+  category: Blood
+  conditions: 
+  - !type:TraitDependencyCondition
+    conflicts:
+    - Synth
+  effects:
+  - !type:ChangeBloodReagentEffect
+    reagent: SulfurBlood

@@ -20,3 +20,5 @@ trait-oilblood-name = Oil Blood
 trait-oilblood-desc = You have oil instead of blood, like IPCs. [color=yellow]NOTE: This is primarily cosmetic.[/color]
 trait-avaliblood-name = Ammonia Blood
 trait-avaliblood-desc = You have purple, ammonia-based blood, like that found in avali. [color=yellow]NOTE: This is primarily cosmetic.[/color]
+trait-sulfurblood-name = Sulfuric Blood
+trait-sulfurblood-desc = You have yellow, sulfur-based blood, like that found in certain canid species. [color=yellow]NOTE: This is primarily cosmetic.[/color]

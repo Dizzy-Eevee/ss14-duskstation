@@ -155,13 +155,15 @@
   id: MobVulpkanin
   name: Urist McArfArf
   components:
-  - type: DamageVisuals
-    damageOverlayGroups:
-      Brute:
-        sprite: Mobs/Effects/brute_damage.rsi
-        color: "#ccac1f"
-      Burn:
-        sprite: Mobs/Effects/burn_damage.rsi
+  # Start Dusk Change: Revert sulfur vulps
+  #- type: DamageVisuals
+  #  damageOverlayGroups:
+  #    Brute:
+  #      sprite: Mobs/Effects/brute_damage.rsi
+  #      color: "#ccac1f"
+  #    Burn:
+  #      sprite: Mobs/Effects/burn_damage.rsi
+  # End Dusk Change
   # Start Dusk Change: Remove messy drinker from vulp
   #- type: MessyDrinker
   #  spillChance: 0.33
@@ -218,11 +220,6 @@
   #     - ReagentId: SulfurBlood
   #       Quantity: 300
   # Dusk Change End
-  - type: Bloodstream
-    bloodReferenceSolution:
-      reagents:
-      - ReagentId: SulfurBlood
-        Quantity: 300
   - type: CreamPied
     sprite:
       sprite: Effects/creampie.rsi
@@ -247,7 +244,7 @@
   abstract: true
   components:
   - type: Sprite
-    sprite: Mobs/Species/Vulpkanin/organs.rsi
+    sprite: Mobs/Species/Human/organs.rsi # Dusk Change: Vulpkanin -> Human, revert sulfur vulps
 
 - type: entity
   id: OrganVulpkaninVisual
