@@ -91,6 +91,7 @@ public sealed partial class HumanoidProfileEditor
             roleLoadout.AddLoadout(loadoutGroup, loadoutProto, _prototypeManager);
             _loadoutWindow.RefreshLoadouts(roleLoadout, session, collection);
             Profile = Profile?.WithLoadout(roleLoadout);
+            _loadoutMetadataEditorDialog?.Dispose(); // Dusk Change: Close Floof item metadata dialog when loadouts selected to prevent issues
             ReloadPreview();
         };
 
@@ -99,8 +100,11 @@ public sealed partial class HumanoidProfileEditor
             roleLoadout.RemoveLoadout(loadoutGroup, loadoutProto, _prototypeManager);
             _loadoutWindow.RefreshLoadouts(roleLoadout, session, collection);
             Profile = Profile?.WithLoadout(roleLoadout);
+            _loadoutMetadataEditorDialog?.Dispose(); // Dusk Change: Close Floof item metadata dialog when loadouts selected to prevent issues
             ReloadPreview();
         };
+
+        OpenLoadoutFloof(jobProto, roleLoadout, roleLoadoutProto, session, collection); // Dusk Change: Floofstation item metadata
 
         JobOverride = jobProto;
         ReloadPreview();
@@ -109,6 +113,7 @@ public sealed partial class HumanoidProfileEditor
         {
             JobOverride = null;
             ReloadPreview();
+            _loadoutMetadataEditorDialog?.Dispose(); // Dusk Change: Close the Floof item metadata dialog when the loadout window is closed
         };
 
         if (Profile is null)
