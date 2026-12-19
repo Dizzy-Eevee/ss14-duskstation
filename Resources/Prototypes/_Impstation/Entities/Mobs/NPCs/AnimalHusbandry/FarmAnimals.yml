@@ -91,10 +91,12 @@
     guides:
     - Chef
     - FoodRecipes
-  - type: GoobAbsorbable
-    biomassRestored: 0.7
-  - type: CowToolProficiency #this was made for ungus, but i'm putting this here in case an admin wants to be cute and give a cow hands
-  - type: AlwaysRevolutionaryConvertible
+  # Start Dusk Change: We don't have these
+  #- type: GoobAbsorbable
+  #  biomassRestored: 0.7
+  #- type: CowToolProficiency #this was made for ungus, but i'm putting this here in case an admin wants to be cute and give a cow hands
+  #- type: AlwaysRevolutionaryConvertible
+  # End Dusk Change
   - type: Grammar
     attributes:
       gender: male
