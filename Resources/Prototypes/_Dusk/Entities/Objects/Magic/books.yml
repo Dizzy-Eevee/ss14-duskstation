@@ -106,9 +106,9 @@
       layers: 
       - state: paper
       - state: cover_strong
-        color: "#285182"
+        color: orchid
       - state: decor_middle
-        color: maroon
+        color: white
       - state: decor_wingette_circle
         color: gold
       - state: detail_rivets
@@ -363,9 +363,9 @@
       layers: 
       - state: paper
       - state: cover_old
-        color: darkgreen
+        color: "#0383CF"
       - state: decor_wingette_flat
-        color: white
+        color: red
       - state: decor_wingette_circle
         color: gold
       - state: detail_rivets
@@ -400,6 +400,20 @@
   name: rgb spellbook
   description: A most prideful spell.
   components:
+    - type: Sprite
+      layers: 
+      - state: paper
+      - state: cover_base
+        color: darkturquoise
+      - state: decor_wingette_flat
+        color: white
+      - state: decor_wingette_circle
+        color: gold
+      - state: detail_rivets
+        color: gold
+      - state: icon_rgb
+        sprite: *duskBookRsi
+        shader: unshaded
     - type: SpellOnTouch
       event: !type:ChangeComponentsSpellEvent
         toAdd:
@@ -426,7 +440,23 @@
   id: DuskEntranceSpellbook
   name: entrance spellbook
   description: Knock knock...
-  components:   
+  components: 
+    - type: Sprite
+      layers: 
+      - state: paper
+      - state: cover_base
+        color: royalblue
+      - state: decor_wingette_flat
+        color: slategray
+      - state: decor_wingette_circle
+        color: gold
+      - state: detail_rivets
+        color: gold
+      - state: detail_bookmark
+        color: red
+      - state: icon_runes
+        sprite: *duskBookRsi
+        shader: unshaded  
     - type: SpellOnTouch
       event: !type:ChangeComponentsSpellEvent
         toAdd:

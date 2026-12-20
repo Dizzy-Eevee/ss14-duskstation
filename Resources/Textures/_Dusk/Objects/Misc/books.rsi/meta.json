@@ -18,6 +18,12 @@
         },
         {
             "name": "icon_banana"
+        },
+        {
+            "name": "icon_rgb"
+        },
+        {
+            "name": "icon_runes"
         }
     ]
 }
