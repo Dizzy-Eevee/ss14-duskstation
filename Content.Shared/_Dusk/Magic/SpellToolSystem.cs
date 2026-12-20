@@ -332,7 +332,7 @@ public sealed partial class SpellToolSystem : EntitySystem
         {
             if (!ev.Message.IsEmpty)
                 ev.Message.PushNewline();
-            ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-charges", ("curColor", charges.LastCharges == 0 ? "red" : charges.LastCharges == charges.MaxCharges ? "cyan" : "yellow"), ("curCharges", charges.LastCharges), ("maxCharges", charges.MaxCharges)));
+            ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-charges", ("curColor", charges.LastCharges == 0 ? "red" : charges.LastCharges == charges.MaxCharges ? "lightblue" : "lightgoldenrodyellow"), ("curCharges", charges.LastCharges), ("maxCharges", charges.MaxCharges)));
         }
 
         if (TryComp<AutoRechargeComponent>(ent, out var recharge))
