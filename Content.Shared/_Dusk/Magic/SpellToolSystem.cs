@@ -138,7 +138,10 @@ public partial class SpellToolSystem : EntitySystem
             return;
 
         if (!_interaction.InRangeUnobstructed(args.User, target, ent.Comp.Range))
+        {
+            _popup.PopupPredicted(Loc.GetString("spell-popup-out-of-range"), null, args.User, args.User);
             return;
+        }
 
         var doAfterTime = ent.Comp.CastTime;
 

@@ -1,5 +1,7 @@
 action-speech-spell-fish = F'SH
 
+spell-popup-out-of-range = Out of range!
+
 spell-popup-start-self = You begin casting the spell...
 spell-popup-start-others = {CAPITALIZE(THE($caster))} begins casting a spell...
 
