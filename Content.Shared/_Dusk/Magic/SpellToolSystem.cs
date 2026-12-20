@@ -310,6 +310,9 @@ public partial class SpellToolSystem : EntitySystem
     private void OnGetExamineVerbs(Entity<SpellToolExaminableComponent> ent, ref GetVerbsEvent<ExamineVerb> args)
     {
         var ev = new SpellToolExamineEvent(new FormattedMessage(), args.User);
+
+        ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine"));
+
         RaiseLocalEvent(ent, ref ev);
 
         if (TryComp<UseDelayComponent>(ent, out var delay))
@@ -326,7 +329,7 @@ public partial class SpellToolSystem : EntitySystem
         {
             if (!ev.Message.IsEmpty)
                 ev.Message.PushNewline();
-            ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-charges", ("charges", charges.MaxCharges)));
+            ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-charges", ("curColor", charges.LastCharges == 0 ? "red" : charges.LastCharges == charges.MaxCharges ? "cyan" : "yellow"), ("curCharges", charges.LastCharges), ("maxCharges", charges.MaxCharges)));
         }
 
         if (TryComp<AutoRechargeComponent>(ent, out var recharge))
@@ -336,7 +339,7 @@ public partial class SpellToolSystem : EntitySystem
             ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-recharge", ("time", recharge.RechargeDuration.TotalSeconds)));
         }
 
-        if (!ev.Message.IsEmpty)
+        if (ev.Message.Count > 1) // If we somehow only have the first line, don't add the examine tab.
             _examine.AddDetailedExamineVerb(args, ent.Comp, ev.Message, "stats", "/Textures/Interface/VerbIcons/smite.svg.192dpi.png", "examine spell stats");
 
     }
