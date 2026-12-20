@@ -309,25 +309,28 @@ public partial class SpellToolSystem : EntitySystem
         var ev = new SpellToolExamineEvent(new FormattedMessage(), args.User);
         RaiseLocalEvent(ent, ref ev);
 
+        if (TryComp<UseDelayComponent>(ent, out var delay))
+        {
+            if (!ev.Message.IsEmpty)
+                ev.Message.PushNewline();
+            if (delay.Delay == TimeSpan.Zero)
+                ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cooldown-none"));
+            else
+                ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cooldown", ("time", delay.Delay.TotalSeconds)));
+        }
+
         if (TryComp<LimitedChargesComponent>(ent, out var charges))
         {
             if (!ev.Message.IsEmpty)
                 ev.Message.PushNewline();
-            ev.Message.AddMarkupPermissive("max charges: " + charges.MaxCharges);
+            ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-charges", ("charges", charges.MaxCharges)));
         }
 
         if (TryComp<AutoRechargeComponent>(ent, out var recharge))
         {
             if (!ev.Message.IsEmpty)
                 ev.Message.PushNewline();
-            ev.Message.AddMarkupPermissive("recharge time: " + recharge.RechargeDuration.TotalSeconds + "s");
-        }
-
-        if (TryComp<UseDelayComponent>(ent, out var delay))
-        {
-            if (!ev.Message.IsEmpty)
-                ev.Message.PushNewline();
-            ev.Message.AddMarkupPermissive("cooldown: " + delay.Delay.TotalSeconds + "s");
+            ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-recharge", ("time", recharge.RechargeDuration.TotalSeconds)));
         }
 
         if (!ev.Message.IsEmpty)
@@ -339,23 +342,32 @@ public partial class SpellToolSystem : EntitySystem
     {
         if (!args.Message.IsEmpty)
             args.Message.PushNewline();
-        args.Message.AddMarkupPermissive("cast time (activate): " + (ent.Comp.CastTime != 0 ? ent.Comp.CastTime + "s" : "instant"));
+        if (ent.Comp.CastTime == 0)
+            args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cast-time-instant", ("method", Loc.GetString("spell-tool-method-activate"))));
+        else
+            args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cast-time", ("method", Loc.GetString("spell-tool-method-activate")), ("time", ent.Comp.CastTime)));
     }
 
     private void OnExamineEventClick(Entity<SpellOnClickComponent> ent, ref SpellToolExamineEvent args)
     {
         if (!args.Message.IsEmpty)
             args.Message.PushNewline();
-        args.Message.AddMarkupPermissive("cast time (click): " + (ent.Comp.CastTime != 0 ? ent.Comp.CastTime + "s" : "instant"));
+        if (ent.Comp.CastTime == 0)
+            args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cast-time-instant", ("method", Loc.GetString("spell-tool-method-click"))));
+        else
+            args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cast-time", ("method", Loc.GetString("spell-tool-method-click")), ("time", ent.Comp.CastTime)));
     }
 
     private void OnExamineEventTouch(Entity<SpellOnTouchComponent> ent, ref SpellToolExamineEvent args)
     {
         if (!args.Message.IsEmpty)
             args.Message.PushNewline();
-        args.Message.AddMarkupPermissive("cast time (click): " + (ent.Comp.CastTime != 0 ? ent.Comp.CastTime + "s" : "instant"));
+        if (ent.Comp.CastTime == 0)
+            args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cast-time-instant", ("method", Loc.GetString("spell-tool-method-touch"))));
+        else
+            args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cast-time", ("method", Loc.GetString("spell-tool-method-touch")), ("time", ent.Comp.CastTime)));
         args.Message.PushNewline();
-        args.Message.AddMarkupPermissive("range: " + ent.Comp.Range);
+        args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-range", ("range", ent.Comp.Range)));
     }
 }
 
