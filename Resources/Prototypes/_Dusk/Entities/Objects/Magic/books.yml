@@ -31,7 +31,7 @@
   id: DuskKnockSpellbook
   name: knock spellbook
   suffix: On Use, Dusk
-  description: Casts the spell Knock, which opens all nearby doors. This does not disrupt the normal function of airlocks, so they will still close on their own after a few moments.
+  description: Who's there?
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -52,6 +52,7 @@
         path: /Audio/Magic/knock.ogg
       sentence: action-speech-spell-knock
       castTime: 0.5
+      tooltip: spell-tooltip-knock
     - type: UseDelay
       delay: 10
     - type: LimitedCharges
@@ -64,7 +65,7 @@
   id: DuskForceWallSpellbook
   name: force wall spellbook
   suffix: On Use, Dusk
-  description: Summons a row of three magical barriers which are intangible to the the caster, but solid for anyone else. They are also solid to any projectiles, including your own, so be mindful that you don't blow yourself up.
+  description: A spellbook for the spell Force Wall.
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -87,6 +88,7 @@
       sound: !type:SoundPathSpecifier
         path: /Audio/Magic/forcewall.ogg
       sentence: action-speech-spell-forcewall
+      tooltip: spell-tooltip-forcewall
     - type: UseDelay
       delay: 20
     - type: LimitedCharges
@@ -98,7 +100,7 @@
   parent: DuskBaseSpellbook
   id: DuskCatPolymorphSpellbook
   name: cat polymorph spellbook
-  description: Transforms you into a cat.
+  description: Meow.
   components:  
     - type: Sprite
       layers: 
@@ -117,12 +119,13 @@
     - type: SpellOnUse
       event: !type:PolymorphActionEvent
         protoId: LibrarianCat
+      tooltip: spell-tooltip-cat
 
 - type: entity
   parent: DuskBaseSpellbook
   id: DuskCancerMousePolymorphSpellbook
   name: cancer mouse polymorph spellbook
-  description: Transforms you into a cancerous mouse. While moving, you will leave a constant trail of glowing radium footprints.
+  description: Become everyone's favorite rodent friend from reactor 3.
   components:   
     - type: Sprite
       layers:
@@ -142,12 +145,13 @@
       event: !type:PolymorphActionEvent
         protoId: LibrarianMouseCancer
       castTime: 1
+      tooltip: spell-tooltip-cancermouse
 
 - type: entity
   parent: DuskBaseSpellbook
   id: DuskSharkminnowPolymorphSpellbook
   name: sharkminnow polymorph spellbook
-  description: Transforms you into a sharkminnow.
+  description: Traumatize your local salvage specialist.
   components:   
     - type: Sprite
       layers:
@@ -168,6 +172,7 @@
       event: !type:PolymorphActionEvent
         protoId: LibrarianShark
       castTime: 1
+      tooltip: spell-tooltip-sharkminnow
 
 # On-click
 
@@ -198,6 +203,7 @@
         prototype: BulletRocket
       sound: !type:SoundPathSpecifier
         path: /Audio/Weapons/Guns/Gunshots/rpgfire.ogg
+      tooltip: spell-tooltip-mundanemissile
     - type: LimitedCharges
       maxCharges: 2
     - type: AutoRecharge
@@ -210,7 +216,7 @@
   id: DuskBlinkSpellbook
   name: blink spellbook
   suffix: On Click, Dusk
-  description: Teleports the caster to the chosen location. Requires line of sight, but can go through transparent structures like windows.
+  description: Better than walking.
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -229,6 +235,7 @@
       sound: !type:SoundPathSpecifier
         path: /Audio/Magic/blink.ogg
       castTime: 0.5
+      tooltip: spell-tooltip-blink
     - type: LimitedCharges
       maxCharges: 2
     - type: AutoRecharge
@@ -241,7 +248,7 @@
   id: DuskFireballSpellbook
   name: fireball spellbook
   suffix: On Click, Dusk
-  description: Launches an explosive fireball at the chosen location. Remember that fire is incapable of distinguishing friend from foe.
+  description: Responsible for 85% of wizard deaths in the last decade.
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -264,6 +271,7 @@
       sound: !type:SoundPathSpecifier
         path: /Audio/Magic/fireball.ogg
       sentence: action-speech-spell-fireball
+      tooltip: spell-tooltip-fireball
     - type: LimitedCharges
       maxCharges: 2
     - type: AutoRecharge
@@ -275,7 +283,7 @@
   parent: DuskBaseSpellbook
   id: DuskSpawnSpellbook
   name: summon magicarp spellbook
-  description: Summons a single magical carp at the chosen location, which will immediately begin to attack anything in the area. Has no cooldown between casts.
+  description: You know what that means...
   components:
     - type: Sprite
       layers:
@@ -299,6 +307,7 @@
           amount: 1
         offset: 0, 0
       sentence: action-speech-spell-fish
+      tooltip: spell-tooltip-magicarp
     - type: LimitedCharges
       maxCharges: 3
     - type: UseDelay
@@ -311,7 +320,7 @@
   id: DuskSmiteSpellbook
   name: smite spellbook
   suffix: On Click, Dusk
-  description: Casts the spell Smite, which renders the target into a pile of blood and organs. Requires an extended period of physical contact between caster and target.
+  description: EI NATH!
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -340,6 +349,7 @@
       castTime: 6
       startCastPopupTarget: smite-popup-start-target
       startCastPopupTargetOthers: smite-popup-start-target-others
+      tooltip: spell-tooltip-smite
     - type: LimitedCharges
       maxCharges: 1
 
@@ -347,7 +357,7 @@
   parent: DuskBaseSpellbook
   id: DuskCluwneSpellbook
   name: cluwne curse spellbook
-  description: Curses the target with a fate worse than death. Has a fairly long range, but requires that the target remain within that range for its entire lengthy cast period.
+  description: A fate worse than death.
   components:
     - type: Sprite
       layers: 
@@ -382,12 +392,13 @@
         components:
         - Cluwne
       castTime: 10
+      tooltip: spell-tooltip-cluwne
 
 - type: entity
   parent: DuskBaseSpellbook
   id: DuskRGBSpellbook
   name: rgb spellbook
-  description: Enchants a targeted light source to slowly cycle through the rainbow of colour. 
+  description: A most prideful spell.
   components:
     - type: SpellOnTouch
       event: !type:ChangeComponentsSpellEvent
@@ -402,6 +413,7 @@
       blacklist:
         components:
         - RgbLightController
+      tooltip: spell-tooltip-rgb
     - type: LimitedCharges
       maxCharges: 25
     - type: AutoRecharge
@@ -413,7 +425,7 @@
   parent: DuskBaseSpellbook
   id: DuskEntranceSpellbook
   name: entrance spellbook
-  description: Transforms the targeted wall or airlock into a low-tech metal door. Very short range.
+  description: Knock knock...
   components:   
     - type: SpellOnTouch
       event: !type:ChangeComponentsSpellEvent
@@ -435,6 +447,7 @@
         tags:
         - Wall
       castTime: 1
+      tooltip: spell-tooltip-entrance
     - type: TriggerOnInteractUsing
       targetUsed: false
     - type: LimitedCharges

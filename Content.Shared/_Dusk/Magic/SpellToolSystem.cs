@@ -21,6 +21,7 @@ using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 using Robust.Shared.Utility;
+using static Content.Shared.Examine.ExaminedEvent;
 
 namespace Content.Shared._Dusk.Magic;
 
@@ -55,6 +56,8 @@ public partial class SpellToolSystem : EntitySystem
         SubscribeLocalEvent<SpellOnUseComponent, SpellToolExamineEvent>(OnExamineEventUse);
         SubscribeLocalEvent<SpellOnClickComponent, SpellToolExamineEvent>(OnExamineEventClick);
         SubscribeLocalEvent<SpellOnTouchComponent, SpellToolExamineEvent>(OnExamineEventTouch);
+
+        SubscribeLocalEvent<SpellToolExaminableComponent, ExaminedEvent>(OnExamined);
     }
     #region On-use Spells
     private void OnUse(Entity<SpellOnUseComponent> ent, ref UseInHandEvent args)
@@ -304,6 +307,7 @@ public partial class SpellToolSystem : EntitySystem
         _audio.PlayPredicted(sound, caster, caster); //TODO: #43535 fixes projectile spells not playing their audio for the client.
     }
 
+    #region Examine
     /// <summary>
     /// Adds stat detail window to all spellbooks
     /// </summary>
@@ -340,7 +344,7 @@ public partial class SpellToolSystem : EntitySystem
         }
 
         if (ev.Message.Count > 1) // If we somehow only have the first line, don't add the examine tab.
-            _examine.AddDetailedExamineVerb(args, ent.Comp, ev.Message, "stats", "/Textures/Interface/VerbIcons/smite.svg.192dpi.png", "examine spell stats");
+            _examine.AddDetailedExamineVerb(args, ent.Comp, ev.Message, "stats", "/Textures/Interface/VerbIcons/dot.svg.192dpi.png", "examine spell stats");
 
     }
 
@@ -375,6 +379,20 @@ public partial class SpellToolSystem : EntitySystem
         args.Message.PushNewline();
         args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-range", ("range", ent.Comp.Range)));
     }
+
+    private void OnExamined(Entity<SpellToolExaminableComponent> ent, ref ExaminedEvent args)
+    {
+        using (args.PushGroup(nameof(SpellToolExaminableComponent), 100))
+        {
+            if (TryComp<SpellOnUseComponent>(ent, out var use))
+                args.PushMarkup(Loc.GetString(use.Tooltip));
+            if (TryComp<SpellOnClickComponent>(ent, out var click))
+                args.PushMarkup(Loc.GetString(click.Tooltip));
+            if (TryComp<SpellOnTouchComponent>(ent, out var touch))
+                args.PushMarkup(Loc.GetString(touch.Tooltip));
+        }
+    }
+    #endregion
 }
 
 /// <summary>

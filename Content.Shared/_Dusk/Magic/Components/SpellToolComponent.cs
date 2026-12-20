@@ -83,6 +83,13 @@ public partial class SpellToolComponent : Component
     /// </summary>
     [DataField]
     public PopupType CastPopupType = PopupType.Small;
+
+
+    /// <summary>
+    /// A tooltip describing the spell, to display in the main examine window.
+    /// </summary>
+    [DataField(required: true)] // Describe your damn spells.
+    public LocId Tooltip;
 }
 
 /// <summary>
