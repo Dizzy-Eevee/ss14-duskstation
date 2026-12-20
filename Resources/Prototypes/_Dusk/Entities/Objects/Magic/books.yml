@@ -432,7 +432,7 @@
         toAdd:
         # Fucked up and evil yaml spaghetti
         - type: PolymorphOnTrigger
-          polymorph: LibrarianWallDoorMetal
+          polymorph: LibrarianWallRunicDoor
         - type: RepeatingTrigger
           delay: 0
           nextTrigger: 999

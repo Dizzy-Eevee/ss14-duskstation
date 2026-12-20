@@ -1,0 +1,45 @@
+# Used by Entrance spellbook to make cleaning up evidence harder.
+- type: entity
+  parent: BaseMaterialDoorNavMap
+  id: RunicDoor
+  name: runic door
+  description: A heavy door made of gold with glowing runes. Seems magical.
+  components:
+  - type: Sprite
+    sprite: _Dusk/Structures/Doors/runic_door.rsi
+    layers:
+    - state: closed
+      map: ["enum.DoorVisualLayers.Base"]
+    - state: closed_unlit
+      shader: unshaded
+      map: ["enum.DoorVisualLayers.BaseUnlit"]
+  - type: Construction
+    graph: DoorGraph
+    node: goldDoor
+  - type: GlowingDoor
+    openUnlitVisible: true
+  - type: RCDDeconstructable
+    cost: 6
+    delay: 20
+  - type: Destructible
+    thresholds:
+    - trigger: # Overkill threshold
+        !type:DamageTrigger
+        damage: 1000
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+    - trigger:
+        !type:DamageTrigger
+        damage: 500 # Bulky
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          IngotGold1:
+            min: 3
+            max: 5

@@ -1,8 +1,8 @@
 # For the Librarian's entrance spellbook, to make cleaning up the evidence harder
 - type: polymorph
-  id: LibrarianWallDoorMetal
+  id: LibrarianWallRunicDoor
   configuration:
-    entity: MetalDoor # TODO: Replace this with a new door type with unique sprites and multiple steps to deconstruct
+    entity: RunicDoor
     forced: true
     inventory: None
     transferName: false
