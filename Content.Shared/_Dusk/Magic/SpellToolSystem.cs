@@ -21,7 +21,6 @@ using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 using Robust.Shared.Utility;
-using static Content.Shared.Examine.ExaminedEvent;
 
 namespace Content.Shared._Dusk.Magic;
 
@@ -29,7 +28,7 @@ namespace Content.Shared._Dusk.Magic;
 /// System for handling spell usage by <see cref="SpellOnUseComponent"/>, <see cref="SpellOnClickComponent"/>, and <see cref="SpellOnTouchComponent"/>.
 /// The spells themselves are handled in <see cref="SharedMagicSystem"/>, not here.
 /// </summary>
-public partial class SpellToolSystem : EntitySystem
+public sealed partial class SpellToolSystem : EntitySystem
 {
     [Dependency] private SharedChatSystem _chat = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
