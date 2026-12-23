@@ -1,0 +1,15 @@
+# orchid for click/touch, mediumturquoise for use.
+
+spell-tooltip-smite = [color=orchid]On click, gibs the targeted entity.[/color]
+spell-tooltip-blink = [color=orchid]On click, attempts to teleport the caster to the targeted position. Requires line of sight, but can go through transparent structures like windows.[/color]
+spell-tooltip-knock = [color=mediumturquoise]On using in hand, opens all doors within both 10 tiles and line of sight of the caster. This does not disable airlocks, and they will close on their own as normal after a few seconds.[/color]
+spell-tooltip-forcewall = [color=mediumturquoise]On using in hand, creates a row of three walls in front of and perpendicular to the caster. These walls are intangible to the caster, but solid to everything else—Includinng your own projectiles.[/color]
+spell-tooltip-cat = [color=mediumturquoise]On using in hand, transforms the user into a cat.[/color]
+spell-tooltip-cancermouse = [color=mediumturquoise]On using in hand, transforms the caster into a brightly glowing green mouse. While in this form, you will be able to sneak under doors, but will leave behind a trail of glowing green footprints.[/color]
+spell-tooltip-sharkminnow = [color=mediumturquoise]On using in hand, transforms the caster into a sharkminnow.[/color]
+spell-tooltip-mundanemissile = [color=orchid]On click, fires an RPG. Can space tiles.[/color]
+spell-tooltip-fireball = [color=orchid]On click, launches an explosive fireball towards the targeted position. At its epicentre, the blast is capable of dealing over 200 damage, killing most things instantly (including yourself, if you aren't careful).[/color]
+spell-tooltip-magicarp = [color=orchid]On click, summons a magicarp at the targeted position. These magicarp are hostile to all non-carp life, including you.[/color]
+spell-tooltip-cluwne = [color=orchid]On click, turns the targeted entity into a cluwne. Cluwnes will recieve 100 Genetic damage upon death, rendering them revivable only through cloning.[/color]
+spell-tooltip-rgb = [color=orchid]On click, enchants a targeted light to slowly shift through the rainbow. Works on anything that glows, including things like PDAs![/color]
+spell-tooltip-entrance = [color=orchid]On click, turns the targeted wall or airlock into a runic door. This door is not powered and can be opened with no resistance, but is highly resilient and cannot be deconstructed through normal means, making it difficult to conceal this spell's usage.[/color]

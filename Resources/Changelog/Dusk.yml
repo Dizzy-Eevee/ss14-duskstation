@@ -1,5 +1,4 @@
-﻿Order: 0
-Entries:
+﻿Entries:
 - author: BlueMoon059
   changes:
   - message: Randomly generated Rodentia now have names instead of generating an error
@@ -2794,3 +2793,180 @@ Entries:
   id: 296
   time: '2026-12-02T02:41:06.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/441
+- author: CollectionOfBones128, Dizzy-Eevee
+  changes:
+  - message: BoxStation has been renamed to DuskStation!
+    type: Tweak
+  id: 297
+  time: '2026-12-03T07:26:24.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/446
+- author: Dizzy-Eevee, AraiMaia
+  changes:
+  - message: Players in zero gravity (including flying harpies) will no longer get
+      dirty shoes from flying over a puddle.
+    type: Fix
+  id: 298
+  time: '2026-12-04T23:26:17.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/450
+- author: Dizzy-Eevee
+  changes:
+  - message: The festive spirit has arrived at all NanoTrasen stations!
+    type: Add
+  id: 299
+  time: '2026-12-04T23:31:41.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/449
+- author: Dizzy-Eevee, Psymbiote
+  changes:
+  - message: Morty and Morticia have been given new sprites.
+    type: Tweak
+  id: 300
+  time: '2026-12-07T16:58:00.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/443
+- author: Dizzy-Eevee
+  changes:
+  - message: Mobs will no longer turn to ash immediately upon reaching 1500 heat damage.
+      Instead, they must now additionally reach an internal temperature of 1250k or
+      higher, or be affected by the "vulnerability to ashing" status effect (inflicted
+      for 10 seconds after contact with phlogiston, napalm, or chlorine trifluoride).
+    type: Tweak
+  - message: Being on fire will no longer increase internal temperature beyond 1000k.
+    type: Tweak
+  - message: All but the hottest reagent fires should now be somewhat less deadly.
+    type: Tweak
+  - message: The maximum possible heat output of reagent fires has been decreased
+      by about 15% to avoid raising atmosphere temperature above the ashing threshold.
+    type: Tweak
+  - message: Vox will no longer turn into fried chicken instead of ash.
+    type: Remove
+  id: 301
+  time: '2026-12-07T17:16:33.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/461
+- author: CollectionOfBones128, TheGrimBeeper, msTheowo, ATDoop, MattFright
+  changes:
+  - message: Natural Artifacts have been overhauled to use the standard artifact UI
+    type: Tweak
+  - message: Natural Artifacts and Reticulated Artifacts can now use the same nodes
+    type: Tweak
+  - message: Certain artifact nodes have had their effect obscured
+    type: Tweak
+  - message: New guidebook pages were added for the dual artifact system, courtesy
+      of ImpStation
+    type: Add
+  - message: Added the Advanced Node Scanner, which links into the artifact analyzer
+      pad for greater control, information, and points from all artifacts
+    type: Add
+  - message: There is now a Piano Mimic
+    type: Add
+  - message: Sentient Artifacts can now bite you
+    type: Tweak
+  - message: Reduced the ghostrole timer for Sentient Artifacts
+    type: Tweak
+  - message: A handful of new triggers and effects were added for all artifacts
+    type: Add
+  - message: Some artifact trigger and effects frequencies have been tweaked
+    type: Tweak
+  id: 302
+  time: '2026-12-09T05:08:39.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/451
+- author: Dizzy-Eevee
+  changes:
+  - message: Added a recipe for Bad.
+    type: Fix
+  id: 303
+  time: '2026-12-10T03:42:20.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/466
+- author: Dizzy-Eevee, Nesoryo, Nikovnik, kotobdev, nkokic
+  changes:
+  - message: Added unique typing indicators for whispering, emoting, speaking on radio,
+      speaking in OOC/LOOC, and writing on paper.
+    type: Add
+  id: 304
+  time: '2026-12-10T04:02:23.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/467
+- author: Dizzy-Eevee, yesteryuri
+  changes:
+  - message: Light tubes fit in trash bags again.
+    type: Fix
+  id: 305
+  time: '2026-12-10T23:12:27.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/469
+- author: CollectionOfBones128, Arimah, JojyAsmir
+  changes:
+  - message: All xenoartifact effects are now obscured by default. Activating a node
+      unobscures its effect.
+    type: Tweak
+  id: 306
+  time: '2026-12-12T03:41:12.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/471
+- author: CollectionOfBones128
+  changes:
+  - message: Artifact effects and triggers have received a minor cleanup
+    type: Tweak
+  id: 307
+  time: '2026-12-12T04:49:40.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/473
+- author: BlueMoon059
+  changes:
+  - message: Stun Batons no longer do stamina damage on throwing.
+    type: Remove
+  - message: Disablers now have 12 shots in their magazine (up from 10).
+    type: Tweak
+  - message: Disablers now stun in 4 shots, up from 3.
+    type: Tweak
+  - message: Stun Batons now stun in 4 hits, up from 3.
+    type: Tweak
+  id: 308
+  time: '2026-12-15T17:19:15.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/476
+- author: Dizzy-Eevee
+  changes:
+  - message: The iron rock asteroid that spawns at the start of each round will now
+      include the phrase "Abandoned Research Complex" in its name.
+    type: Tweak
+  - message: Added AAC tablet phrases to refer to the ARC.
+    type: Add
+  id: 309
+  time: '2026-12-16T00:46:35.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/481
+- author: Dizzy-Eevee
+  changes:
+  - message: Most nonhumanoid mobs will now face towards the item they're dragging,
+      rather than away from it. Kobolds, monkeys, and scurrets still utilize their
+      tails and thus face away.
+    type: Tweak
+  id: 310
+  time: '2026-12-17T21:29:52.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/483
+- author: Dizzy-Eevee
+  changes:
+  - message: Removed the Weh-pet and Lyrebird implanters.
+    type: Remove
+  - message: Harpies can now learn to mimic the sounds of any instrument in the game
+      by right-clicking them and selecting "Memorize Sound". Memorizing the sound
+      of a DAW allows toggling of DAW mode at will.
+    type: Add
+  - message: Adjusted the names of Harpies' starting instruments to match the format
+      of instruments learned through the new mimicry system.
+    type: Tweak
+  id: 311
+  time: '2026-12-17T21:29:18.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/484
+- author: BlueMoon059
+  changes:
+  - message: Mutagen can now be produced by the biomass fabricator, and is no longer
+      locked behind emagging the device.
+    type: Tweak
+  id: 312
+  time: '2026-12-19T04:12:43.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/485
+- author: BlueMoon059
+  changes:
+  - message: Chief Engineers now have access to the workboots as a shoe loadout option.
+    type: Add
+  - message: Atmospheric Technicians now have access to the workboots as a shoe loadout
+      option.
+    type: Add
+  id: 313
+  time: '2026-12-21T22:30:56.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/490
+Order: -1

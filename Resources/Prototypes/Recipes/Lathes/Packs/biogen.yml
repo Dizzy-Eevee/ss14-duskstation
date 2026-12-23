@@ -21,6 +21,7 @@
   - BioGenLeft4Zed
   - BioGenEZNutrient
   - BioGenRobustHarvest
+  - BioGenUnstableMutagen # Dusk Change - Adds mutagen to standard biogen inventory
   - BioGenDiseaseSwab
 
 - type: latheRecipePack
@@ -31,7 +32,9 @@
   - BioGenPaper
   - BioGenPaperRolling1
 
-- type: latheRecipePack
-  id: BioGenEmagStatic
-  recipes:
-  - BioGenUnstableMutagen
+# Dusk Start - Removes functionality, moves to basic inventory.
+#- type: latheRecipePack
+#  id: BioGenEmagStatic
+#  recipes:
+#  - BioGenUnstableMutagen
+# Dusk End - Removes functionality, moves to basic inventory.

@@ -581,7 +581,7 @@
     - BioGenMaterialsStatic
   - type: EmagLatheRecipes
     emagStaticPacks:
-    - BioGenEmagStatic
+#   - BioGenEmagStatic Dusk - removes functionality as its now part of the normal inventory.
     - HostileCubesStatic
 
 - type: entity

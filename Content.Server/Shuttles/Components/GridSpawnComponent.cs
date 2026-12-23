@@ -59,6 +59,13 @@ public interface IGridSpawnGroup
     /// Should we add this to the station's grids (if possible / relevant).
     /// </summary>
     public bool StationGrid { get; set; }
+
+    // Start Dusk Change: Allow better grid name customization
+    /// <summary>
+    /// The FTL string to use for name formatting. "{name}" for no formatting.
+    /// </summary>
+    public LocId NameFormat { get; }
+    // End Dusk Change
 }
 
 [DataRecord]
@@ -94,6 +101,11 @@ public sealed partial class DungeonSpawnGroup : IGridSpawnGroup
 
     /// <inheritdoc />
     public bool StationGrid { get; set; } = false;
+
+    // Start Dusk Change: Allow better grid name customization
+    /// <inheritdoc />
+    public LocId NameFormat { get; } = "grid-name-format-default";
+    // End Dusk Change
 }
 
 [DataRecord]
@@ -113,6 +125,11 @@ public sealed partial class GridSpawnGroup : IGridSpawnGroup
     public bool Hide { get; set; } = false;
     public bool NameGrid { get; set; } = true;
     public bool StationGrid { get; set; } = true;
+
+    // Start Dusk Change: Allow better grid name customization
+    /// <inheritdoc />
+    public LocId NameFormat { get; } = "grid-name-format-default";
+    // End Dusk Change
 }
 
 

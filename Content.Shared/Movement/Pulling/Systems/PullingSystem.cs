@@ -58,6 +58,7 @@ public sealed class PullingSystem : EntitySystem
     // Start Dusk Change: Rotate to face pulled entities
     [Dependency] private readonly RotateToFaceSystem _rotate = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
+    private EntityQuery<PullableComponent> _pullableQuery = default!;
     // End Dusk Change
 
     public override void Initialize()
@@ -76,7 +77,6 @@ public sealed class PullingSystem : EntitySystem
         SubscribeLocalEvent<PullableComponent, StopBeingPulledAlertEvent>(OnStopBeingPulledAlert);
         SubscribeLocalEvent<PullableComponent, GetInteractingEntitiesEvent>(OnGetInteractingEntities);
 
-        SubscribeLocalEvent<PullerComponent, PullStartedMessage>(OnStartPulling); // Dusk Change: Rotate to face pulled entities
         SubscribeLocalEvent<PullerComponent, MobStateChangedEvent>(OnStateChanged, after: [typeof(MobThresholdSystem)]);
         SubscribeLocalEvent<PullerComponent, AfterAutoHandleStateEvent>(OnAfterState);
         SubscribeLocalEvent<PullerComponent, EntGotInsertedIntoContainerMessage>(OnPullerContainerInsert);
@@ -92,6 +92,8 @@ public sealed class PullingSystem : EntitySystem
         SubscribeLocalEvent<PullableComponent, StrappedEvent>(OnBuckled);
         SubscribeLocalEvent<PullableComponent, BuckledEvent>(OnGotBuckled);
         SubscribeLocalEvent<ActivePullerComponent, TargetHandcuffedEvent>(OnTargetHandcuffed);
+
+        _pullableQuery = GetEntityQuery<PullableComponent>(); // Dusk Change: Rotate to face pulled entities
 
         CommandBinds.Builder
             .Bind(ContentKeyFunctions.ReleasePulledObject, InputCmdHandler.FromDelegate(OnReleasePulledObject, handle: false))
@@ -113,31 +115,24 @@ public sealed class PullingSystem : EntitySystem
             if (puller.Pulling == null)
                 continue;
 
-            var pulling = puller.Pulling.Value;
+            var pulled = puller.Pulling.Value;
 
-            if (!TryComp(uid, out TransformComponent? xform) || !TryComp(pulling, out TransformComponent? pullingXform))
+            if (!TryComp(uid, out TransformComponent? xform) || !TryComp(pulled, out TransformComponent? pulledXform))
                 continue; // How did we get here?
 
             if (!_timing.ApplyingState)
                 EnsureComp<NoRotateOnMoveComponent>(uid);
 
-            var pulledCoords = _transform.GetMapCoordinates(pulling, pullingXform).Position;
+            var pulledCoords = _transform.GetMapCoordinates(pulled, pulledXform).Position;
             var pullerCoords = _transform.GetMapCoordinates(uid, xform).Position;
 
             var angle = (pulledCoords - pullerCoords).ToWorldAngle().GetCardinalDir().ToAngle();
-            if (!puller.FaceTowards)
+            _pullableQuery.TryComp(pulled, out var pulledComp);
+            if (!puller.FaceTowards || (pulledComp != null && !pulledComp.FaceTowards))
                 angle = angle.Opposite();
 
             _rotate.TryFaceAngle(uid, angle, xform);
         }
-    }
-    private void OnStartPulling(Entity<PullerComponent> ent, ref PullStartedMessage args)
-    {
-        if (!TryComp<PullableComponent>(ent.Comp.Pulling, out var pulling))
-            return; //How?
-
-        ent.Comp.FaceTowards = ent.Comp.NeedsHands ? pulling.FaceTowards : false; // Hands-free pulling (i.e. lizard/scurret tail pull) always faces away.
-
     }
     // End Dusk Change
 

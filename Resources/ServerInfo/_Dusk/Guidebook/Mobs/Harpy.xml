@@ -19,7 +19,7 @@
   - Very fast in zero-G, but struggle with precise control.
   - Uses their talons to deal Piercing damage.
   - Can imitate around 70% of the game's sound library through a huge list of voice emotes.
-  - They can "Sing" midis by imitating instruments. Right click yourself to select an instrument.
+  - Can play MIDI files by imitating instruments. You will begin each round with a small selection of instrument sounds, which can be selected by right-clicking on yourself. New sounds can be learned by right-clicking on an instrument and selecting "Memorize Sound". Memorizing the sound of a DAW will allow you to toggle DAW mode at will.
 
   ## Special
 
