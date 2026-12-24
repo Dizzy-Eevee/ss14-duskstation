@@ -82,7 +82,7 @@
     - Adrenaline
   - type: Identity
   - type: IdExaminable
-  - type: Internals
+  #- type: Internals # Dusk Change: Move Internals to BaseSpeciesMobOrganic
   - type: FloatingVisuals
   - type: Climbing
   - type: Cuffable
@@ -240,3 +240,4 @@
     alternateState: Standing
   - type: StunVisuals
   - type: FootprintOwner # Dusk Change: starcup footprints
+  - type: Internals # Dusk Change: Moved from BaseSpeciesMob
