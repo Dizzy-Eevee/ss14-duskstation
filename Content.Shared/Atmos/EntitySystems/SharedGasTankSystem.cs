@@ -67,6 +67,11 @@ public abstract class SharedGasTankSystem : EntitySystem
 
     private void OnGetActions(EntityUid uid, GasTankComponent component, GetItemActionsEvent args)
     {
+        // Start Dusk Change: Don't add action if the mob can't toggle internals
+        if (!HasComp<InternalsComponent>(args.User))
+            return;
+        // End Dusk Change
+
         args.AddAction(ref component.ToggleActionEntity, component.ToggleAction);
         Dirty(uid, component);
     }
