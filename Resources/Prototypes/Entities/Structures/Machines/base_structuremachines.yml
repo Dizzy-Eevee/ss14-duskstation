@@ -54,6 +54,13 @@
   - type: LightningTarget
     priority: 1
   - type: TooShortForUiBlacklist # Dusk Change: Allulalo blacklist
+  # Start Dusk Change: Machine hit sparks
+  - type: SparkOnHit
+    effect: DuskSparks
+    minDamage: 4
+    sound:
+      collection: sparks
+  # End Dusk Change
 
 - type: entity
   abstract: true

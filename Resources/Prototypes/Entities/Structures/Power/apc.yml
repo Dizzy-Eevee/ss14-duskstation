@@ -160,6 +160,13 @@
     - VoltageNetworks
     - Power
   - type: TooShortForUiBlacklist # Dusk Change: Allulalo blacklist
+  # Start Dusk Change: Machine hit sparks
+  - type: SparkOnHit
+    effect: DuskSparksOffset
+    minDamage: 4
+    sound:
+      collection: sparks
+  # End Dusk Change
 
 # APC under construction
 - type: entity

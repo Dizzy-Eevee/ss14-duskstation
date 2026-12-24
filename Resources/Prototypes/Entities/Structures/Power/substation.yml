@@ -68,6 +68,13 @@
     volume: -5
     sound:
       path: /Audio/Ambience/Objects/buzzing.ogg
+  # Start Dusk Change: Machine hit sparks
+  - type: SparkOnHit
+    effect: DuskSparks
+    minDamage: 4
+    sound:
+      collection: sparks
+  # End Dusk Change
 
 # Base substation
 - type: entity

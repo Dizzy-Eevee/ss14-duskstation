@@ -7,6 +7,8 @@
 
   An IPC's punch deals 6 blunt damage.
 
+  When IPCs are damaged, they have a chance to let off a spray of sparks, which can ignite nearby flammable gases or reagents. The chance scales with the damage taken, with 20 or more damage from a single hit guaranteeing sparks.
+
   ## Recharging an IPC
    <Box>
     <GuideEntityEmbed Entity="APCBasic" Caption="APC Terminal"/>

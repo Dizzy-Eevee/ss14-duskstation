@@ -178,6 +178,13 @@
   - type: StaticPrice
     price: 150
   - type: PryUnpowered
+  # Start Dusk Change: Machine hit sparks
+  - type: SparkOnHit
+    effect: DuskSparksOffset
+    minDamage: 4
+    sound:
+      collection: sparks
+  # End Dusk Change
 
 - type: entity
   id: BaseSecureWindoor
