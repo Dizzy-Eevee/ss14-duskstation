@@ -29,8 +29,6 @@ public sealed partial class ParticleOnEventSystem : EntitySystem // Dusk Change:
         SubscribeLocalEvent<ParticleOnThrownComponent, ComponentShutdown>(OnThrownShutdown);
 
         SubscribeLocalEvent<ParticleOnGunShotProjectileComponent, AmmoShotEvent>(OnGunShotProjectile);
-
-        DuskInit(); // Dusk Change: Dusk init
     }
 
     private void OnThrown(Entity<ParticleOnThrownComponent> ent, ref ThrownEvent args)

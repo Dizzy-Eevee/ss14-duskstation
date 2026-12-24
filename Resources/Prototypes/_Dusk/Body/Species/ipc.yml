@@ -327,10 +327,9 @@
     - !type:PlaySoundBehavior
       sound:
         collection: MeatLaserImpact
-  - type: ParticleOnHit
+  - type: SparkOnHit
     effect: DuskSparks
     minDamage: 4
-    chance: 60
     damageTypes:
       - Blunt
       - Slash

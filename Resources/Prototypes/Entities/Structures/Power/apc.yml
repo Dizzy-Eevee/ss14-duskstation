@@ -161,10 +161,9 @@
     - Power
   - type: TooShortForUiBlacklist # Dusk Change: Allulalo blacklist
   # Start Dusk Change: Machine hit sparks
-  - type: ParticleOnHit
+  - type: SparkOnHit
     effect: DuskSparksOffset
     minDamage: 4
-    chance: 75
     sound:
       collection: sparks
   # End Dusk Change

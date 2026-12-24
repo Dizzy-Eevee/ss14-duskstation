@@ -24,7 +24,7 @@
     graph: LightStringFixture
     node: emptyStringLight
   # Start Dusk Change: Emit particles on light break
-  - type: ParticleOnLightBreak
+  - type: SparkOnLightBreak
     effects:
     - DuskSparksShowerCenter
     - DuskSparksShowerCenter2

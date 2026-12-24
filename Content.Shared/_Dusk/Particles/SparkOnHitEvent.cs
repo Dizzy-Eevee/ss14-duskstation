@@ -7,19 +7,27 @@ using System.Numerics;
 namespace Content.Shared._Dusk.Particles;
 
 [Serializable, NetSerializable]
-public sealed class ParticleOnHitEvent : EntityEventArgs
+public sealed class SparkOnHitEvent : EntityEventArgs
 {
     public MapCoordinates Coordinates;
     public ProtoId<ParticleEffectPrototype> Effect;
     public NetEntity Entity;
     public Color? ColorOverride;
     public Vector2? SpawnOffset;
-    public ParticleOnHitEvent(ProtoId<ParticleEffectPrototype> effect, MapCoordinates coords, NetEntity ent, Color? colorOverride, Vector2? spawnOffset)
+    public Color LightColor;
+    public float LightRadius;
+    public float LightEnergy;
+    public float LightDuration;
+    public SparkOnHitEvent(ProtoId<ParticleEffectPrototype> effect, MapCoordinates coords, NetEntity ent, Color? colorOverride, Vector2? spawnOffset, Color lightColor, float lightRadiuus, float lightEnergy, float lightDuration)
     {
         Effect = effect;
         Coordinates = coords;
         Entity = ent;
         ColorOverride = colorOverride;
         SpawnOffset = spawnOffset;
+        LightColor = lightColor;
+        LightRadius = lightRadiuus;
+        LightEnergy = lightEnergy;
+        LightDuration = lightDuration;
     }
 }

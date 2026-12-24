@@ -86,7 +86,9 @@
   - type: PlacementReplacement
     key: lights
   # Start Dusk Change: Emit particles on light break
-  - type: ParticleOnLightBreak
+  - type: SparkOnLightBreak
+    lightDuration: 0.24
+    lightEnergy: 4
     effects:
     - DuskSparksShower
     - DuskSparksShower2

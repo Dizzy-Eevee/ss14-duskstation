@@ -38,7 +38,7 @@ public abstract class SharedPoweredLightSystem : EntitySystem
     [Dependency] private readonly SharedPointLightSystem _pointLight = default!;
     [Dependency] private readonly SharedStorageSystem _storage = default!;
     [Dependency] private readonly SharedDeviceLinkSystem _deviceLink = default!;
-    [Dependency] private readonly INetManager _net = default!; // Dusk Change: Netmanager for particle prediction
+    [Dependency] private readonly INetManager _net = default!; // Dusk Change: Light break particles
 
     private static readonly TimeSpan ThunkDelay = TimeSpan.FromSeconds(2);
     public const string LightBulbContainer = "light_bulb";
@@ -251,7 +251,7 @@ public abstract class SharedPoweredLightSystem : EntitySystem
             return false;
 
         // break it
-        // Start Dusk Change: Raise event on light break
+        // Start Dusk Change: Spark on light break
         if (_net.IsClient)
         {
             var ev = new PredictedLightBreakEvent();
@@ -262,6 +262,7 @@ public abstract class SharedPoweredLightSystem : EntitySystem
             var net = GetNetEntity(uid);
             var ev = new LightBreakEvent(net);
             RaiseNetworkEvent(ev);
+            RaiseLocalEvent(uid, ev);
         }
         // End Dusk Change
         _bulbSystem.SetState(bulbUid.Value, LightBulbState.Broken, lightBulb);
