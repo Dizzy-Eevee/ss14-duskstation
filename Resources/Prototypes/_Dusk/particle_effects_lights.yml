@@ -5,14 +5,16 @@
   id: DuskSparksShower
   particleSize: 1.5
   rotateWithEmitter: true
-  lifetime: 0.2
-  lifetimeVariance: 0
+  lifetime: 0.8
+  lifetimeVariance: 0.2
+  speed: 4
+  speedVariance: 0.5
   spawnOffset: 0, 0.35
   spreadAngle: 45
   emitAngle: 180
   gravity: 0
   duration: 1
-  maxCount: 10
+  maxCount: 25
   burst: false
   bursts:
     - time: 0.0

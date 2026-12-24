@@ -57,16 +57,16 @@
   shader: unshaded
   particleSize: 2
   sizeVariance: 0.5
-  lifetime: 0.3
+  lifetime: 1
   lifetimeVariance: 0.2
-  speed: 3.5
-  speedVariance: 1.5
+  speed: 5
+  speedVariance: 1
   drag: 2
-  noiseStrength: 0.5
-  noiseFrequency: 0.9
-  gravity: 1
+  noiseStrength: 2
+  noiseFrequency: 1.5
+  gravity: 4
   startRotationVariance: 60
-  maxCount: 6
+  maxCount: 12
   simulationSpace: grid
   shape:
     type: CircleFill
