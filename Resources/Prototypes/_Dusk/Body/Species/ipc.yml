@@ -330,6 +330,8 @@
   - type: SparkOnHit
     effect: DuskSparks
     minDamage: 4
+    sound:
+      collection: sparks
     damageTypes:
       - Blunt
       - Slash
