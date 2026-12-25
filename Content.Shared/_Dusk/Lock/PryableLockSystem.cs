@@ -6,7 +6,7 @@ using Content.Shared.Tools.Systems;
 using Content.Shared.Verbs;
 using Robust.Shared.Audio.Systems;
 
-namespace Content.Shared._Dusk.PryableLock;
+namespace Content.Shared._Dusk.Lock;
 
 public sealed partial class PryableLockSystem : EntitySystem
 {

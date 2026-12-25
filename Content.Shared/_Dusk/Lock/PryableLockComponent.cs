@@ -4,7 +4,7 @@ using Robust.Shared.Audio;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 
-namespace Content.Shared._Dusk.PryableLock;
+namespace Content.Shared._Dusk.Lock;
 
 [RegisterComponent]
 public sealed partial class PryableLockComponent : Component
