@@ -11,10 +11,10 @@ public sealed partial class PryableLockComponent : Component
 {
 
     [DataField]
-    public ProtoId<ToolQualityPrototype> Quality = "Prying";
+    public ProtoId<ToolQualityPrototype> PryQuality = "Prying";
 
     [DataField]
-    public float DoAfter = 7;
+    public float PryDoAfter = 7;
 
     [DataField]
     public LocId PryVerb = "verb-force-lock";
@@ -23,22 +23,50 @@ public sealed partial class PryableLockComponent : Component
     public LocId PryBlockedMessage = "simple-tool-usage-blocked-message";
 
     [DataField]
+    public float PryFuelCost = 10;
+
+    [DataField]
     public SoundSpecifier PrySound = new SoundCollectionSpecifier("MetalBreak");
+
+    [DataField]
+    public bool PryingBreaksLock = false;
+
+    [DataField]
+    public bool CanRepair = true;
+
+    [DataField]
+    public ProtoId<ToolQualityPrototype> RepairQuality = "Welding";
+
+    [DataField]
+    public float RepairDoAfter = 10;
+    [DataField]
+    public LocId RepairVerb = "verb-repair-lock";
+
+    [DataField]
+    public LocId RepairBlockedMessage = "simple-tool-usage-blocked-message";
+
+    [DataField]
+    public float RepairFuelCost = 10;
+
+    [DataField]
+    public LocId RepairFinishedPopup = "lock-repair-popup";
 
     [DataField]
     public LocId BrokenLockExamine = "examine-text-lock-tampered";
 
     [DataField]
-    public bool PryingBreaksLock = false;
+    public LocId BrokenLockAttemptPopup = "lock-broken-popup";
 
     [ViewVariables]
     public bool LockBroken = false;
 
     [ViewVariables]
     public bool LockDamaged = false;
-    [ViewVariables]
-    public LocId BrokenLockAttemptPopup = "lock-broken-popup";
+
 }
 
 [Serializable, NetSerializable]
 public sealed partial class PryLockDoAfterEvent : SimpleDoAfterEvent;
+
+[Serializable, NetSerializable]
+public sealed partial class RepairLockDoAfterEvent : SimpleDoAfterEvent;

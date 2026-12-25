@@ -58,7 +58,7 @@
   - type: StealTarget
     stealGroup: BriefcaseHoP
   - type: PryableLock
-    doAfter: 15
+    pryDoAfter: 15
 
 # Detective variant, spawns in their locker, thief steal objective
 - type: entity
@@ -86,7 +86,7 @@
       params:
         volume: -6 # Collision sounds are muffled by the leather
   - type: PryableLock
-    doAfter: 10
+    pryDoAfter: 10
 
 # Lawyer variant, spawns in hand, thief steal objective
 - type: entity

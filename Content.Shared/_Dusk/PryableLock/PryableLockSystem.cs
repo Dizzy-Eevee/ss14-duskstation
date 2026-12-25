@@ -1,4 +1,3 @@
-using Content.Shared.DoAfter;
 using Content.Shared.Examine;
 using Content.Shared.Interaction;
 using Content.Shared.Lock;
@@ -12,7 +11,6 @@ namespace Content.Shared._Dusk.PryableLock;
 public sealed partial class PryableLockSystem : EntitySystem
 {
     [Dependency] private SharedToolSystem _tools = default!;
-    [Dependency] private SharedDoAfterSystem _doAfter = default!;
     [Dependency] private LockSystem _lock = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
@@ -20,6 +18,7 @@ public sealed partial class PryableLockSystem : EntitySystem
     {
         SubscribeLocalEvent<PryableLockComponent, AfterInteractUsingEvent>(OnAfterInteractUsing);
         SubscribeLocalEvent<PryableLockComponent, PryLockDoAfterEvent>(OnPryLockDoAfter);
+        SubscribeLocalEvent<PryableLockComponent, RepairLockDoAfterEvent>(OnRepairLockDoAfter);
         SubscribeLocalEvent<PryableLockComponent, ExaminedEvent>(OnExamined);
         SubscribeLocalEvent<PryableLockComponent, GetVerbsEvent<InteractionVerb>>(OnGetInteractionVerbs);
         SubscribeLocalEvent<PryableLockComponent, LockToggleAttemptEvent>(OnLockToggleAttempt);
@@ -46,28 +45,19 @@ public sealed partial class PryableLockSystem : EntitySystem
         if (args.Handled || !args.CanReach)
             return;
 
-        if (!_tools.HasQuality(args.Used, ent.Comp.Quality))
-            return;
+        if (_tools.HasQuality(args.Used, ent.Comp.RepairQuality) && ent.Comp.LockBroken && ent.Comp.CanRepair)
+            args.Handled = AttemptRepair(ent, args.User, args.Used);
 
         if (!TryComp<LockComponent>(ent, out var lockComp) || !_lock.IsLocked((ent, lockComp)))
             return;
 
-        if (AttemptPrying(ent, args.User, args.Used))
-            args.Handled = true;
+        if (_tools.HasQuality(args.Used, ent.Comp.PryQuality))
+            args.Handled = AttemptPrying(ent, args.User, args.Used);
     }
 
     private bool AttemptPrying(Entity<PryableLockComponent> ent, EntityUid user, EntityUid tool)
     {
-        var doAfterArgs = new DoAfterArgs(EntityManager, user, ent.Comp.DoAfter, new PryLockDoAfterEvent(), ent, ent, tool)
-        {
-            BreakOnDamage = true,
-            BreakOnDropItem = true,
-            BreakOnMove = true,
-            BreakOnHandChange = true,
-            NeedHand = true,
-        };
-
-        return _doAfter.TryStartDoAfter(doAfterArgs);
+        return _tools.UseTool(tool, user, ent, ent.Comp.PryDoAfter, ent.Comp.PryQuality, new PryLockDoAfterEvent(), ent.Comp.PryFuelCost);
     }
 
     private void OnPryLockDoAfter(Entity<PryableLockComponent> ent, ref PryLockDoAfterEvent args)
@@ -88,17 +78,32 @@ public sealed partial class PryableLockSystem : EntitySystem
 
         args.Handled = true;
     }
+
+    private bool AttemptRepair(Entity<PryableLockComponent> ent, EntityUid user, EntityUid tool)
+    {
+        return _tools.UseTool(tool, user, ent, ent.Comp.RepairDoAfter, ent.Comp.RepairQuality, new RepairLockDoAfterEvent(), ent.Comp.RepairFuelCost);
+    }
+
+    private void OnRepairLockDoAfter(Entity<PryableLockComponent> ent, ref RepairLockDoAfterEvent args)
+    {
+        if (args.Handled || args.Cancelled)
+            return;
+
+        ent.Comp.LockDamaged = false;
+        ent.Comp.LockBroken = false;
+        _popup.PopupPredicted(Loc.GetString(ent.Comp.RepairFinishedPopup, ("target", ent.Owner), ("tool", args.Used!)), null, ent, args.User);
+
+        args.Handled = true;
+    }
+
     public void OnGetInteractionVerbs(Entity<PryableLockComponent> ent, ref GetVerbsEvent<InteractionVerb> args)
     {
         if (!args.CanAccess || !args.CanInteract)
             return;
 
-        if (!TryComp<LockComponent>(ent, out var lockComp))
-            return;
-
-        if (_lock.IsLocked((ent, lockComp)))
+        if (_lock.IsLocked(ent.Owner) && !ent.Comp.LockDamaged)
         {
-            var disabled = args.Using == null || !_tools.HasQuality(args.Using.Value, ent.Comp.Quality);
+            var disabled = args.Using == null || !_tools.HasQuality(args.Using.Value, ent.Comp.PryQuality);
 
             var used = args.Using;
             var user = args.User;
@@ -111,11 +116,34 @@ public sealed partial class PryableLockSystem : EntitySystem
                         AttemptPrying(ent, user, used.Value);
                 },
                 Disabled = disabled,
-                Message = disabled ? Loc.GetString(ent.Comp.PryBlockedMessage, ("quality", ent.Comp.Quality)) : null,
+                Message = disabled ? Loc.GetString(ent.Comp.PryBlockedMessage, ("quality", ent.Comp.PryQuality)) : null,
                 Text = Loc.GetString(ent.Comp.PryVerb),
             };
 
             args.Verbs.Add(verb);
         }
+
+        if (ent.Comp.LockDamaged && ent.Comp.CanRepair)
+        {
+            var disabled = args.Using == null || !_tools.HasQuality(args.Using.Value, ent.Comp.RepairQuality);
+
+            var used = args.Using;
+            var user = args.User;
+
+            InteractionVerb verb = new()
+            {
+                Act = () =>
+                {
+                    if (used != null)
+                        AttemptRepair(ent, user, used.Value);
+                },
+                Disabled = disabled,
+                Message = disabled ? Loc.GetString(ent.Comp.RepairBlockedMessage, ("quality", ent.Comp.RepairQuality)) : null,
+                Text = Loc.GetString(ent.Comp.RepairVerb),
+            };
+
+            args.Verbs.Add(verb);
+        }
+
     }
 }
