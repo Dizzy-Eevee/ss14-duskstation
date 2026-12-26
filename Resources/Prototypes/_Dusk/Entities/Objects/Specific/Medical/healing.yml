@@ -223,3 +223,47 @@
   components:
   - type: Stack
     count: 1
+
+- type: entity
+  parent: BaseHealingItem
+  id: OmniPatch
+  suffix: Full
+  name: omni patch
+  description: A topical patch of specially grown silica microbots, curated to heal machine entities. Smells of ozone.
+  components:
+  - type: Sprite
+    sprite: _DV/Objects/Medical/Omnipatch.rsi
+    state: icon
+  - type: Item
+    sprite: _DV/Objects/Medical/Omnipatch.rsi
+    heldPrefix: icon
+  - type: Healing
+    damageContainers:
+    - HumanoidSilicon
+    # - Silicon # As long as Borgs are immune to Radiation, trying to remove radiation damage from them crashes the game
+    damage:
+      types:
+        Blunt: -30
+        Slash: -30
+        Piercing: -30
+        Heat: -30
+        Cold: -30
+        Shock: -30
+        Caustic: -30
+        Radiation: -30 
+    modifyBloodLevel: 45 
+    bloodlossModifier: -20
+  - type: Stack
+    stackType: OmniPatch
+    count: 10
+  - type: Tag 
+    tags:
+    - IPCTopical
+
+- type: entity
+  id: Omnipatch1
+  parent: OmniPatch
+  suffix: Single
+  components:
+  - type: Stack
+    count: 1
