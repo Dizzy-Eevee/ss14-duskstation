@@ -21,6 +21,7 @@ public sealed partial class HiddenStashSystem : EntitySystem
     [Dependency] private EntityWhitelistSystem _whitelist = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private SharedInteractionSystem _interact = default!;
 
     public override void Initialize()
     {
@@ -132,6 +133,8 @@ public sealed partial class HiddenStashSystem : EntitySystem
         if (ent.Comp.OnlyOnceGlobal && ent.Comp.Searched)
             return;
         if (ent.Comp.OnlyOncePerUser && ent.Comp.SearchedBy.Contains(args.Examiner))
+            return;
+        if (!_interact.InRangeAndAccessible(args.Examiner, ent.Owner))
             return;
 
         args.PushMarkup(Loc.GetString(ent.Comp.ExamineText));
