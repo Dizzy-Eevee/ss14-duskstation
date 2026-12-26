@@ -287,9 +287,10 @@
         - !type:TotalDamageCondition
           max: 60
         damage:
-          groups:
-            Brute: -0.6
           types:
+            Blunt: -0.2
+            Slash: -0.2
+            Piercing: -0.2
             Heat: -0.2
             Shock: -0.2
             Cold: -0.2
@@ -495,10 +496,14 @@
         - !type:TemperatureCondition
           max: 180.0
         damage:
-          groups:
-            Brute: -2
-            Burn: -3
           types:
+            Blunt: -0.66
+            Slash: -0.66
+            Piercing: -0.66
+            Heat: -0.75
+            Cold: -0.75
+            Shock: -0.75
+            Caustic: -0.75
             Radiation: -0.3
 
 - type: reagent
@@ -519,9 +524,10 @@
         - !type:TemperatureCondition
           max: 180.0
         damage:
-          groups:
-            Brute: -3
           types:
+            Blunt: -1
+            Slash: -1
+            Piercing: -1
             Heat: -1
             Shock: -1.5
             Cold: -1

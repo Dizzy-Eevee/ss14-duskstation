@@ -61,9 +61,8 @@
       40: 0.7
   - type: MeleeWeapon
     damage:
-      groups:
-        Brute: 6
       types:
+        Piercing: 6
         Structural: 10
   - type: MovementSpeedModifier
     baseSprintSpeed: 4
