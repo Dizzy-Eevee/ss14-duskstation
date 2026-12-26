@@ -117,6 +117,21 @@
       tags:
       - GhostOnlyWarp
   - type: FTLSmashImmune
+  # Start Dusk Change: Traitors get bonus TC for scanning the nuke
+  - type: HiddenStash
+    verb: hidden-stash-scan
+    popup: hidden-stash-scan-popup 
+    popupOthers: hidden-stash-scan-popup-others
+    searchEffect: EffectFlashRedspace
+    searchSound: null
+    animatePickup: false
+    toolWhitelist:
+      components:
+      - Pda
+    userRoleWhitelist:
+      components:
+      - TraitorRole
+  # End Dusk Change
 
 - type: entity
   parent: NuclearBomb

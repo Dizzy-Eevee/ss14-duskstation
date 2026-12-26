@@ -608,8 +608,10 @@
     spawned:
     - id: FoodMeat
       amount: 3
-    - id: Telecrystal5
-      amount: 1
+    # Start Dusk Change: No TC from butchering Renault
+    #- id: Telecrystal5
+    #  amount: 1
+    # End Dusk Change
   - type: Grammar
     attributes:
       proper: true
