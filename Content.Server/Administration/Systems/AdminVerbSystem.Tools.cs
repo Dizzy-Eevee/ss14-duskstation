@@ -742,17 +742,18 @@ public sealed partial class AdminVerbSystem
             Act = () =>
             {
                 RemComp<HiddenStashComponent>(args.Target);
-                EnsureComp<HiddenStashComponent>(args.Target, out var stash);
-                stash.Reward = "Telecrystal5";
-                stash.UserRoleWhitelist = new EntityWhitelist { Components = ["TraitorRole"] };
-                stash.ToolWhitelist = new EntityWhitelist { Components = ["Pda"] };
-                stash.SearchEffect = "EffectFlashRedspace";
-                stash.Verb = "hidden-stash-scan";
-                stash.Popup = "hidden-stash-scan-popup";
-                stash.PopupOthers = "hidden-stash-scan-popup-others";
-                stash.AnimatePickup = false;
-                stash.SearchSound = null;
-                stash.ExamineText = null;
+                AddComp(args.Target, new HiddenStashComponent {
+                    Reward = "Telecrystal5",
+                    UserRoleWhitelist = new EntityWhitelist { Components = ["TraitorRole"] },
+                    ToolWhitelist = new EntityWhitelist { Components = ["Pda"] },
+                    SearchEffect = "EffectFlashRedspace",
+                    Verb = "hidden-stash-scan",
+                    Popup = "hidden-stash-scan-popup",
+                    PopupOthers = "hidden-stash-scan-popup-others",
+                    AnimatePickup = false,
+                    SearchSound = null,
+                    ExamineText = null
+                });
             },
             Impact = LogImpact.Medium,
             Message = Loc.GetString("admin-verbs-scan-target-5tc-description"),
@@ -772,8 +773,10 @@ public sealed partial class AdminVerbSystem
                         return;
 
                     RemComp<HiddenStashComponent>(args.Target);
-                    EnsureComp<HiddenStashComponent>(args.Target, out var stash);
-                    stash.Reward = id;
+                    AddComp(args.Target, new HiddenStashComponent
+                    {
+                        Reward = id
+                    });
                 });
             },
             Impact = LogImpact.Medium,
