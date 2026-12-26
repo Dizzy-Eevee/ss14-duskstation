@@ -245,6 +245,7 @@
     # This allows Vox to take their mask off temporarily to eat something without needing a trip to medbay afterwards.
     allowedStates:
     - Alive
+    damageCap: 20 # Dusk Change: Readd damage cap
     damage:
       types:
         Heat: -0.07

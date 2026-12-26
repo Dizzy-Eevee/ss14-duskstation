@@ -143,6 +143,7 @@
   - type: PassiveDamage # Around 8 damage a minute healed
     allowedStates:
     - Alive
+    damageCap: 65 # Dusk Change: Readd damage cap
     damage:
       types:
         Heat: -0.14
