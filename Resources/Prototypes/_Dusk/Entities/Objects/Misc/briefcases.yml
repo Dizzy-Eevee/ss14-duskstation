@@ -1,8 +1,7 @@
 - type: entity
+  abstract: true
   parent: BriefcaseBase
-  id: BriefcaseSecure
-  name: secure briefcase
-  description: A robust metal briefcase for storing important documents. Lock can be edited with an Access Configurator.
+  id: BriefcaseMetalBase
   components:
   - type: Sprite
     sprite: _Dusk/Objects/Storage/Briefcases/briefcase_secure.rsi
@@ -20,7 +19,6 @@
   - type: LockedStorage
   - type: LockVisuals
   - type: Appearance
-  - type: AccessReader
   - type: MeleeWeapon
     damage:
       types:
@@ -41,10 +39,24 @@
   - type: PryableLock
     brokenLockExamine: examine-text-lock-broken
     pryingBreaksLock: true
+        
+- type: entity
+  abstract: true
+  parent: BriefcaseMetalBase
+  id: BriefcaseSecureBase
+  components:
+  - type: AccessReader
+  
+# TODO: When we get forensics prediction, this should reparent to BriefcaseMetalBase and get a configurable fingerprint lock.
+- type: entity
+  parent: BriefcaseSecureBase
+  id: BriefcaseSecure
+  name: secure briefcase
+  description: A robust metal briefcase for storing important documents. Lock can be edited with an Access Configurator.
 
 # HoP variant, spawns in their locker, thief steal objective
 - type: entity
-  parent: BriefcaseSecure
+  parent: BriefcaseSecureBase
   id: BriefcaseHoP
   name: head of personnel's briefcase
   description: A robust metal briefcase for storing your most valued paperwork. Seems like it's been chewed on a bit.
@@ -62,7 +74,7 @@
 
 # Detective variant, spawns in their locker, thief steal objective
 - type: entity
-  parent: BriefcaseSecure
+  parent: BriefcaseSecureBase
   id: BriefcaseDetective
   name: detective's briefcase
   description: A robust metal briefcase with a leather exterior, for storing evidence. Seems to have blocked its fair share of bullets.
@@ -90,7 +102,7 @@
 
 # Lawyer variant, spawns in hand, thief steal objective
 - type: entity
-  parent: BriefcaseSecure
+  parent: BriefcaseSecureBase
   id: BriefcaseLawyer
   name: lawyer's briefcase
   description: A robust metal briefcase for storing witness testimony. Smells like a stuffy courtroom.

@@ -12,7 +12,7 @@
       - id: EffectFlashRedspace
 
 - type: entity
-  parent: [ BaseSubfloorAnchorStorageAnchored, BriefcaseSecure, BaseSyndicateContraband ] #Dusk Change - BriefcaseSyndi --> BriefcaseSecure
+  parent: [ BaseSubfloorAnchorStorageAnchored, BriefcaseSecureBase, BaseSyndicateContraband ] #Dusk Change - BriefcaseSyndi --> BriefcaseSecureBase
   id: BriefcaseSyndieDeadDrop
   categories: [ DoNotMap ] # Dusk Change
   name: syndicate briefcase
