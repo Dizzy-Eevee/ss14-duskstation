@@ -18,7 +18,7 @@ namespace Content.Server._Dusk.Ashable
         [Dependency] private DamageableSystem _damageable = default!;
         [Dependency] private StatusEffectsSystem _status = default!;
         [Dependency] private DestructibleSystem _destructibleSystem = default!;
-        [Dependency] public IAdminLogManager _adminLogger = default!;
+        [Dependency] private IAdminLogManager _adminLogger = default!;
 
         private EntityQuery<TemperatureComponent> _temperatureQuery;
         private EntityQuery<DamageableComponent> _damageableQuery;
@@ -36,7 +36,7 @@ namespace Content.Server._Dusk.Ashable
             if (!_temperatureQuery.TryGetComponent(ent, out var temp) || !_damageableQuery.TryGetComponent(ent, out var damageable))
                 return;
 
-            _damageable.GetDamage((ent.Owner, damageable)).DamageDict.TryGetValue(ent.Comp.DamageType, out var damage);
+            _damageable.GetAllDamage((ent.Owner, damageable)).DamageDict.TryGetValue(ent.Comp.DamageType, out var damage);
 
             if (damage > ent.Comp.DamageThreshold && (temp.CurrentTemperature > ent.Comp.TemperatureThreshold || _status.HasStatusEffect(ent, Ashable)))
                 DoAshing(ent, ref args);
