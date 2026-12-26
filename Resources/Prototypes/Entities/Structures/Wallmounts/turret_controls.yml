@@ -87,7 +87,7 @@
     - Cargo
     - Command
     - Engineering
-    - General
+    #- General # Dusk Change: Kill maints access level
     - Medical
     - Research
     - Security
