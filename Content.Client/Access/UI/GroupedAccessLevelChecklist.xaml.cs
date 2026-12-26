@@ -15,7 +15,7 @@ namespace Content.Client.Access.UI;
 [GenerateTypedNameReferences]
 public sealed partial class GroupedAccessLevelChecklist : BoxContainer
 {
-    private static readonly ProtoId<AccessGroupPrototype> GeneralAccessGroup = "General";
+    //private static readonly ProtoId<AccessGroupPrototype> GeneralAccessGroup = "General"; // Dusk Change: Kill maints access
 
     [Dependency] private readonly IPrototypeManager _protoManager = default!;
 
@@ -65,8 +65,10 @@ public sealed partial class GroupedAccessLevelChecklist : BoxContainer
 
         // Ensure that the 'general' access group is added to handle
         // misc. access levels that aren't associated with any group
-        if (_protoManager.Resolve(GeneralAccessGroup, out var generalAccessProto))
-            _groupedAccessLevels.TryAdd(generalAccessProto, new());
+        // Start Dusk Change: Kill maints access
+        //if (_protoManager.Resolve(GeneralAccessGroup, out var generalAccessProto))
+        //    _groupedAccessLevels.TryAdd(generalAccessProto, new());
+        // End Dusk Change
 
         // Assign known access levels with their associated groups
         foreach (var accessLevel in _accessLevels)
@@ -85,8 +87,10 @@ public sealed partial class GroupedAccessLevelChecklist : BoxContainer
                 _groupedAccessLevels[accessGroup].Add(accessLevelProto);
             }
 
-            if (!assigned && generalAccessProto != null)
-                _groupedAccessLevels[generalAccessProto].Add(accessLevelProto);
+            // Start Dusk Change: Kill maints access
+            //if (!assigned && generalAccessProto != null)
+            //    _groupedAccessLevels[generalAccessProto].Add(accessLevelProto);
+            // End Dusk Change
         }
 
         // Remove access groups that have no assigned access levels
