@@ -858,8 +858,12 @@
       effects:
       - !type:EvenHealthChange
         conditions:
-        - !type:MobStateCondition # no healing in crit so that dedicated single damage type meds can still have a niche.
-          mobstate: Alive
+        # Start Dusk Change: Revert tric condition change
+        #- !type:MobStateCondition # no healing in crit so that dedicated single damage type meds can still have a niche.
+        #  mobstate: Alive
+        - !type:TotalDamageCondition
+          max: 50
+        # End Dusk Change
         damage:
           Brute: -1
           Burn: -1
