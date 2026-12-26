@@ -24,7 +24,7 @@
   access:
   - Research
   - Command
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - ResearchDirector
   - Brig
   - Cryogenics

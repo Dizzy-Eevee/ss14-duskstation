@@ -347,13 +347,15 @@
   - type: AccessReader
     access: [["Service"]]
 
-- type: entity
-  parent: LockableButton
-  id: LockableButtonMaintenance
-  suffix: Maintenance
-  components:
-  - type: AccessReader
-    access: [["Maintenance"]]
+# Start Dusk Change: Kill maints access level
+#- type: entity
+#  parent: LockableButton
+#  id: LockableButtonMaintenance
+#  suffix: Maintenance
+#  components:
+#  - type: AccessReader
+#    access: [["Maintenance"]]
+# End Dusk Change
 
 - type: entity
   parent: LockableButton

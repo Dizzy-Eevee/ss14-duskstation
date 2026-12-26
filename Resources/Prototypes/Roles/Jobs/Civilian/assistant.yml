@@ -6,8 +6,10 @@
   startingGear: PassengerGear
   icon: "JobIconPassenger"
   supervisors: job-supervisors-everyone
-  access:
-  - Maintenance
+  # Start Dusk Change: Kill maints access level
+  #access:
+  #- Maintenance
+  # End Dusk Change
 
 - type: startingGear
   id: PassengerGear

@@ -7,7 +7,9 @@
   icon: JobIconVisitor
   setPreference: false
   overrideConsoleVisibility: true
-  access:
-  - Maintenance
+  # Start Dusk Change: Kill maints access level
+  #access:
+  #- Maintenance
+  # End Dusk Change
   extendedAccess:
   - External

@@ -16,7 +16,7 @@
   icon: "JobIconAtmosphericTechnician"
   supervisors: job-supervisors-ce
   access:
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - Engineering
   - External
   - Atmospherics
