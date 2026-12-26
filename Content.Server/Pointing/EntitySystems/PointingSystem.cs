@@ -59,9 +59,11 @@ namespace Content.Server.Pointing.EntitySystems
         private readonly Dictionary<ICommonSession, TimeSpan> _pointers = new();
 
         private const float PointingRange = 15f;
-        private const string PointVerbSelf = "point"; // Dusk Change: imp pointing modifiers
-        private const string PointVerbOther = "points"; // Dusk Change: imp pointing modifiers
-        private const string PointingArrow = "PointingArrow"; // Dusk Change: imp pointing modifiers
+        // Start Dusk Change: imp pointing modifiers
+        private const string PointVerbSelf = "point";
+        private const string PointVerbOther = "points";
+        private const string PointingArrow = "PointingArrow";
+        // End Dusk Change
 
         private void GetCompState(Entity<PointingArrowComponent> entity, ref ComponentGetState args)
         {
