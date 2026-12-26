@@ -39,7 +39,7 @@ public sealed partial class HiddenStashSystem : EntitySystem
         args.Handled = TrySearch(ent, args.User, args.Used);
     }
 
-    private bool TrySearch(Entity<HiddenStashComponent> ent, EntityUid user, EntityUid used)
+    private bool TrySearch(Entity<HiddenStashComponent> ent, EntityUid user, EntityUid? used)
     {
         var doAfterArgs = new DoAfterArgs(EntityManager, user, ent.Comp.DoAfter, new HiddenStashDoAfter(), ent)
         {
@@ -53,7 +53,7 @@ public sealed partial class HiddenStashSystem : EntitySystem
         };
         var doAfter = _doAfter.TryStartDoAfter(doAfterArgs);
         if (doAfter)
-            _popup.PopupPredicted(Loc.GetString(ent.Comp.Popup, ("target", ent), ("tool", used)), Loc.GetString(ent.Comp.PopupOthers, ("user", user), ("target", ent), ("tool", used)), user, user, PopupType.Medium);
+            _popup.PopupPredicted(Loc.GetString(ent.Comp.Popup, ("target", ent), ("tool", used != null ? used : user)), Loc.GetString(ent.Comp.PopupOthers, ("user", user), ("target", ent), ("tool", used != null ? used : user)), user, user, PopupType.Medium);
         return doAfter;
     }
 
@@ -105,6 +105,9 @@ public sealed partial class HiddenStashSystem : EntitySystem
             return false;
 
         if (ent.Comp.OnlyOncePerUser && ent.Comp.SearchedBy.Contains(user))
+            return false;
+
+        if (used == null && ent.Comp.ToolWhitelist != null)
             return false;
 
         if (used != null && !_whitelist.IsWhitelistPassOrNull(ent.Comp.ToolWhitelist, used.Value))
