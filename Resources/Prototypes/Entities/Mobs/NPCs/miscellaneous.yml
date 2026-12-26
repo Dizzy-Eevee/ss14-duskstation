@@ -222,6 +222,7 @@
     allowedStates:
     - Alive
     - Dead
+    damageCap: 50 # Dusk Change: Readd damage cap
     damage:
       types:
         Blunt: 0.11

@@ -67,6 +67,7 @@
   - type: PassiveDamage
     allowedStates:
     - Alive
+    damageCap: 20 # Dusk Change: Readd damage cap
     damage:
       types:
         Heat: -0.2

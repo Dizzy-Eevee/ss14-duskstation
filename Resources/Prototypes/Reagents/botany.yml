@@ -268,7 +268,6 @@
           type: [ Thaven ]
           inverted: true
 #End Dusk Change - Imp - Allows Thaven to breathe any gas
-      - !type:HealthChange
       - !type:EvenHealthChange
         conditions:
         - !type:MetabolizerTypeCondition

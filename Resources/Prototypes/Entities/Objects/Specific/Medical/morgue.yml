@@ -149,7 +149,7 @@
           reagents:
             - ReagentId: Ash
               Quantity: 25
-            - ReagentId: Arcryox
+            - ReagentId: Necrosol # Dusk Change: Arcryox -> Necrosol
               Quantity: 25
     - type: GuideHelp
       guides:

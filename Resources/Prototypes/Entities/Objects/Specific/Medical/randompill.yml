@@ -12,6 +12,7 @@
       weight: 5
       reagents:
       - Ichor
+      - Necrosol # Dusk Change: Readd Necrosol
     - quantity: 5
       weight: 4
       reagents:

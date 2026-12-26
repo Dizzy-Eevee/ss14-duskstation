@@ -1429,6 +1429,7 @@
     - id: ChemistryBottleLacerinol
     - id: ChemistryBottleLeporazine
     - id: ChemistryBottleLipozine
+    - id: ChemistryBottleNecrosol # Dusk Change: Readd Necrosol
     - id: ChemistryBottleMannitol
     - id: ChemistryBottleOculine
     - id: ChemistryBottleOmnizine

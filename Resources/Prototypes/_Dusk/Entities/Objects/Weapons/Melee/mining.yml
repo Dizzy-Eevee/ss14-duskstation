@@ -64,7 +64,6 @@
         Blunt: 2
         Slash: 2
         Piercing: 2
-      types:
         Structural: 30
   - type: Item
     sprite: _Dusk/Objects/Weapons/Melee/pickaxe_ultralight.rsi
