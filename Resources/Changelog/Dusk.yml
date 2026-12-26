@@ -2981,4 +2981,12 @@
   id: 314
   time: '2026-12-24T02:40:49.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/403
+- author: CollectionOfBones128, Zergologist, Ven, AraiMaia, pirakaplant, taydeo
+  changes:
+  - message: Added a new Document Printer, allowing players to print out forms without
+      needing to source them outside of the game.
+    type: Add
+  id: 315
+  time: '2026-12-26T02:26:03.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/495
 Order: -1
