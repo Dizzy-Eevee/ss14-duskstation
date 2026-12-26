@@ -1,4 +1,5 @@
 using Content.Shared.DoAfter;
+using Content.Shared.Examine;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Interaction;
 using Content.Shared.Mind;
@@ -24,8 +25,9 @@ public sealed partial class HiddenStashSystem : EntitySystem
     public override void Initialize()
     {
         SubscribeLocalEvent<HiddenStashComponent, InteractUsingEvent>(OnInteractUsing);
-        SubscribeLocalEvent<HiddenStashComponent, HiddenStashDoAfter>(OnPdaScan);
+        SubscribeLocalEvent<HiddenStashComponent, HiddenStashDoAfter>(OnSearch);
         SubscribeLocalEvent<HiddenStashComponent, GetVerbsEvent<InteractionVerb>>(OnGetInteractionVerbs);
+        SubscribeLocalEvent<HiddenStashComponent, ExaminedEvent>(OnExamined);
     }
 
     private void OnInteractUsing(Entity<HiddenStashComponent> ent, ref InteractUsingEvent args)
@@ -57,7 +59,7 @@ public sealed partial class HiddenStashSystem : EntitySystem
         return doAfter;
     }
 
-    private void OnPdaScan(Entity<HiddenStashComponent> ent, ref HiddenStashDoAfter args)
+    private void OnSearch(Entity<HiddenStashComponent> ent, ref HiddenStashDoAfter args)
     {
         if (args.Handled || args.Cancelled)
             return;
@@ -121,5 +123,17 @@ public sealed partial class HiddenStashSystem : EntitySystem
         }
 
         return true;
+    }
+
+    private void OnExamined(Entity<HiddenStashComponent> ent, ref ExaminedEvent args)
+    {
+        if (ent.Comp.ExamineText == null)
+            return;
+        if (ent.Comp.OnlyOnceGlobal && ent.Comp.Searched)
+            return;
+        if (ent.Comp.OnlyOncePerUser && ent.Comp.SearchedBy.Contains(args.Examiner))
+            return;
+
+        args.PushMarkup(Loc.GetString(ent.Comp.ExamineText));
     }
 }

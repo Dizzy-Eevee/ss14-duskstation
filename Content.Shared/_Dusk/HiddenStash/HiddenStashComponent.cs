@@ -51,6 +51,12 @@ public sealed partial class HiddenStashComponent : Component
     public LocId PopupOthers = "hidden-stash-search-popup-others";
 
     /// <summary>
+    /// Examine text to show on unsearched stashes. Set to null for no examine.
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public LocId? ExamineText = "hidden-stash-examine";
+
+    /// <summary>
     /// Effect to spawn when search is finished. (e.g. bluespace flash)
     /// </summary>
     [DataField, AutoNetworkedField]

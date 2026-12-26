@@ -752,6 +752,7 @@ public sealed partial class AdminVerbSystem
                 stash.PopupOthers = "hidden-stash-scan-popup-others";
                 stash.AnimatePickup = false;
                 stash.SearchSound = null;
+                stash.ExamineText = null;
             },
             Impact = LogImpact.Medium,
             Message = Loc.GetString("admin-verbs-scan-target-5tc-description"),
