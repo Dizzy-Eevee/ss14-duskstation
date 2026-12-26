@@ -2989,4 +2989,13 @@
   id: 315
   time: '2026-12-26T02:26:03.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/495
+- author: CollectionOfBones128, yagwog, AraiMaia
+  changes:
+  - message: Fillable form fields have been added to paperwork. Use [form], [check]
+      and [signature] to make your paperwork significantly more convenient to fill
+      out.
+    type: Add
+  id: 316
+  time: '2026-12-26T02:32:00.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/497
 Order: -1
