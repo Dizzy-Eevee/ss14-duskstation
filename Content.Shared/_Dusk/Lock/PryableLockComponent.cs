@@ -61,6 +61,12 @@ public sealed partial class PryableLockComponent : Component
     public bool CanRepair = true;
 
     /// <summary>
+    /// If repairing the lock should remove all evidence of damage.
+    /// </summary>
+    [DataField]
+    public bool RepairingFixesDamage = false;
+
+    /// <summary>
     /// The tool quality needed to repair a broken lock.
     /// </summary>
     [DataField]
@@ -97,10 +103,17 @@ public sealed partial class PryableLockComponent : Component
     public LocId RepairFinishedPopup = "lock-repair-popup";
 
     /// <summary>
+    /// Examine text to indicate that the lock has been tampered with.
+    /// If <see cref="RepairingFixesDamage"/> is false, this will persist even after the lock is repaired.
+    /// </summary>
+    [DataField]
+    public LocId DamagedLockExamine = "examine-text-lock-tampered";
+
+    /// <summary>
     /// Examine text to indicate that the lock has been broken.
     /// </summary>
     [DataField]
-    public LocId BrokenLockExamine = "examine-text-lock-tampered";
+    public LocId BrokenLockExamine = "examine-text-lock-broken";
 
     /// <summary>
     /// The popup to show when attempting to toggle a broken lock.

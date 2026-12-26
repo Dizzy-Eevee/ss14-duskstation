@@ -37,7 +37,6 @@
           True: { state: unlocked, shader: unshaded } # While the briefcase is open, this replaces the unlocked light that normally doesn't render while it's open.
           False: { state: empty }
   - type: PryableLock
-    brokenLockExamine: examine-text-lock-broken
     pryingBreaksLock: true
         
 - type: entity

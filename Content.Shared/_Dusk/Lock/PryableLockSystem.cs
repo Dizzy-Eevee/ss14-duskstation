@@ -26,8 +26,10 @@ public sealed partial class PryableLockSystem : EntitySystem
 
     private void OnExamined(Entity<PryableLockComponent> ent, ref ExaminedEvent args)
     {
-        if (ent.Comp.LockDamaged)
+        if (ent.Comp.LockBroken)
             args.PushMarkup(Loc.GetString(ent.Comp.BrokenLockExamine));
+        if (ent.Comp.LockDamaged)
+            args.PushMarkup(Loc.GetString(ent.Comp.DamagedLockExamine));
     }
 
     private void OnLockToggleAttempt(Entity<PryableLockComponent> ent, ref LockToggleAttemptEvent args)
@@ -45,7 +47,7 @@ public sealed partial class PryableLockSystem : EntitySystem
         if (args.Handled || !args.CanReach)
             return;
 
-        if (_tools.HasQuality(args.Used, ent.Comp.RepairQuality) && ent.Comp.LockBroken && ent.Comp.CanRepair)
+        if (_tools.HasQuality(args.Used, ent.Comp.RepairQuality) && (ent.Comp.LockBroken && ent.Comp.CanRepair || ent.Comp.LockDamaged && ent.Comp.RepairingFixesDamage))
             args.Handled = AttemptRepair(ent, args.User, args.Used);
 
         if (!TryComp<LockComponent>(ent, out var lockComp) || !_lock.IsLocked((ent, lockComp)))
@@ -89,7 +91,8 @@ public sealed partial class PryableLockSystem : EntitySystem
         if (args.Handled || args.Cancelled)
             return;
 
-        ent.Comp.LockDamaged = false;
+        if (ent.Comp.RepairingFixesDamage)
+            ent.Comp.LockDamaged = false;
         ent.Comp.LockBroken = false;
         _popup.PopupPredicted(Loc.GetString(ent.Comp.RepairFinishedPopup, ("target", ent.Owner), ("tool", args.Used!)), null, ent, args.User);
 
@@ -123,7 +126,7 @@ public sealed partial class PryableLockSystem : EntitySystem
             args.Verbs.Add(verb);
         }
 
-        if (ent.Comp.LockDamaged && ent.Comp.CanRepair)
+        if (ent.Comp.LockBroken && ent.Comp.CanRepair || ent.Comp.LockDamaged && ent.Comp.RepairingFixesDamage)
         {
             var disabled = args.Using == null || !_tools.HasQuality(args.Using.Value, ent.Comp.RepairQuality);
 
