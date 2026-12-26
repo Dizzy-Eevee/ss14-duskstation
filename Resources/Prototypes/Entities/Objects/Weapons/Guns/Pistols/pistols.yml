@@ -68,7 +68,7 @@
   - type: Appearance
   - type: StaticPrice
     price: 500
-  - type: PointingModifier # imp add
+  - type: PointingModifier # Dusk Change: imp point modifier
     textSelf: pointing-system-verb-take-aim-self
     textOther: pointing-system-verb-take-aim-other
     pointingArrow: PointingCrosshair
@@ -142,7 +142,7 @@
     autoRefillRate: 4s
     affectedByEmp: true
   - type: AmmoCounter
-  - type: PointingModifier # imp add
+  - type: PointingModifier # Dusk Change: imp point modifier
     textSelf: pointing-system-verb-take-aim-self
     textOther: pointing-system-verb-take-aim-other
     pointingArrow: PointingCrosshair

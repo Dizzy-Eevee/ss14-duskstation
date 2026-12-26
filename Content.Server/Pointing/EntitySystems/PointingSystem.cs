@@ -25,8 +25,8 @@ using Robust.Shared.Map;
 using Robust.Shared.Player;
 using Robust.Shared.Replays;
 using Robust.Shared.Timing;
-using Content.Server._Impstation.Pointing; // imp
-using Content.Shared.Hands.EntitySystems; // imp
+using Content.Server._Impstation.Pointing; // Dusk Change: imp pointing modifiers
+using Content.Shared.Hands.EntitySystems; // Dusk Change: imp pointing modifiers
 
 namespace Content.Server.Pointing.EntitySystems
 {
@@ -48,7 +48,7 @@ namespace Content.Server.Pointing.EntitySystems
         [Dependency] private readonly SharedMapSystem _map = default!;
         [Dependency] private readonly IAdminLogManager _adminLogger = default!;
         [Dependency] private readonly ExamineSystemShared _examine = default!;
-        [Dependency] private readonly SharedHandsSystem _hands = default!; // imp
+        [Dependency] private readonly SharedHandsSystem _hands = default!; // Dusk Change: imp pointing modifiers
 
         private TimeSpan _pointDelay = TimeSpan.FromSeconds(0.5f);
 
@@ -59,9 +59,9 @@ namespace Content.Server.Pointing.EntitySystems
         private readonly Dictionary<ICommonSession, TimeSpan> _pointers = new();
 
         private const float PointingRange = 15f;
-        private const string PointVerbSelf = "point"; // imp
-        private const string PointVerbOther = "points"; // imp
-        private const string PointingArrow = "PointingArrow"; // imp
+        private const string PointVerbSelf = "point"; // Dusk Change: imp pointing modifiers
+        private const string PointVerbOther = "points"; // Dusk Change: imp pointing modifiers
+        private const string PointingArrow = "PointingArrow"; // Dusk Change: imp pointing modifiers
 
         private void GetCompState(Entity<PointingArrowComponent> entity, ref ComponentGetState args)
         {
@@ -166,7 +166,8 @@ namespace Content.Server.Pointing.EntitySystems
             var mapCoordsPointed = _transform.ToMapCoordinates(coordsPointed);
             _rotateToFaceSystem.TryFaceCoordinates(player, mapCoordsPointed.Position);
 
-            // imp edit start: modular verbs & arrow
+            // Start Dusk Change: imp edit start: modular verbs & arrow
+            //var arrow = Spawn("PointingArrow", coordsPointed);
             var verbSelf = PointVerbSelf;
             var verbOther = PointVerbOther;
             var pointArrow = PointingArrow;
@@ -179,7 +180,7 @@ namespace Content.Server.Pointing.EntitySystems
             }
 
             var arrow = Spawn(pointArrow, coordsPointed);
-            // imp end
+            // End Dusk Change
 
             if (TryComp<PointingArrowComponent>(arrow, out var pointing))
             {
@@ -259,36 +260,36 @@ namespace Content.Server.Pointing.EntitySystems
                     if (pointingAtOwnItem)
                     {
                         // You point at your item
-                        selfMessage = Loc.GetString("imp-pointing-system-point-in-own-inventory-self", ("item", itemName), ("verb", verbSelf)); // imp locale & verb
+                        selfMessage = Loc.GetString("imp-pointing-system-point-in-own-inventory-self", ("item", itemName), ("verb", verbSelf)); // Dusk Change: imp locale & verb
                         // Urist McPointer points at his item
-                        viewerMessage = Loc.GetString("imp-pointing-system-point-in-own-inventory-others", ("item", itemName), ("pointer", playerName), ("verb", verbOther)); // imp locale & verb
+                        viewerMessage = Loc.GetString("imp-pointing-system-point-in-own-inventory-others", ("item", itemName), ("pointer", playerName), ("verb", verbOther)); // Dusk Change: imp locale & verb
                     }
                     else
                     {
                         // You point at Urist McHands' item
-                        selfMessage = Loc.GetString("imp-pointing-system-point-in-other-inventory-self", ("item", itemName), ("wearer", pointedName), ("verb", verbSelf)); // imp locale & verb
+                        selfMessage = Loc.GetString("imp-pointing-system-point-in-other-inventory-self", ("item", itemName), ("wearer", pointedName), ("verb", verbSelf)); // Dusk Change: imp locale & verb
                         // Urist McPointer points at Urist McWearer's item
-                        viewerMessage = Loc.GetString("imp-pointing-system-point-in-other-inventory-others", ("item", itemName), ("pointer", playerName), ("wearer", pointedName), ("verb", verbOther)); // imp locale & verb
+                        viewerMessage = Loc.GetString("imp-pointing-system-point-in-other-inventory-others", ("item", itemName), ("pointer", playerName), ("wearer", pointedName), ("verb", verbOther)); // Dusk Change: imp locale & verb
                         // Urist McPointer points at your item
-                        viewerPointedAtMessage = Loc.GetString("imp-pointing-system-point-in-other-inventory-target", ("item", itemName), ("pointer", playerName), ("verb", verbOther)); // imp locale & verb
+                        viewerPointedAtMessage = Loc.GetString("imp-pointing-system-point-in-other-inventory-target", ("item", itemName), ("pointer", playerName), ("verb", verbOther)); // Dusk Change: imp locale & verb
                     }
                 }
                 else
                 {
                     selfMessage = pointingAtSelf
                         // You point at yourself
-                        ? Loc.GetString("imp-pointing-system-point-at-self", ("verb", verbSelf)) // imp locale & verb
+                        ? Loc.GetString("imp-pointing-system-point-at-self", ("verb", verbSelf)) // Dusk Change: imp locale & verb
                         // You point at Urist McTarget
-                        : Loc.GetString("imp-pointing-system-point-at-other", ("other", pointedName), ("verb", verbSelf)); // imp locale & verb
+                        : Loc.GetString("imp-pointing-system-point-at-other", ("other", pointedName), ("verb", verbSelf)); // Dusk Change: imp locale & verb
 
                     viewerMessage = pointingAtSelf
                         // Urist McPointer points at himself
-                        ? Loc.GetString("imp-pointing-system-point-at-self-others", ("otherName", playerName), ("other", playerName), ("verb", verbOther)) // imp locale & verb
+                        ? Loc.GetString("imp-pointing-system-point-at-self-others", ("otherName", playerName), ("other", playerName), ("verb", verbOther)) // Dusk Change: imp locale & verb
                         // Urist McPointer points at Urist McTarget
-                        : Loc.GetString("imp-pointing-system-point-at-other-others", ("otherName", playerName), ("other", pointedName), ("verb", verbOther)); // imp locale & verb
+                        : Loc.GetString("imp-pointing-system-point-at-other-others", ("otherName", playerName), ("other", pointedName), ("verb", verbOther)); // Dusk Change: imp locale & verb
 
                     // Urist McPointer points at you
-                    viewerPointedAtMessage = Loc.GetString("imp-pointing-system-point-at-you-other", ("otherName", playerName), ("verb", verbOther)); // imp locale & verb
+                    viewerPointedAtMessage = Loc.GetString("imp-pointing-system-point-at-you-other", ("otherName", playerName), ("verb", verbOther)); // Dusk Change: imp locale & verb
                 }
 
                 var ev = new AfterPointedAtEvent(pointed);
@@ -312,9 +313,9 @@ namespace Content.Server.Pointing.EntitySystems
                 var tileDef = _tileDefinitionManager[tileRef?.Tile.TypeId ?? 0];
 
                 var name = Loc.GetString(tileDef.Name);
-                selfMessage = Loc.GetString("imp-pointing-system-point-at-tile", ("tileName", name), ("verb", verbSelf)); // imp locale & verb
+                selfMessage = Loc.GetString("imp-pointing-system-point-at-tile", ("tileName", name), ("verb", verbSelf)); // Dusk Change: imp locale & verb
 
-                viewerMessage = Loc.GetString("imp-pointing-system-other-point-at-tile", ("otherName", playerName), ("tileName", name), ("verb", verbOther)); // imp locale & verb
+                viewerMessage = Loc.GetString("imp-pointing-system-other-point-at-tile", ("otherName", playerName), ("tileName", name), ("verb", verbOther)); // Dusk Change: imp locale & verb
 
                 _adminLogger.Add(LogType.Action, LogImpact.Low, $"{ToPrettyString(player):user} pointed at {name} {(position == null ? mapCoordsPointed : position)}");
             }
