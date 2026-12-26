@@ -17,6 +17,7 @@ public sealed partial class PryableLockSystem : EntitySystem
     public override void Initialize()
     {
         SubscribeLocalEvent<PryableLockComponent, AfterInteractUsingEvent>(OnAfterInteractUsing);
+        SubscribeLocalEvent<PryableLockComponent, InteractUsingEvent>(OnInteractUsing);
         SubscribeLocalEvent<PryableLockComponent, PryLockDoAfterEvent>(OnPryLockDoAfter);
         SubscribeLocalEvent<PryableLockComponent, RepairLockDoAfterEvent>(OnRepairLockDoAfter);
         SubscribeLocalEvent<PryableLockComponent, ExaminedEvent>(OnExamined);
@@ -47,14 +48,23 @@ public sealed partial class PryableLockSystem : EntitySystem
         if (args.Handled || !args.CanReach)
             return;
 
-        if (_tools.HasQuality(args.Used, ent.Comp.RepairQuality) && (ent.Comp.LockBroken && ent.Comp.CanRepair || ent.Comp.LockDamaged && ent.Comp.RepairingFixesDamage))
-            args.Handled = AttemptRepair(ent, args.User, args.Used);
-
         if (!TryComp<LockComponent>(ent, out var lockComp) || !_lock.IsLocked((ent, lockComp)))
             return;
 
         if (_tools.HasQuality(args.Used, ent.Comp.PryQuality))
             args.Handled = AttemptPrying(ent, args.User, args.Used);
+    }
+
+    private void OnInteractUsing(Entity<PryableLockComponent> ent, ref InteractUsingEvent args)
+    {
+        if (args.Handled)
+            return;
+
+        if (_tools.HasQuality(args.Used, ent.Comp.RepairQuality) && (ent.Comp.LockBroken && ent.Comp.CanRepair || ent.Comp.LockDamaged && ent.Comp.RepairingFixesDamage))
+        {
+            AttemptRepair(ent, args.User, args.Used);
+            args.Handled = true;
+        }
     }
 
     private bool AttemptPrying(Entity<PryableLockComponent> ent, EntityUid user, EntityUid tool)
