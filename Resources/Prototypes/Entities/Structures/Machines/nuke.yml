@@ -119,6 +119,7 @@
   - type: FTLSmashImmune
   # Start Dusk Change: Traitors get bonus TC for scanning the nuke
   - type: HiddenStash
+    doAfter: 15
     verb: hidden-stash-scan
     popup: hidden-stash-scan-popup 
     popupOthers: hidden-stash-scan-popup-others
