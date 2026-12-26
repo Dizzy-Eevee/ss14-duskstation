@@ -8,6 +8,7 @@ using Robust.Shared.Audio.Systems;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
 using Content.Shared.Mobs.Components;
+using Content.Shared.Damage.Systems; // Dusk Change
 
 namespace Content.Server._EE.Silicon.EmitBuzzOnCrit;
 
@@ -22,6 +23,7 @@ public sealed class EmitBuzzWhileDamagedSystem : EntitySystem
     [Dependency] private readonly PopupSystem _popupSystem = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly IRobustRandom _robustRandom = default!;
+    [Dependency] private DamageableSystem _damageable = default!; // Dusk Change: Damageable refactor
 
     public override void Update(float frameTime)
     {
@@ -34,7 +36,7 @@ public sealed class EmitBuzzWhileDamagedSystem : EntitySystem
 
             if (_mobState.IsDead(uid, mobStateComponent)
                 || !_mobThreshold.TryGetThresholdForState(uid, MobState.Critical, out var threshold, thresholdsComponent)
-                || damageableComponent.TotalDamage < threshold / 2)
+                || _damageable.GetTotalDamage(uid) < threshold / 2) // Dusk Change: Damageable refactor
                 continue;
 
             emitBuzzOnCritComponent.AccumulatedFrametime += frameTime;

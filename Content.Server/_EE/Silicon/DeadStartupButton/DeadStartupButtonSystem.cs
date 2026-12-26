@@ -16,6 +16,7 @@ using Content.Shared.Damage.Components;
 // Start of Dusk Change to make IPCs work with Unrevivable trait
 using Content.Shared.Traits.Assorted;
 using Content.Shared.Popups;
+using Content.Shared.Damage.Systems;
 // End of Dusk Change
 
 namespace Content.Server._EE.Silicon.DeadStartupButton;
@@ -34,6 +35,7 @@ public sealed class DeadStartupButtonSystem : SharedDeadStartupButtonSystem
     [Dependency] private readonly SiliconChargeSystem _siliconChargeSystem = default!;
     [Dependency] private readonly PowerCellSystem _powerCell = default!;
     [Dependency] private readonly ChatSystem _chatSystem = default!;
+    [Dependency] private DamageableSystem _damageable = default!; // Dusk Change: Damageable refactor
 
     /// <inheritdoc/>
     public override void Initialize()
@@ -62,7 +64,7 @@ public sealed class DeadStartupButtonSystem : SharedDeadStartupButtonSystem
             _popup.PopupEntity(Loc.GetString("dead-startup-system-reboot-unrevivable", ("target", MetaData(uid).EntityName)), uid, PopupType.MediumCaution);
             Spawn("EffectSparks", Transform(uid).Coordinates);
         }
-        else if (damageable.TotalDamage < criticalThreshold)
+        else if (_damageable.GetTotalDamage(uid) < criticalThreshold) // Dusk Change: Damageable refactor
         // End of Dusk Change
             _mobState.ChangeMobState(uid, MobState.Alive, mobStateComponent);
         else
