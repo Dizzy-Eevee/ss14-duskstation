@@ -1,0 +1,7 @@
+- type: document
+  id: DocEngiTest
+  name: doc-engi-test-name
+  description: doc-engi-test-desc
+  category: DocCatEngineering
+  paperPrototype: Paper
+  contentFileName: test.txt

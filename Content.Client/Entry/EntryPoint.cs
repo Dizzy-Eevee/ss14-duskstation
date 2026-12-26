@@ -23,6 +23,7 @@ using Content.Client.Stylesheets;
 using Content.Client.UserInterface;
 using Content.Client.Viewport;
 using Content.Client.Voting;
+using Content.Shared._Starlight.DocumentManager; // Dusk Change - Forky Document Printer
 using Content.Shared._Harmony.JoinQueue;
 using Content.Shared.Ame.Components;
 using Content.Shared.Gravity;
@@ -77,6 +78,7 @@ namespace Content.Client.Entry
         [Dependency] private readonly TitleWindowManager _titleWindowManager = default!;
         [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
         [Dependency] private readonly ClientsidePlaytimeTrackingManager _clientsidePlaytimeManager = default!;
+        [Dependency] private PreWrittenDocumentManager _documentManager = default!; // Dusk Change - Forky Document Printer - Starlight
         [Dependency] private readonly IJoinQueueManager _joinQueue = default!; // Harmony
 
         public override void PreInit()
@@ -142,6 +144,7 @@ namespace Content.Client.Entry
             _jobRequirements.Initialize();
             _playbackMan.Initialize();
             _clientsidePlaytimeManager.Initialize();
+            _documentManager.Initialize(); // Dusk Change - Forky Document Printer - Starlight
 
             //AUTOSCALING default Setup!
             _configManager.SetCVar("interface.resolutionAutoScaleUpperCutoffX", 1080);

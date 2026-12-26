@@ -1,0 +1,188 @@
+# Dusk Comment: DocumentPrinterPublic, DocumentPrinterBridge, and DocumentPrinterCC are migrated from _Funkystation, because we will give them different documents.
+
+# CentComm, should have All documents.
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterCC
+  categories: [ DoNotMap ]
+  suffix: CentComm
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocCCTest
+    - DocCommandTest
+    - DocHoPTest
+    - DocSecTest
+    - DocWardenTest
+    - DocEngiTest
+    - DocMedicalTest
+    - DocSupplyTest
+    - DocScienceTest
+    - DocGeneralTest
+    - DocUnregulatedTest
+    - DocSyndicateTest
+    - DocPsychTest
+    - DocLawyerTest
+    - DocSyndicateRecruitment
+    - DocClownAAForm
+    - DocXOMurder
+
+# Command, mapped in Bridge
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterBridge
+  suffix: Bridge
+  components:
+  - type: Machine
+    board: DocumentPrinterBridgeCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocCommandTest
+    emagDocuments:
+    - DocSyndicateTest
+    managerDocuments:
+    - DocUnregulatedTest
+
+# HoP
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterHoP
+  suffix: HoP
+  components:
+  - type: Machine
+    board: DocumentPrinterHoPCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocHoPTest
+    emagDocuments:
+    - DocSyndicateTest
+    managerDocuments:
+    - DocUnregulatedTest
+
+# Supply
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterSupply
+  suffix: Supply
+  components:
+  - type: Machine
+    board: DocumentPrinterSupplyCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocSupplyTest
+    emagDocuments:
+    - DocSyndicateTest
+    managerDocuments:
+    - DocUnregulatedTest
+
+# Science
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterScience
+  suffix: Science
+  components:
+  - type: Machine
+    board: DocumentPrinterScienceCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocScienceTest
+    emagDocuments:
+    - DocSyndicateTest
+    managerDocuments:
+    - DocUnregulatedTest
+
+# Engineering
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterEngi
+  suffix: Engineering
+  components:
+  - type: Machine
+    board: DocumentPrinterEngiCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocEngiTest
+    emagDocuments:
+    - DocSyndicateTest
+    managerDocuments:
+    - DocUnregulatedTest
+
+# Medbay
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterMedical
+  suffix: Medical
+  components:
+  - type: Machine
+    board: DocumentPrinterMedicalCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocMedicalTest
+    - DocPsychTest
+    emagDocuments:
+    - DocSyndicateTest
+    managerDocuments:
+    - DocUnregulatedTest
+
+# Warden
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterWarden
+  suffix: Warden
+  components:
+  - type: Machine
+    board: DocumentPrinterWardenCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocSecTest
+    - DocWardenTest
+    emagDocuments:
+    - DocSyndicateTest
+    managerDocuments:
+    - DocUnregulatedTest
+
+# Lawyer
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterLawyer
+  suffix: Lawyer
+  components:
+  - type: Machine
+    board: DocumentPrinterLawyerCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocLawyerTest
+    emagDocuments:
+    - DocSyndicateTest
+    managerDocuments:
+    - DocUnregulatedTest
+
+# Psychologist
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterPsych
+  suffix: Psychologist
+  components:
+  - type: Machine
+    board: DocumentPrinterPsychCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocPsychTest
+    emagDocuments:
+    - DocSyndicateTest
+    managerDocuments:
+    - DocUnregulatedTest
+
+# Non-departmental Non-job documents; Public documents; Civ/Service documents
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterPublic
+  suffix: Public Use
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocGeneralTest
+    emagDocuments:
+    - DocSyndicateTest
+    managerDocuments:
+    - DocUnregulatedTest

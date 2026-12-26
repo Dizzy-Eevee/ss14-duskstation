@@ -1,0 +1,7 @@
+- type: document
+  id: DocSupplyTest
+  name: doc-supply-test-name
+  description: doc-supply-test-desc
+  category: DocCatSupply
+  paperPrototype: Paper
+  contentFileName: test.txt

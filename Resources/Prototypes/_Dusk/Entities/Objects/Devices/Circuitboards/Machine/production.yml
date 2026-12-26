@@ -1,0 +1,104 @@
+# Document Printers
+- type: entity
+  parent: DocumentPrinterCircuitboard
+  id: DocumentPrinterHoPCircuitboard
+  suffix: HoP
+  description: A machine printed circuit board for a heavy-duty document printer. This one is tagged "Head of Personnel".
+  components:
+  - type: MachineBoard
+    prototype: DocumentPrinterHoP
+    stackRequirements:
+      Steel: 1
+      Manipulator: 2
+      Cable: 2
+
+- type: entity
+  parent: DocumentPrinterCircuitboard
+  id: DocumentPrinterSupplyCircuitboard
+  suffix: Supply
+  description: A machine printed circuit board for a heavy-duty document printer. This one is tagged "Supply".
+  components:
+  - type: MachineBoard
+    prototype: DocumentPrinterSupply
+    stackRequirements:
+      Steel: 1
+      Manipulator: 2
+      Cable: 2
+
+- type: entity
+  parent: DocumentPrinterCircuitboard
+  id: DocumentPrinterScienceCircuitboard
+  suffix: Science
+  description: A machine printed circuit board for a heavy-duty document printer. This one is tagged "Science".
+  components:
+  - type: MachineBoard
+    prototype: DocumentPrinterScience
+    stackRequirements:
+      Steel: 1
+      Manipulator: 2
+      Cable: 2
+
+- type: entity
+  parent: DocumentPrinterCircuitboard
+  id: DocumentPrinterEngiCircuitboard
+  suffix: Engineering
+  description: A machine printed circuit board for a heavy-duty document printer. This one is tagged "Engineering".
+  components:
+  - type: MachineBoard
+    prototype: DocumentPrinterEngi
+    stackRequirements:
+      Steel: 1
+      Manipulator: 2
+      Cable: 2
+
+- type: entity
+  parent: DocumentPrinterCircuitboard
+  id: DocumentPrinterMedicalCircuitboard
+  suffix: Medical
+  description: A machine printed circuit board for a heavy-duty document printer. This one is tagged "Medical".
+  components:
+  - type: MachineBoard
+    prototype: DocumentPrinterMedical
+    stackRequirements:
+      Steel: 1
+      Manipulator: 2
+      Cable: 2
+
+- type: entity
+  parent: DocumentPrinterCircuitboard
+  id: DocumentPrinterWardenCircuitboard
+  suffix: Warden
+  description: A machine printed circuit board for a heavy-duty document printer. This one is tagged "Warden".
+  components:
+  - type: MachineBoard
+    prototype: DocumentPrinterWarden
+    stackRequirements:
+      Steel: 1
+      Manipulator: 2
+      Cable: 2
+
+- type: entity
+  parent: DocumentPrinterCircuitboard
+  id: DocumentPrinterLawyerCircuitboard
+  suffix: Lawyer
+  description: A machine printed circuit board for a heavy-duty document printer. This one is tagged "Lawyer".
+  components:
+  - type: MachineBoard
+    prototype: DocumentPrinterLawyer
+    stackRequirements:
+      Steel: 1
+      Manipulator: 2
+      Cable: 2
+
+- type: entity
+  parent: DocumentPrinterCircuitboard
+  id: DocumentPrinterPsychCircuitboard
+  suffix: Psychologist
+  description: A machine printed circuit board for a heavy-duty document printer. This one is tagged "Psychologist".
+  components:
+  - type: MachineBoard
+    prototype: DocumentPrinterPsych
+    stackRequirements:
+      Steel: 1
+      Manipulator: 2
+      Cable: 2

@@ -1,0 +1,17 @@
+# General Medical
+- type: document
+  id: DocMedicalTest
+  name: doc-medical-test-name
+  description: doc-medical-test-desc
+  category: DocCatMedical
+  paperPrototype: Paper
+  contentFileName: test.txt
+
+# Psychologist
+- type: document
+  id: DocPsychTest
+  name: doc-psychologist-test-name
+  description: doc-psychologist-test-desc
+  category: DocCatMedical
+  paperPrototype: Paper
+  contentFileName: test.txt

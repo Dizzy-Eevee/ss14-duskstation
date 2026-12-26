@@ -1,0 +1,7 @@
+- type: document
+  id: DocUnregulatedTest
+  name: doc-unregulated-test-name
+  description: doc-unregulated-test-desc
+  category: DocCatUnregulated
+  paperPrototype: Paper
+  contentFileName: test.txt

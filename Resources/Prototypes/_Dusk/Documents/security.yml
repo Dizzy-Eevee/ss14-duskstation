@@ -1,0 +1,29 @@
+# General Sec
+- type: document
+  id: DocSecTest
+  name: doc-sec-test-name
+  description: doc-sec-test-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: test.txt
+
+
+# Warden Only
+- type: document
+  id: DocWardenTest
+  name: doc-warden-test-name
+  description: doc-warden-test-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: test.txt
+
+# Detective Only
+
+# Lawyer Only
+- type: document
+  id: DocLawyerTest
+  name: doc-lawyer-test-name
+  description: doc-lawyer-test-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: test.txt
