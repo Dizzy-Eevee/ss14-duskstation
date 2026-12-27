@@ -846,7 +846,10 @@
             Bloodloss: 3
 
 - type: reagent
-  id: Tricordrazine
+  # Start Dusk Change: Hardfork tricordrazine
+  id: WizDenTricordrazine
+  abstract: true
+  # End Dusk Change
   name: reagent-name-tricordrazine
   group: Medicine
   desc: reagent-desc-tricordrazine
@@ -858,12 +861,8 @@
       effects:
       - !type:EvenHealthChange
         conditions:
-        # Start Dusk Change: Revert tric condition change
-        #- !type:MobStateCondition # no healing in crit so that dedicated single damage type meds can still have a niche.
-        #  mobstate: Alive
-        - !type:TotalDamageCondition
-          max: 50
-        # End Dusk Change
+        - !type:MobStateCondition # no healing in crit so that dedicated single damage type meds can still have a niche.
+          mobstate: Alive
         damage:
           Brute: -1
           Burn: -1
