@@ -539,7 +539,7 @@
         types:
           Blunt: -0.4
           Slash: -0.4
-          Pierce: -0.4
+          Piercing: -0.4 # Dusk Change: Pierce ->: Piercing
           Heat: -0.4
           Cold: -0.4
           Shock: -0.3

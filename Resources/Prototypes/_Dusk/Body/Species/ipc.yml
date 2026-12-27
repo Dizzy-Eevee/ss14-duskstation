@@ -247,7 +247,7 @@
         Heat: 0.25
     bloodlossHealDamage:
       types:
-        Burn: 0
+        Heat: 0
   - type: TypingIndicator
     proto: ipc
   - type: Destructible
