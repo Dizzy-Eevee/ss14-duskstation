@@ -1254,6 +1254,10 @@
         factor: 3
       - !type:HealthChange
         conditions:
+        # Start Dusk Change: Restore holy water healing cap
+        - !type:TotalDamageCondition
+          max: 50
+        # End Dusk Change
         damage:
           types:
             Blunt: -0.2
