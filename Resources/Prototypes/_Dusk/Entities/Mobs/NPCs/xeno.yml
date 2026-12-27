@@ -62,7 +62,7 @@
   - type: MeleeWeapon
     damage:
       types:
-        Piercing: 6
+        Slash: 6
         Structural: 10
   - type: MovementSpeedModifier
     baseSprintSpeed: 4

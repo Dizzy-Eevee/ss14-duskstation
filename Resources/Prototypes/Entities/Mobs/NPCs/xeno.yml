@@ -79,7 +79,7 @@
     animation: WeaponArcBite
     damage:
       types:
-        Piercing: 6
+        Slash: 6 # Dusk Change: Piercing -> Slash
         Structural: 20 # Dusk Change: Add structural damage
   - type: DamageStateVisuals
     states:
