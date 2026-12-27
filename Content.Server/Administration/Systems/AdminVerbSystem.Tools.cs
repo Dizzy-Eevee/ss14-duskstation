@@ -55,6 +55,7 @@ public sealed partial class AdminVerbSystem
     [Dependency] private readonly SharedBatterySystem _batterySystem = default!;
     [Dependency] private readonly MetaDataSystem _metaSystem = default!;
     [Dependency] private readonly GunSystem _gun = default!;
+    [Dependency] private HiddenStashSystem _stash = default!; // Dusk Change: Admin hidden stash verbs
 
     private void AddTricksVerbs(GetVerbsEvent<Verb> args)
     {
@@ -741,8 +742,11 @@ public sealed partial class AdminVerbSystem
             Icon = new SpriteSpecifier.Rsi(new("/Textures/Objects/Specific/Syndicate/telecrystal.rsi"), "telecrystal"),
             Act = () =>
             {
-                RemComp<HiddenStashComponent>(args.Target);
-                AddComp(args.Target, new HiddenStashComponent {
+                EnsureComp<HiddenStashComponent>(args.Target, out var stash);
+                _stash.AddStash((args.Target, stash), new HiddenStash
+                {
+                    Identifier = "TraitorScanTarget",
+                    DoAfter = 15,
                     Reward = "Telecrystal5",
                     UserRoleWhitelist = new EntityWhitelist { Components = ["TraitorRole"] },
                     ToolWhitelist = new EntityWhitelist { Components = ["Pda"] },
@@ -772,8 +776,8 @@ public sealed partial class AdminVerbSystem
                     if (!_prototypeManager.Resolve(id, out _))
                         return;
 
-                    RemComp<HiddenStashComponent>(args.Target);
-                    AddComp(args.Target, new HiddenStashComponent
+                    EnsureComp<HiddenStashComponent>(args.Target, out var stash);
+                    _stash.AddStash((args.Target, stash), new HiddenStash
                     {
                         Reward = id
                     });

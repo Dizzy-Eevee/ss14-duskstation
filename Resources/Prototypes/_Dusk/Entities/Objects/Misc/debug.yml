@@ -1,0 +1,38 @@
+- type: entity
+  parent: PlushieLizard
+  id: SuspiciousLizardPlushie
+  name: suspicious lizard plushie
+  suffix: DEBUG
+  description: Hidden stash testing/example item. Searching will yield a lizard plushie, pink shark soft toy, rainbow lizard plushie (50% chance), and emag (5% chance), in that order. Searching with a lizard plushie in hand will prompt a separate search yielding a multiweh lizard plushie.
+  components:
+  - type: HiddenStash
+    stashes: 
+    - identifier: DebugHiddenStash
+      doAfter: 0.5
+      examineText: hidden-stash-examine-obvious
+      reward: PlushieLizard
+    - identifier: DebugHiddenStash
+      doAfter: 0.5
+      examineText: hidden-stash-examine-obvious-more
+      reward: PlushieSharkPink
+      verb: hidden-stash-search-again # Different verb, will only show once the lizard plushie is taken.
+    - identifier: DebugHiddenStash
+      doAfter: 0.5
+      examineText: hidden-stash-examine-obvious-more
+      reward: PlushieRainbowLizard
+      verb: hidden-stash-search-again 
+      chance: 0.5 # 50% chance
+    - identifier: DebugHiddenStash
+      doAfter: 0.5
+      examineText: hidden-stash-examine-obvious-more
+      reward: Emag
+      verb: hidden-stash-search-again 
+      chance: 0.05 # 5% chance
+    - identifier: DebugHiddenStashLizard # Different identifier, so it will show its verb separately from the previous ones in the list.
+      doAfter: 0.5
+      examineText: null
+      verb: spooky-speaker-generic-11 # Weh
+      reward: PlushieLizardJobMultiweh
+      toolWhitelist:
+        tags:
+        - PlushieLizard # Any tagged lizard plushie, including this one.

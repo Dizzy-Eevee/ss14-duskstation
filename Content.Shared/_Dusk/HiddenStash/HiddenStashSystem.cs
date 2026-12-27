@@ -8,6 +8,8 @@ using Content.Shared.Roles;
 using Content.Shared.Verbs;
 using Content.Shared.Whitelist;
 using Robust.Shared.Audio.Systems;
+using Robust.Shared.Network;
+using Robust.Shared.Random;
 
 namespace Content.Shared._Dusk.HiddenStash;
 
@@ -22,13 +24,50 @@ public sealed partial class HiddenStashSystem : EntitySystem
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
     [Dependency] private SharedInteractionSystem _interact = default!;
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private INetManager _net = default!;
 
     public override void Initialize()
     {
+        SubscribeLocalEvent<HiddenStashComponent, ComponentInit>(OnComponentInit);
+        SubscribeLocalEvent<HiddenStashComponent, InteractHandEvent>(OnInteractHand);
         SubscribeLocalEvent<HiddenStashComponent, InteractUsingEvent>(OnInteractUsing);
         SubscribeLocalEvent<HiddenStashComponent, HiddenStashDoAfter>(OnSearch);
         SubscribeLocalEvent<HiddenStashComponent, GetVerbsEvent<InteractionVerb>>(OnGetInteractionVerbs);
         SubscribeLocalEvent<HiddenStashComponent, ExaminedEvent>(OnExamined);
+    }
+
+    private void OnComponentInit(Entity<HiddenStashComponent> ent, ref ComponentInit args)
+    {
+        if (_net.IsClient) // Only run randomness on the server to avoid misprediction
+            return;
+
+        var newStashes = new List<HiddenStash>(ent.Comp.Stashes);
+        foreach (var stash in ent.Comp.Stashes)
+        {
+            if (!_random.Prob(stash.Chance))
+                newStashes.Remove(stash);
+        }
+        ent.Comp.Stashes = newStashes;
+        Dirty(ent);
+    }
+
+    private void OnInteractHand(Entity<HiddenStashComponent> ent, ref InteractHandEvent args)
+    {
+        if (args.Handled)
+            return;
+
+
+        foreach (var stash in ent.Comp.Stashes)
+        {
+            if (!stash.EmptyHandSearches)
+                continue;
+            if (CanSearch(stash, args.User))
+            {
+                args.Handled = TrySearch(ent, stash, args.User);
+                break;
+            }
+        }
     }
 
     private void OnInteractUsing(Entity<HiddenStashComponent> ent, ref InteractUsingEvent args)
@@ -36,15 +75,21 @@ public sealed partial class HiddenStashSystem : EntitySystem
         if (args.Handled)
             return;
 
-        if (!CanSearch(ent, args.User, args.Used))
-            return;
-
-        args.Handled = TrySearch(ent, args.User, args.Used);
+        foreach (var stash in ent.Comp.Stashes)
+        {
+            if (stash.ToolWhitelist == null)
+                continue; // Don't allow searching with a tool if no tool is required
+            if (CanSearch(stash, args.User, args.Used))
+            {
+                args.Handled = TrySearch(ent, stash, args.User, args.Used);
+                break;
+            }
+        }
     }
 
-    private bool TrySearch(Entity<HiddenStashComponent> ent, EntityUid user, EntityUid? used)
+    private bool TrySearch(Entity<HiddenStashComponent> ent, HiddenStash stash, EntityUid user, EntityUid? used = null)
     {
-        var doAfterArgs = new DoAfterArgs(EntityManager, user, ent.Comp.DoAfter, new HiddenStashDoAfter(), ent)
+        var doAfterArgs = new DoAfterArgs(EntityManager, user, stash.DoAfter, new HiddenStashDoAfter() { Stash = stash }, ent)
         {
             BreakOnDamage = true,
             BreakOnDropItem = true,
@@ -56,7 +101,7 @@ public sealed partial class HiddenStashSystem : EntitySystem
         };
         var doAfter = _doAfter.TryStartDoAfter(doAfterArgs);
         if (doAfter)
-            _popup.PopupPredicted(Loc.GetString(ent.Comp.Popup, ("target", ent), ("tool", used != null ? used : user)), Loc.GetString(ent.Comp.PopupOthers, ("user", user), ("target", ent), ("tool", used != null ? used : user)), user, user, PopupType.Medium);
+            _popup.PopupPredicted(Loc.GetString(stash.Popup, ("target", ent), ("tool", used != null ? used : user)), Loc.GetString(stash.PopupOthers, ("user", user), ("target", ent), ("tool", used != null ? used : user)), user, user, PopupType.Medium);
         return doAfter;
     }
 
@@ -66,15 +111,16 @@ public sealed partial class HiddenStashSystem : EntitySystem
             return;
 
         var coords = _transform.GetMoverCoordinates(ent);
-        var spawned = PredictedSpawnAtPosition(ent.Comp.Reward, coords);
-        var pickedUp = _hands.TryPickupAnyHand(args.User, spawned, animate: ent.Comp.AnimatePickup);
+        var spawned = PredictedSpawnAtPosition(args.Stash.Reward, coords);
+        var pickedUp = _hands.TryPickupAnyHand(args.User, spawned, animate: args.Stash.AnimatePickup);
 
-        if (ent.Comp.SearchEffect != null)
-            PredictedSpawnAtPosition(ent.Comp.SearchEffect.Value, pickedUp ? _transform.GetMoverCoordinates(args.User) : coords);
-        _audio.PlayPredicted(ent.Comp.SearchSound, ent, args.User);
+        if (args.Stash.SearchEffect != null)
+            PredictedSpawnAtPosition(args.Stash.SearchEffect.Value, pickedUp ? _transform.GetMoverCoordinates(args.User) : coords);
+        _audio.PlayPredicted(args.Stash.SearchSound, ent, args.User);
 
-        ent.Comp.Searched = true;
-        ent.Comp.SearchedBy.Add(args.User);
+        ent.Comp.Stashes.Remove(args.Stash);
+        Dirty(ent); // Manual dirty to avoid mispredicts
+        args.Handled = true;
     }
 
     public void OnGetInteractionVerbs(Entity<HiddenStashComponent> ent, ref GetVerbsEvent<InteractionVerb> args)
@@ -82,61 +128,79 @@ public sealed partial class HiddenStashSystem : EntitySystem
         if (!args.CanAccess || !args.CanInteract)
             return;
 
-        if (!CanSearch(ent, args.User, args.Using))
-            return;
+        Dictionary<string, InteractionVerb> verbs = [];
 
         var user = args.User;
         var used = args.Using;
 
-        InteractionVerb verb = new()
+        foreach (var stash in ent.Comp.Stashes)
         {
-            Act = () =>
+            if (CanSearch(stash, user, used))
             {
-                TrySearch(ent, user, used != null ? used.Value : EntityUid.Invalid);
-            },
-            Text = Loc.GetString(ent.Comp.Verb),
-            Icon = ent.Comp.VerbIcon
-        };
+                InteractionVerb verb = new()
+                {
+                    Act = () =>
+                    {
+                        TrySearch(ent, stash, user, used);
+                    },
+                    Text = Loc.GetString(stash.Verb),
+                    Icon = stash.VerbIcon
+                };
+                verbs.TryAdd(stash.Identifier, verb);
+            }
+        }
 
-        args.Verbs.Add(verb);
+        foreach (var verb in verbs)
+            args.Verbs.Add(verb.Value);
     }
 
 
-    private bool CanSearch(Entity<HiddenStashComponent> ent, EntityUid user, EntityUid? used)
+    private bool CanSearch(HiddenStash stash, EntityUid user, EntityUid? used = null)
     {
-        if (ent.Comp.OnlyOnceGlobal && ent.Comp.Searched)
+        if (used == null && stash.ToolWhitelist != null)
             return false;
 
-        if (ent.Comp.OnlyOncePerUser && ent.Comp.SearchedBy.Contains(user))
-            return false;
-
-        if (used == null && ent.Comp.ToolWhitelist != null)
-            return false;
-
-        if (used != null && !_whitelist.IsWhitelistPassOrNull(ent.Comp.ToolWhitelist, used.Value))
+        if (used != null && !_whitelist.IsWhitelistPassOrNull(stash.ToolWhitelist, used.Value))
             return false;
 
         var mind = _mind.GetMind(user);
-        if (ent.Comp.UserRoleWhitelist != null)
-        {
-            if (!TryComp<MindComponent>(mind, out var mindComp) || !_roles.MindHasRole((mind.Value, mindComp), ent.Comp.UserRoleWhitelist))
+        if (stash.UserRoleWhitelist != null)
+            if (!TryComp<MindComponent>(mind, out var mindComp) || !_roles.MindHasRole((mind.Value, mindComp), stash.UserRoleWhitelist))
                 return false;
-        }
 
         return true;
     }
 
     private void OnExamined(Entity<HiddenStashComponent> ent, ref ExaminedEvent args)
     {
-        if (ent.Comp.ExamineText == null)
-            return;
-        if (ent.Comp.OnlyOnceGlobal && ent.Comp.Searched)
-            return;
-        if (ent.Comp.OnlyOncePerUser && ent.Comp.SearchedBy.Contains(args.Examiner))
-            return;
-        if (!_interact.InRangeAndAccessible(args.Examiner, ent.Owner))
+        Dictionary<string, LocId> examines = [];
+        foreach (var stash in ent.Comp.Stashes)
+        {
+            if (stash.ExamineText != null && _interact.InRangeAndAccessible(args.Examiner, ent.Owner))
+                examines.TryAdd(stash.Identifier, stash.ExamineText.Value);
+        }
+
+        foreach (var examine in examines)
+            args.PushMarkup(Loc.GetString(examine.Value));
+    }
+
+    public void AddStash(Entity<HiddenStashComponent?> ent, HiddenStash stash)
+    {
+        if (!Resolve(ent.Owner, ref ent.Comp))
             return;
 
-        args.PushMarkup(Loc.GetString(ent.Comp.ExamineText));
+        ent.Comp.Stashes.Add(stash);
+        Dirty(ent);
+        return;
+    }
+
+    public bool TryRemoveStash(Entity<HiddenStashComponent?> ent, HiddenStash stash)
+    {
+        if (!Resolve(ent.Owner, ref ent.Comp))
+            return false;
+
+        var result = ent.Comp.Stashes.Remove(stash);
+        Dirty(ent);
+        return result;
     }
 }

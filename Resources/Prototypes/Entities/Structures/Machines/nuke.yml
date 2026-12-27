@@ -119,20 +119,23 @@
   - type: FTLSmashImmune
   # Start Dusk Change: Traitors get bonus TC for scanning the nuke
   - type: HiddenStash
-    doAfter: 15
-    examineText: null
-    verb: hidden-stash-scan
-    popup: hidden-stash-scan-popup 
-    popupOthers: hidden-stash-scan-popup-others
-    searchEffect: EffectFlashRedspace
-    searchSound: null
-    animatePickup: false
-    toolWhitelist:
-      components:
-      - Pda
-    userRoleWhitelist:
-      components:
-      - TraitorRole
+    stashes: 
+    - identifier: TraitorScanTarget
+      chance: 0.5
+      doAfter: 15
+      examineText: lkjlkj
+      verb: hidden-stash-scan
+      popup: hidden-stash-scan-popup 
+      popupOthers: hidden-stash-scan-popup-others
+      searchEffect: EffectFlashRedspace
+      searchSound: null
+      animatePickup: false
+      toolWhitelist:
+        components:
+        - Pda
+      userRoleWhitelist:
+        components:
+        - TraitorRole
   # End Dusk Change
 
 - type: entity
