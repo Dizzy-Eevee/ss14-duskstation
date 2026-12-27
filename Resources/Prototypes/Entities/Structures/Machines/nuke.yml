@@ -121,9 +121,8 @@
   - type: HiddenStash
     stashes: 
     - identifier: TraitorScanTarget
-      chance: 0.5
       doAfter: 15
-      examineText: lkjlkj
+      examineText: null
       verb: hidden-stash-scan
       popup: hidden-stash-scan-popup 
       popupOthers: hidden-stash-scan-popup-others
