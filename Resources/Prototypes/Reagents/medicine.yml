@@ -133,7 +133,7 @@
         damage:
           types:
             Radiation: -3
-            Blunt: 1.5
+            Slash: 1.5 # Dusk Change: Blunt -> Slash
 
 - type: reagent
   id: WizDenBicaridine # Dusk Change - Bicaridine > WizDenBicaridine - Hardfork AdmiralChem
@@ -658,7 +658,13 @@
       - !type:EvenHealthChange
         damage:
           Brute: -1.75
-          Airloss: -1
+      # Start Dusk Change: Poly only heals asphyx
+      #    Airloss: -1
+      - !type:HealthChange
+        damage:
+          types:
+            Asphyxiation: -1
+      # End Dusk Change
       - !type:HealthChange
         conditions:
         - !type:ReagentCondition

@@ -198,9 +198,12 @@
     hidden: true
     damage:
       types:
-        Blunt: 3
-        Piercing: 3
-        Slash: 3
+        # Start Dusk Change: Just do piercing
+        #Blunt: 3
+        #Piercing: 3
+        #Slash: 3
+        Piercing: 9
+        # End Dusk Change
     animation: WeaponArcBite
   - type: Climbing
   - type: NameIdentifier

@@ -881,12 +881,26 @@
         factor: 2
       - !type:SatiateHunger
         factor: -2
-      - !type:EvenHealthChange
+      # Start Dusk Change: Revert TDD buff
+      #- !type:EvenHealthChange
+      #  damage:
+      #    Burn: -1
+      #    Brute: -1
+      #    Airloss: -1
+      #    Toxin: -1
+      - !type:HealthChange
         damage:
-          Burn: -1
-          Brute: -1
-          Airloss: -1
-          Toxin: -1
+          types:
+            Blunt: -0.33
+            Slash: -0.33
+            Piercing: -0.33
+            Heat: -0.25
+            Cold: -0.25
+            Shock: -0.25
+            Caustic: -0.25
+            Poison: -0.5
+            Radiation: -0.5
+      # End Dusk Change
 
 - type: reagent
   id: DriestMartini

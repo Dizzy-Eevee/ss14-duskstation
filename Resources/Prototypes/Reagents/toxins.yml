@@ -846,14 +846,13 @@
         - !type:MetabolizerTypeCondition
           type: [Vox]
       # Dusk Change Start - SynthChem
-      - !type:HealthChange
+      - !type:EvenHealthChange
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Robotic, Vox ]
         probability: 0.5
         damage:
-          groups:
-            Brute: -0.2 # Half of Protein
+          Brute: -0.2 # Half of Protein
       - !type:ModifyBloodLevel
         conditions:
         - !type:MetabolizerTypeCondition
