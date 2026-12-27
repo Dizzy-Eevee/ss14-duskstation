@@ -1,6 +1,6 @@
 - type: entity
-  id: HolosignSecurityTape
   parent: HolosignWetFloor
+  id: HolosignSecurityTape
   name: holographic tape
   description: A holographic tape line indicating a restricted area. Intimidating, but it's not stopping anyone.
   components:
