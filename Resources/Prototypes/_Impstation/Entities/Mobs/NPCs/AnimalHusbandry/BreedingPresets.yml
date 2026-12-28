@@ -16,12 +16,14 @@
     - BoarWild   
   possibleInfants: !type:GroupSelector
     children:
-    - id: MobBoar
-      weight: 30
-      conditions:
-      - !type:ValidPartnerCondition
-        validPartners:
-        - BoarWild
+    # Start Dusk Change: We don't have wild boars
+    #- id: MobBoar
+    #  weight: 30
+    #  conditions:
+    #  - !type:ValidPartnerCondition
+    #    validPartners:
+    #    - BoarWild
+    # End Dusk Change
     - id: MobPigInfant
       weight: 10
     - id: MobBoarInfant
