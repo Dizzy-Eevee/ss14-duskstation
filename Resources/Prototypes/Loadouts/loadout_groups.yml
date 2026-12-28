@@ -1025,6 +1025,7 @@
   loadouts:
   - BrownShoes
   - EngineeringWinterBoots
+  - WorkBoots # Dusk Change: Add workboots to CE
 
 - type: loadoutGroup
   id: ChiefEngineerJobTrinkets
@@ -1143,6 +1144,7 @@
   loadouts:
   - WhiteShoes
   - EngineeringWinterBoots
+  - WorkBoots # Dusk Change: Add Workboots to Atmos Techs
 
 - type: loadoutGroup
   id: AtmosphericTechnicianJobTrinkets

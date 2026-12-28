@@ -1,4 +1,5 @@
-﻿- type: cargoProduct
+﻿# Washing Machine
+- type: cargoProduct
   id: ServiceWashingMachineKit
   icon:
     sprite: _Funkystation/Structures/Machines/washing_machine.rsi
@@ -7,3 +8,16 @@
   cost: 1500
   category: cargoproduct-category-name-service
   group: market
+
+# Document Printer
+# # Dusk Change Start - Comment out - Not yet time
+# - type: cargoProduct
+#   id: ServiceDocumentPrinterKit
+#   icon:
+#     sprite: _Funkystation/Structures/Machines/document_printer.rsi
+#     state: icon
+#   product: CrateServiceDocumentPrinterSet
+#   cost: 900
+#   category: cargoproduct-category-name-service
+#   group: market
+# # Dusk Change End

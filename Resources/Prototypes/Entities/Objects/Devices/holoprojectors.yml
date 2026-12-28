@@ -151,11 +151,15 @@
 - type: entity
   parent: Holoprojector
   id: HoloprojectorSecurity
-  name: holobarrier projector
-  description: Creates a solid but fragile holographic barrier.
+  # Start Dusk Change: Rebrand holobarriers as holotape (no collision blocker)
+  # name: holobarrier projector
+  # description: Creates a solid but fragile holographic barrier.
+  name: holotape projector
+  description: Creates a holographic tape line for designating an area as restricted.
+  # End Dusk Change
   components:
   - type: HolosignProjector
-    signProto: HolosignSecurity
+    signProto: HolosignSecurityTape # Dusk Change: HolosignSecurity -> HolosignSecurityTape
     chargeUse: 90
   - type: Sprite
     sprite: Objects/Devices/Holoprojectors/security.rsi

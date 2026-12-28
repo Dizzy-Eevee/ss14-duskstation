@@ -25,6 +25,7 @@ using Content.Server.ServerUpdates;
 using Content.Server.Voting.Managers;
 using Content.Server.Worldgen.Tools;
 using Content.Shared._Harmony.JoinQueue;
+using Content.Shared._Starlight.DocumentManager; // Dusk Change - Forky Document Printer - Starlight
 using Content.Shared.Administration.Logs;
 using Content.Shared.Administration.Managers;
 using Content.Shared.Chat;
@@ -80,6 +81,7 @@ internal static class ServerContentIoC
         deps.Register<ConnectionManager>();
         deps.Register<MultiServerKickManager>();
         deps.Register<CVarControlManager>();
+        deps.Register<PreWrittenDocumentManager>(); // Dusk Change - Forky Document Printer - Starlight
         deps.Register<DiscordLink>();
         deps.Register<DiscordChatLink>();
         deps.Register<IJoinQueueManager, JoinQueueManager>(); // Harmony

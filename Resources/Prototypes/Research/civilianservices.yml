@@ -68,6 +68,7 @@
     - DawInstrumentMachineCircuitboard
     - MassMediaCircuitboard
     - JukeboxCircuitBoard
+    - DocumentPrinterCircuitboard # Dusk Change - Funky - close enough I guess
 
 - type: technology
   id: MeatManipulation
