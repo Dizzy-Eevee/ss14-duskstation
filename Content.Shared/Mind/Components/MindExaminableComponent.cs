@@ -16,6 +16,14 @@ public sealed partial class MindExaminableComponent : Component
     /// </summary>
     [DataField, AutoNetworkedField]
     public MindState State = MindState.None;
+
+    // Start Dusk Change: Prefix field for customizing SSD text
+    /// <summary>
+    /// The prefix for examine LocIds. See <see cref="MindExamineSystem"/> for specific strings.
+    /// </summary>
+    [DataField]
+    public string Prefix = "";
+    // End Dusk Change
 }
 
 /// <summary>

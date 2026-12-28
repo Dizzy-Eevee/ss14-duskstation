@@ -299,6 +299,8 @@
     entries:
       Burger: Brain
       Taco: Brain
+  - type: MindExaminable # Dusk Change: Show SSD/Catatonic text on brains
+    prefix: brain-
 
 - type: entity
   parent: OrganBase
