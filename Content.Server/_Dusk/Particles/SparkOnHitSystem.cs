@@ -15,8 +15,6 @@ public sealed partial class SparkOnHitSystem : EntitySystem
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private AtmosphereSystem _atmos = default!;
-    [Dependency] private PopupSystem _popup = default!;
-
 
     public override void Initialize()
     {
