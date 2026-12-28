@@ -2959,4 +2959,58 @@
   id: 312
   time: '2026-12-19T04:12:43.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/485
+- author: BlueMoon059
+  changes:
+  - message: Chief Engineers now have access to the workboots as a shoe loadout option.
+    type: Add
+  - message: Atmospheric Technicians now have access to the workboots as a shoe loadout
+      option.
+    type: Add
+  id: 313
+  time: '2026-12-21T22:30:56.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/490
+- author: Dizzy-Eevee, TrixxedHeart
+  changes:
+  - message: IPCs and most machines now have a chance to give off sparks when taking
+      damage (with higher single-hit damage having a higher chance of producing sparks).
+      Sparks act as an ignition source for flammable materials.
+    type: Add
+  - message: Light fixtures will now emit a shower of sparks when their bulb is broken.
+      Sparks act as an ignition source for flammable materials.
+    type: Add
+  id: 314
+  time: '2026-12-24T02:40:49.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/403
+- author: CollectionOfBones128, Zergologist, Ven, AraiMaia, pirakaplant, taydeo
+  changes:
+  - message: Added a new Document Printer, allowing players to print out forms without
+      needing to source them outside of the game.
+    type: Add
+  id: 315
+  time: '2026-12-26T02:26:03.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/495
+- author: CollectionOfBones128, yagwog, AraiMaia
+  changes:
+  - message: Fillable form fields have been added to paperwork. Use [form], [check]
+      and [signature] to make your paperwork significantly more convenient to fill
+      out.
+    type: Add
+  id: 316
+  time: '2026-12-26T02:32:00.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/497
+- author: Dizzy-Eevee, mqole
+  changes:
+  - message: Pointing with a ranged weapon in your active hands will now show a crosshair
+      instead of an arrow.
+    type: Add
+  id: 317
+  time: '2026-12-26T03:12:01.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/500
+- author: Dinoguy12349
+  changes:
+  - message: Fixed cognizine not working on IPCs
+    type: Fix
+  id: 318
+  time: '2026-12-26T20:45:08.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/503
 Order: -1

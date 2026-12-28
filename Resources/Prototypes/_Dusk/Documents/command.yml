@@ -1,0 +1,18 @@
+# General Command
+- type: document
+  id: DocCommandTest
+  name: doc-command-test-name
+  description: doc-command-test-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: test.txt
+
+
+# HoP Only
+- type: document
+  id: DocHoPTest
+  name: doc-hop-test-name
+  description: doc-hop-test-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: test.txt

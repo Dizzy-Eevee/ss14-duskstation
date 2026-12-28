@@ -327,6 +327,18 @@
     - !type:PlaySoundBehavior
       sound:
         collection: MeatLaserImpact
+  - type: SparkOnHit
+    effect: DuskSparks
+    minDamage: 4
+    sound:
+      collection: sparks
+    damageTypes:
+      - Blunt
+      - Slash
+      - Piercing
+      - Heat
+      - Cold
+      - Shock
 
 - type: entity
   parent: OrganBase

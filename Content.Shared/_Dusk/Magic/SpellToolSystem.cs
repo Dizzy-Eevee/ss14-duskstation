@@ -1,8 +1,10 @@
 using Content.Shared._Dusk.Magic.Components;
+using Content.Shared.Charges.Components;
 using Content.Shared.Charges.Systems;
 using Content.Shared.Chat;
 using Content.Shared.Chat.Prototypes;
 using Content.Shared.DoAfter;
+using Content.Shared.Examine;
 using Content.Shared.Interaction;
 using Content.Shared.Interaction.Events;
 using Content.Shared.Magic;
@@ -10,6 +12,7 @@ using Content.Shared.Popups;
 using Content.Shared.Speech;
 using Content.Shared.Speech.Muting;
 using Content.Shared.Timing;
+using Content.Shared.Verbs;
 using Content.Shared.Whitelist;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Systems;
@@ -17,6 +20,7 @@ using Robust.Shared.Map;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
+using Robust.Shared.Utility;
 
 namespace Content.Shared._Dusk.Magic;
 
@@ -24,17 +28,18 @@ namespace Content.Shared._Dusk.Magic;
 /// System for handling spell usage by <see cref="SpellOnUseComponent"/>, <see cref="SpellOnClickComponent"/>, and <see cref="SpellOnTouchComponent"/>.
 /// The spells themselves are handled in <see cref="SharedMagicSystem"/>, not here.
 /// </summary>
-public sealed class SpellToolSystem : EntitySystem
+public sealed partial class SpellToolSystem : EntitySystem
 {
-    [Dependency] private readonly SharedChatSystem _chat = default!;
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly SharedChargesSystem _sharedCharges = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
-    [Dependency] private readonly UseDelaySystem _useDelay = default!;
-    [Dependency] private readonly SharedInteractionSystem _interaction = default!;
-    [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
-    [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
+    [Dependency] private SharedChatSystem _chat = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private SharedChargesSystem _sharedCharges = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private UseDelaySystem _useDelay = default!;
+    [Dependency] private SharedInteractionSystem _interaction = default!;
+    [Dependency] private EntityWhitelistSystem _whitelist = default!;
+    [Dependency] private SharedDoAfterSystem _doAfterSystem = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private ExamineSystemShared _examine = default!;
     public override void Initialize()
     {
         SubscribeLocalEvent<SpellOnUseComponent, UseInHandEvent>(OnUse);
@@ -45,6 +50,13 @@ public sealed class SpellToolSystem : EntitySystem
 
         SubscribeLocalEvent<SpellOnClickComponent, AfterInteractEvent>(OnClickAfterInteract);
         SubscribeLocalEvent<SpellOnClickComponent, SpellToolClickDoAfterEvent>(CastClickSpell);
+
+        SubscribeLocalEvent<SpellToolExaminableComponent, GetVerbsEvent<ExamineVerb>>(OnGetExamineVerbs);
+        SubscribeLocalEvent<SpellOnUseComponent, SpellToolExamineEvent>(OnExamineEventUse);
+        SubscribeLocalEvent<SpellOnClickComponent, SpellToolExamineEvent>(OnExamineEventClick);
+        SubscribeLocalEvent<SpellOnTouchComponent, SpellToolExamineEvent>(OnExamineEventTouch);
+
+        SubscribeLocalEvent<SpellToolExaminableComponent, ExaminedEvent>(OnExamined);
     }
     #region On-use Spells
     private void OnUse(Entity<SpellOnUseComponent> ent, ref UseInHandEvent args)
@@ -128,7 +140,10 @@ public sealed class SpellToolSystem : EntitySystem
             return;
 
         if (!_interaction.InRangeUnobstructed(args.User, target, ent.Comp.Range))
+        {
+            _popup.PopupPredicted(Loc.GetString("spell-popup-out-of-range"), null, args.User, args.User);
             return;
+        }
 
         var doAfterTime = ent.Comp.CastTime;
 
@@ -290,6 +305,93 @@ public sealed class SpellToolSystem : EntitySystem
             _chat.TryEmoteWithChat(caster, emote);
         _audio.PlayPredicted(sound, caster, caster); //TODO: #43535 fixes projectile spells not playing their audio for the client.
     }
+
+    #region Examine
+    /// <summary>
+    /// Adds stat detail window to all spellbooks
+    /// </summary>
+    private void OnGetExamineVerbs(Entity<SpellToolExaminableComponent> ent, ref GetVerbsEvent<ExamineVerb> args)
+    {
+        var ev = new SpellToolExamineEvent(new FormattedMessage(), args.User);
+
+        ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine"));
+
+        RaiseLocalEvent(ent, ref ev);
+
+        if (TryComp<UseDelayComponent>(ent, out var delay))
+        {
+            if (!ev.Message.IsEmpty)
+                ev.Message.PushNewline();
+            if (delay.Delay == TimeSpan.Zero)
+                ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cooldown-none"));
+            else
+                ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cooldown", ("time", delay.Delay.TotalSeconds)));
+        }
+
+        if (TryComp<LimitedChargesComponent>(ent, out var charges))
+        {
+            if (!ev.Message.IsEmpty)
+                ev.Message.PushNewline();
+            ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-charges", ("curColor", charges.LastCharges == 0 ? "red" : charges.LastCharges == charges.MaxCharges ? "lightblue" : "lightgoldenrodyellow"), ("curCharges", charges.LastCharges), ("maxCharges", charges.MaxCharges)));
+        }
+
+        if (TryComp<AutoRechargeComponent>(ent, out var recharge))
+        {
+            if (!ev.Message.IsEmpty)
+                ev.Message.PushNewline();
+            ev.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-recharge", ("time", recharge.RechargeDuration.TotalSeconds)));
+        }
+
+        if (ev.Message.Count > 1) // If we somehow only have the first line, don't add the examine tab.
+            _examine.AddDetailedExamineVerb(args, ent.Comp, ev.Message, "stats", "/Textures/Interface/VerbIcons/dot.svg.192dpi.png", "examine spell stats");
+
+    }
+
+    private void OnExamineEventUse(Entity<SpellOnUseComponent> ent, ref SpellToolExamineEvent args)
+    {
+        if (!args.Message.IsEmpty)
+            args.Message.PushNewline();
+        if (ent.Comp.CastTime == 0)
+            args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cast-time-instant", ("method", Loc.GetString("spell-tool-method-activate"))));
+        else
+            args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cast-time", ("method", Loc.GetString("spell-tool-method-activate")), ("time", ent.Comp.CastTime)));
+    }
+
+    private void OnExamineEventClick(Entity<SpellOnClickComponent> ent, ref SpellToolExamineEvent args)
+    {
+        if (!args.Message.IsEmpty)
+            args.Message.PushNewline();
+        if (ent.Comp.CastTime == 0)
+            args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cast-time-instant", ("method", Loc.GetString("spell-tool-method-click"))));
+        else
+            args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cast-time", ("method", Loc.GetString("spell-tool-method-click")), ("time", ent.Comp.CastTime)));
+    }
+
+    private void OnExamineEventTouch(Entity<SpellOnTouchComponent> ent, ref SpellToolExamineEvent args)
+    {
+        if (!args.Message.IsEmpty)
+            args.Message.PushNewline();
+        if (ent.Comp.CastTime == 0)
+            args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cast-time-instant", ("method", Loc.GetString("spell-tool-method-touch"))));
+        else
+            args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-cast-time", ("method", Loc.GetString("spell-tool-method-touch")), ("time", ent.Comp.CastTime)));
+        args.Message.PushNewline();
+        args.Message.AddMarkupPermissive(Loc.GetString("spell-tool-examine-range", ("range", ent.Comp.Range)));
+    }
+
+    private void OnExamined(Entity<SpellToolExaminableComponent> ent, ref ExaminedEvent args)
+    {
+        using (args.PushGroup(nameof(SpellToolExaminableComponent), 100))
+        {
+            if (TryComp<SpellOnUseComponent>(ent, out var use))
+                args.PushMarkup(Loc.GetString(use.Tooltip));
+            if (TryComp<SpellOnClickComponent>(ent, out var click))
+                args.PushMarkup(Loc.GetString(click.Tooltip));
+            if (TryComp<SpellOnTouchComponent>(ent, out var touch))
+                args.PushMarkup(Loc.GetString(touch.Tooltip));
+        }
+    }
+    #endregion
 }
 
 /// <summary>
@@ -310,3 +412,6 @@ public sealed partial class SpellToolClickDoAfterEvent : DoAfterEvent
     public override SpellToolClickDoAfterEvent Clone() => this;
 }
 
+
+[ByRefEvent]
+public readonly record struct SpellToolExamineEvent(FormattedMessage Message, EntityUid User);

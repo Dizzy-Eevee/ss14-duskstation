@@ -1,0 +1,29 @@
+{
+    "version": 1,
+    "license": "CC-BY-NC-SA-4.0",
+    "copyright": "Sprites by Dizzy-Eevee",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "icon_fish"
+        },
+        {
+            "name": "icon_mouse"
+        },
+        {
+            "name": "icon_shittylittlecat"
+        },
+        {
+            "name": "icon_banana"
+        },
+        {
+            "name": "icon_rgb"
+        },
+        {
+            "name": "icon_runes"
+        }
+    ]
+}

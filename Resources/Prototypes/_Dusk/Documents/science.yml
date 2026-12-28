@@ -1,0 +1,7 @@
+- type: document
+  id: DocScienceTest
+  name: doc-Science-test-name
+  description: doc-Scienc-test-desc
+  category: DocCatScience
+  paperPrototype: Paper
+  contentFileName: test.txt
