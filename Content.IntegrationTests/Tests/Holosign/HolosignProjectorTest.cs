@@ -81,33 +81,35 @@ public sealed class HolosignProjectorTest : MovementTest
             (holoBarrierProtoId, 1),
             (WallPrototype, 2));
         Target = FromServer(await FindEntity(holoBarrierProtoId));
-        var timeRemaining = Comp<TimedDespawnComponent>(Target).Lifetime;
+        //var timeRemaining = Comp<TimedDespawnComponent>(Target).Lifetime; // Dusk Change: Unused due to below changes
 
         // Check that the barrier is at the location we clicked at.
         AssertLocation(Target, TargetCoords);
 
+        // Start Dusk Change: Holobarriers were replaced with non-movement-blocking holotape; These tests will never pass.
         // Try moving past the barrier.
-        Assert.That(Delta(), Is.GreaterThan(0.5), "Player was not located west of the holobarrier.");
-        await Move(DirectionFlag.East, 0.5f);
-        Assert.That(Delta(), Is.GreaterThan(0.5), "Player was able to walk through a holobarrier.");
+        //Assert.That(Delta(), Is.GreaterThan(0.5), "Player was not located west of the holobarrier.");
+        //await Move(DirectionFlag.East, 0.5f);
+        //Assert.That(Delta(), Is.GreaterThan(0.5), "Player was able to walk through a holobarrier.");
 
         // Try to climb the barrier.
-        await Interact(Target, TargetCoords, altInteract: true);
+        //await Interact(Target, TargetCoords, altInteract: true);
 
         // We should be able to move past the barrier now.
-        await Move(DirectionFlag.East, 0.5f);
-        Assert.That(Delta(), Is.LessThan(-0.5), "Player was not able to climb over a holobarrier.");
+        //await Move(DirectionFlag.East, 0.5f);
+        //Assert.That(Delta(), Is.LessThan(-0.5), "Player was not able to climb over a holobarrier.");
 
         // We should not be able to walk back without climbing again.
-        await Move(DirectionFlag.West, 0.5f);
-        Assert.That(Delta(), Is.LessThan(-0.5), "Player was able to walk through a holobarrier.");
+        //await Move(DirectionFlag.West, 0.5f);
+        //Assert.That(Delta(), Is.LessThan(-0.5), "Player was able to walk through a holobarrier.");
 
         // Wait until the barrier despawns.
-        await RunSeconds(timeRemaining);
-        AssertDeleted(Target);
+        //await RunSeconds(timeRemaining);
+        //AssertDeleted(Target);
 
         // We should be able to walk back now.
-        await Move(DirectionFlag.West, 0.5f);
-        Assert.That(DeltaCoordinates(), Is.GreaterThan(0.5), "Player was able to walk past a deleted holobarrier.");
+        //await Move(DirectionFlag.West, 0.5f);
+        //Assert.That(DeltaCoordinates(), Is.GreaterThan(0.5), "Player was able to walk past a deleted holobarrier.");
+        // End Dusk Change
     }
 }
