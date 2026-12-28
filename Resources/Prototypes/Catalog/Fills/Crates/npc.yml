@@ -42,9 +42,11 @@
           weight: 0.005
 
 - type: entity
-  abstract: true # Dusk Change: Replaced by imp version CrateNPCHen
   parent: CrateLivestock
-  id: CrateNPCChicken
+  # Start Dusk Change: Replaced by imp version
+  id: WizdenCrateNPCChicken
+  abstract: true
+  # End Dusk Change
   name: chicken crate
   description: A crate containing four fully grown chickens.
   components:

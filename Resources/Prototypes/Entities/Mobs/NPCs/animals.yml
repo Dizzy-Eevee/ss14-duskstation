@@ -223,7 +223,7 @@
         state: chicken-moving  # Dusk Change: Impstation: Chicken Resprite
     noMovementLayers:
       movement:
-        state: chicken   Dusk Change: Impstation: Chicken Resprite
+        state: chicken # Dusk Change: Impstation: Chicken Resprite
   - type: Fixtures
     fixtures:
       fix1:
@@ -414,7 +414,6 @@
           henEgg: ""
   # End Dusk Change
 
-- type: entity
 - type: entity
   name: cockroach
   parent: SimpleMobBase
