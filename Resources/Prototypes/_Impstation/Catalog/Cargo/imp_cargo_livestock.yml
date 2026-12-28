@@ -4,7 +4,7 @@
     sprite: _Impstation/Mobs/Animals/Livestock/bull.rsi
     state: bull
   product: CrateNPCBull
-  cost: 3200
+  cost: 800 # Dusk Change: 3200 -> 800
   category: cargoproduct-category-name-livestock
   group: market
 
@@ -14,7 +14,7 @@
     sprite: _Impstation/Mobs/Animals/Livestock/bull.rsi
     state: bull
   product: CrateNPCBovine
-  cost: 6000
+  cost: 1200 # Dusk Change: 6000 -> 1200
   category: cargoproduct-category-name-livestock
   group: market
 
@@ -64,7 +64,7 @@
     sprite: _Impstation/Mobs/Animals/Livestock/buck.rsi
     state: buck
   product: CrateNPCBuck
-  cost: 1200
+  cost: 640 # Dusk Change: 1200 ->  640
   category: cargoproduct-category-name-livestock
   group: market
 
@@ -74,6 +74,6 @@
     sprite: _Impstation/Mobs/Animals/Livestock/buck.rsi
     state: buck
   product: CrateNPCGoats
-  cost: 2200
+  cost: 1200 # Dusk Change: 2200 -> 1200
   category: cargoproduct-category-name-livestock
   group: market
