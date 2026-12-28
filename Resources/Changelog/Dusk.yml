@@ -3013,4 +3013,17 @@
   id: 318
   time: '2026-12-26T20:45:08.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/503
+- author: Dizzy-Eevee
+  changes:
+  - message: Holobarrier projectors have been reworked into holotape projectors. Holotape
+      does not block movement, and serves only to indicate a restricted area.
+    type: Tweak
+  - message: Deployable barriers can now be printed at the security techfab for 5
+      steel each.
+    type: Add
+  - message: Deployable barriers are faster to deploy and undeploy (5s -> 2.5s)
+    type: Tweak
+  id: 319
+  time: '2026-12-28T04:06:16.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/507
 Order: -1
