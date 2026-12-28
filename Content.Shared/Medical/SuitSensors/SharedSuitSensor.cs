@@ -1,6 +1,7 @@
 using Content.Shared.DoAfter;
 using Robust.Shared.Map;
 using Robust.Shared.Serialization;
+using Robust.Shared.Utility; // Dusk Change: Crew monitor sprite override
 
 namespace Content.Shared.Medical.SuitSensor;
 
@@ -29,6 +30,7 @@ public sealed class SuitSensorStatus
     public int? TotalDamageThreshold;
     public float? DamagePercentage => TotalDamageThreshold == null || TotalDamage == null ? null : TotalDamage / (float) TotalDamageThreshold;
     public NetCoordinates? Coordinates;
+    public ResPath? SpritePath;
 }
 
 [Serializable, NetSerializable]
@@ -70,6 +72,7 @@ public static class SuitSensorConstants
 
     ///Used by the CrewMonitoringServerSystem to send the status of all connected suit sensors to each crew monitor
     public const string NET_STATUS_COLLECTION = "suit-status-collection";
+    public const string NET_SPRITE_PATH = "spritePath";
 }
 
 [Serializable, NetSerializable]

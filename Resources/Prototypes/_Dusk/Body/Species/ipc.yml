@@ -339,6 +339,8 @@
       - Heat
       - Cold
       - Shock
+  - type: CrewMonitorSpriteOverride
+    sprite: "/Textures/_Dusk/Interface/Alerts/ipc_crew_monitoring.rsi"
 
 - type: entity
   parent: OrganBase
