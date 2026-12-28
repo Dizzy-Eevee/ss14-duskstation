@@ -95,7 +95,7 @@ public sealed class ThirstSystem : EntitySystem
         SetThirst(uid, component, component.CurrentThirst + amount);
     }
 
-    // Imp. It works this way for Hunger thirst should do the same.
+    // Start Dusk Change: imp animal hhusbandry - It works this way for Hunger thirst should do the same.
     /// <summary>
     /// Adds to the current thirst of an entity by the specified value
     /// </summary>
@@ -108,6 +108,7 @@ public sealed class ThirstSystem : EntitySystem
             return;
         SetThirst(uid, component, component.CurrentThirst + amount);
     }
+    // End Dusk Change
 
     public void SetThirst(EntityUid uid, ThirstComponent component, float amount)
     {

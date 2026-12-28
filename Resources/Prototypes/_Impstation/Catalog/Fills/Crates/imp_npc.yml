@@ -19,6 +19,19 @@
       - id: MobBull
       - id: MobCow
 
+# Start Dusk Change: This originally overwrote upstream chicken crate proto, has been moved here.
+- type: entity
+  parent: CrateLivestock
+  id: CrateNPCHen
+  name: hen crate
+  description: A crate containing four fully grown hens. # Imp
+  components:
+  - type: StorageFill
+    contents:
+      - id: MobChicken
+        amount: 4
+# End Dusk Change
+
 - type: entity
   id: CrateNPCRooster
   parent: CrateLivestock

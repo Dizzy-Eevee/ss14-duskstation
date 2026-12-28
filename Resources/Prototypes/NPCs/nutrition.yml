@@ -6,7 +6,7 @@
         - !type:HTNPrimitiveTask
           preconditions:
             - !type:HungryPrecondition
-              minHungerState: Overfed  # Imp, see HungerThreshold Enum
+              minHungerState: Overfed  # See HungerThreshold enum # Dusk Change: Peckish -> Overfed | imp animal husbandry
           operator: !type:UtilityOperator
             proto: NearbyFood
 
@@ -36,7 +36,7 @@
         - !type:HTNPrimitiveTask
           preconditions:
             - !type:ThirstyPrecondition
-              minThirstState: OverHydrated  # Imp, see ThirstThreshold Enum
+              minThirstState: OverHydrated  # See ThirstThreshold enum # Dusk Change: Parched -> OverHydrated | imp animal husbandry
           operator: !type:UtilityOperator
             proto: NearbyDrink
 

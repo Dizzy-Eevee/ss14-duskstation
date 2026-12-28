@@ -1,0 +1,13 @@
+# Dusk Note: Was originally in upstream namespace
+- type: utilityQuery
+  id: NearbyBreedables
+  query:
+    - !type:ComponentQuery
+      components:
+        - type: ImpReproductive
+  considerations:
+    - !type:TargetDistanceCon
+      curve: !type:PresetCurve
+        preset: TargetDistance
+    - !type:TargetAccessibleCon
+      curve: !type:BoolCurve

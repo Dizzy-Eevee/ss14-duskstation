@@ -21,7 +21,7 @@
   id: Botany
   name: guide-entry-botany
   text: "/ServerInfo/Guidebook/Service/Botany.xml"
-  children: # Imp
+  children: # Dusk Change: imp animal husbandry
   - AnimalHusbandry
 
 - type: guideEntry

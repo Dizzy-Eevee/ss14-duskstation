@@ -31,9 +31,14 @@
 - type: cargoProduct
   id: LivestockChicken
   icon:
-    sprite: _Impstation/Mobs/Animals/Livestock/Chickens/hen-white.rsi # Impstation: Chicken Resprite
-    state: icon # Impstation: Chicken Resprite
-  product: CrateNPCHen # Imp
+  # Start Dusk Change: imp animal husbandry & chicken resprite
+  #  sprite: Mobs/Animals/chicken.rsi
+  #  state: icon-1
+  #product: CrateNPCChicken
+    sprite: _Impstation/Mobs/Animals/Livestock/Chickens/hen-white.rsi
+    state: icon
+  product: CrateNPCHen
+  # End Dusk Change
   cost: 1280 # Dusk Change: 4000 -> 1280
   category: cargoproduct-category-name-livestock
   group: market
@@ -91,7 +96,7 @@
 - type: cargoProduct
   id: LivestockGoat
   icon:
-    sprite: _Impstation/Mobs/Animals/Livestock/goat.rsi # Imp
+    sprite: _Impstation/Mobs/Animals/Livestock/goat.rsi # Dusk Change: imp goat resprite
     state: goat
   product: CrateNPCGoat
   cost: 640 # Dusk Change: 1200 ->  640
@@ -171,7 +176,7 @@
 - type: cargoProduct
   id: LivestockPig
   icon:
-    sprite: _Impstation/Mobs/Animals/Livestock/pig.rsi # Imp
+    sprite: _Impstation/Mobs/Animals/Livestock/pig.rsi # Dusk Change: imp pig resprite
     state: pig
   product: CrateNPCPig
   cost: 1100
