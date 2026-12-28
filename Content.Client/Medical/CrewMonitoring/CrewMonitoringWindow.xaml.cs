@@ -249,7 +249,7 @@ public sealed partial class CrewMonitoringWindow : FancyWindow
             //}
             ResPath spritePath = new ResPath("Interface/Alerts/human_crew_monitoring.rsi");
             if (sensor.SpritePath != null)
-                spritePath = sensor.SpritePath.Value;
+                spritePath = new ResPath(sensor.SpritePath);
             var specifier = new SpriteSpecifier.Rsi(spritePath, "alive");
 
             if (!sensor.IsAlive)

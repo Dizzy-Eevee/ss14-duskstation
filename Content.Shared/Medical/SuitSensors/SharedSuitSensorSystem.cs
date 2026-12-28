@@ -387,9 +387,9 @@ public abstract class SharedSuitSensorSystem : EntitySystem
             totalDamageThreshold = critThreshold.Value.Int();
 
         // Start Dusk Change: Get crew monitor icon override
-        ResPath spritePath = new ResPath("Interface/Alerts/human_crew_monitoring.rsi");
+        string spritePath = "Interface/Alerts/human_crew_monitoring.rsi";
         if (TryComp<CrewMonitorSpriteOverrideComponent>(sensor.User.Value, out var spriteOverride))
-            spritePath = spriteOverride.Sprite;
+            spritePath = spriteOverride.Sprite.ToString();
         // End Dusk Change
 
         // finally, form suit sensor status
@@ -495,7 +495,7 @@ public abstract class SharedSuitSensorSystem : EntitySystem
             TotalDamage = totalDamage,
             TotalDamageThreshold = totalDamageThreshold,
             Coordinates = coords,
-            SpritePath = spritePath != null ? new ResPath(spritePath) : null // Dusk Change: Crew monitor sprite override
+            SpritePath = spritePath // Dusk Change: Crew monitor sprite override
         };
         return status;
     }

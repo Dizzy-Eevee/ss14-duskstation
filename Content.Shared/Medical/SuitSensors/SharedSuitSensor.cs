@@ -30,7 +30,7 @@ public sealed class SuitSensorStatus
     public int? TotalDamageThreshold;
     public float? DamagePercentage => TotalDamageThreshold == null || TotalDamage == null ? null : TotalDamage / (float) TotalDamageThreshold;
     public NetCoordinates? Coordinates;
-    public ResPath? SpritePath;
+    public string? SpritePath;
 }
 
 [Serializable, NetSerializable]
