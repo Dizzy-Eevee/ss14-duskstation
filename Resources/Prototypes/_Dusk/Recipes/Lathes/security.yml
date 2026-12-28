@@ -1,0 +1,4 @@
+- type: latheRecipe
+  parent: BaseTargetRecipe # 5 steel, no material discount (drops 5 steel when destroyed)
+  id: DeployableBarrier
+  result: DeployableBarrier

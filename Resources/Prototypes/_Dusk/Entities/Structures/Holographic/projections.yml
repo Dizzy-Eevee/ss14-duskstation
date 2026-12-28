@@ -1,0 +1,16 @@
+- type: entity
+  parent: HolosignWetFloor
+  id: HolosignSecurityTape
+  name: holographic tape
+  description: A holographic tape line indicating a restricted area. Intimidating, but it's not stopping anyone.
+  components:
+    - type: Sprite
+      sprite: _Dusk/Structures/Holo/security.rsi
+      state: icon
+    - type: TimedDespawn
+      lifetime: 180
+    - type: PointLight
+      enabled: true
+      radius: 3
+      color: red
+    - type: Clickable
