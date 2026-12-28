@@ -23,7 +23,6 @@ using Robust.Shared.Map;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
-using Robust.Shared.Utility; // Dusk Change: Crew monitor sprite override
 
 namespace Content.Shared.Medical.SuitSensors;
 
@@ -44,6 +43,7 @@ public abstract class SharedSuitSensorSystem : EntitySystem
     [Dependency] private readonly IGameTiming _timing = default!;
 
     private EntityQuery<SuitSensorComponent> _sensorQuery;
+    private EntityQuery<CrewMonitorSpriteOverrideComponent> _spriteQuery; // Dusk Change: Custom crewmon indicator sprites
     public override void Initialize()
     {
         base.Initialize();
@@ -61,6 +61,7 @@ public abstract class SharedSuitSensorSystem : EntitySystem
         SubscribeLocalEvent<SuitSensorComponent, SuitSensorChangeDoAfterEvent>(OnSuitSensorDoAfter);
 
         _sensorQuery = GetEntityQuery<SuitSensorComponent>();
+        _spriteQuery = GetEntityQuery<CrewMonitorSpriteOverrideComponent>(); // Dusk Change: Custom crewmon indicator sprites
     }
 
     /// <summary>
@@ -388,7 +389,7 @@ public abstract class SharedSuitSensorSystem : EntitySystem
 
         // Start Dusk Change: Get crew monitor icon override
         string spritePath = "Interface/Alerts/human_crew_monitoring.rsi";
-        if (TryComp<CrewMonitorSpriteOverrideComponent>(sensor.User.Value, out var spriteOverride))
+        if (_spriteQuery.TryComp(sensor.User.Value, out var spriteOverride))
             spritePath = spriteOverride.Sprite.ToString();
         // End Dusk Change
 
