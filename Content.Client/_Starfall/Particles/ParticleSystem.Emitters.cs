@@ -131,7 +131,10 @@ public sealed partial class ParticleSystem
         {
             // Directional effects define force in emitter-local space. Convert it to the
             // screen-space simulation coordinates; the draw path later applies the grid transform.
-            var localForce = Transform(forceEnt).LocalRotation.RotateVec(constForce);
+            // Start Dusk Change: Use worldspace
+            //var localForce = Transform(forceEnt).LocalRotation.RotateVec(constForce);
+            var localForce = _transform.GetWorldRotation(forceEnt).RotateVec(constForce);
+            // End Dusk Change
             constForce = RotateVector(localForce, eyeAngle);
         }
 
@@ -310,7 +313,10 @@ public sealed partial class ParticleSystem
                 // SpawnOffset is local to the attached entity for directional effects. Because
                 // these coordinates are relative to the grid, shuttle rotation moves the nozzle
                 // position automatically on every subsequent draw.
-                var localOffset = Transform(offsetEnt).LocalRotation.RotateVec(spawnOffset);
+                // Start Dusk Change: Use world position actually
+                //var localOffset = Transform(offsetEnt).LocalRotation.RotateVec(spawnOffset);
+                var localOffset = _transform.GetWorldRotation(offsetEnt).RotateVec(spawnOffset);
+                // End Dusk Change
                 p.SpawnCoordinates = new EntityCoordinates(
                     emitter.Coordinates.EntityId,
                     emitter.Coordinates.Position + localOffset);
@@ -417,7 +423,10 @@ public sealed partial class ParticleSystem
             return;
 
         // Stay in grid-local space here; rendering applies the grid's live world rotation.
-        var localDirection = Transform(rotatingEnt).LocalRotation.RotateVec(Vector2.UnitY);
+        // Start Dusk Change: Use worldspace
+        //var localDirection = Transform(rotatingEnt).LocalRotation.RotateVec(Vector2.UnitY);
+        var localDirection = _transform.GetWorldRotation(rotatingEnt).RotateVec(Vector2.UnitY);
+        // End Dusk Change
         var screenDirection = RotateVector(localDirection, eyeAngle);
         emitter.EffectiveEmitAngle += MathF.Atan2(screenDirection.X, screenDirection.Y);
     }

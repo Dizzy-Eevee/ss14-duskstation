@@ -16,15 +16,15 @@ namespace Content.Client._Starfall.Particles;
 /// </summary>
 public sealed partial class ParticleSystem : EntitySystem
 {
-    [Dependency] private readonly IOverlayManager _overlayManager = default!;
-    [Dependency] private readonly IPrototypeManager _protoManager = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
-    [Dependency] private readonly SharedMapSystem _mapSystem = default!;
-    [Dependency] private readonly IConfigurationManager _cfg = default!;
-    [Dependency] private readonly IEyeManager _eye = default!;
-    [Dependency] private readonly IResourceCache _resourceCache = default!;
-    [Dependency] private readonly SpriteSystem _spriteSystem = default!;
+    [Dependency] private IOverlayManager _overlayManager = null!;
+    [Dependency] private IPrototypeManager ProtoMan = null!;
+    [Dependency] private IRobustRandom _random = null!;
+    [Dependency] private SharedTransformSystem _transform = null!;
+    [Dependency] private SharedMapSystem _mapSystem = null!;
+    [Dependency] private IConfigurationManager _cfg = null!;
+    [Dependency] private IEyeManager _eye = null!;
+    [Dependency] private IResourceCache _resourceCache = null!;
+    [Dependency] private SpriteSystem _spriteSystem = null!;
 
     private readonly List<ActiveEmitter> _emitters = new();
     private readonly Dictionary<uint, ActiveEmitter> _emittersByHandle = new();

@@ -17,6 +17,8 @@ using Content.Shared.IdentityManagement;
 using Content.Shared.IdentityManagement.Components;
 using Content.Shared.Mind.Components;
 using Content.Shared.Roles;
+using Content.Shared.Access.Systems;
+using Content.Shared.Mind;
 // Dusk Change End
 
 namespace Content.Shared.Paper;
@@ -33,6 +35,9 @@ public sealed class PaperSystem : EntitySystem
     [Dependency] private readonly SharedUserInterfaceSystem _uiSystem = default!;
     [Dependency] private readonly MetaDataSystem _metaSystem = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;
+    [Dependency] private SharedIdCardSystem _idCard = default!; // Dusk Change - RMC/Forky - Fillable Paperwork
+    [Dependency] private SharedMindSystem _mind = default!; // Dusk Change - RMC/Forky - Fillable Paperwork
+    [Dependency] private SharedRoleSystem _role = default!; // Dusk Change - RMC/Forky - Fillable Paperwork
 
     private static readonly ProtoId<TagPrototype> WriteIgnoreStampsTag = "WriteIgnoreStamps";
     private static readonly ProtoId<TagPrototype> WriteTag = "Write";
@@ -343,50 +348,43 @@ public sealed class PaperSystem : EntitySystem
     private string GetPlayerSignature(EntityUid player)
     {
         var name = string.Empty;
-        var rank = string.Empty;
         var role = string.Empty;
 
-        // Get the identity entity (ID card, etc.)
-        var identityEntity = player;
-        if (TryComp<IdentityComponent>(player, out var identity) &&
-            identity.IdentityEntitySlot != null &&
-            identity.IdentityEntitySlot.ContainedEntity is { } idEntity)
+        // Find ID card and use name/role from it
+        if (_idCard.TryFindIdCard(player, out var idCard))
         {
-            identityEntity = idEntity;
+            name = idCard.Comp.FullName;
+            role = idCard.Comp.LocalizedJobTitle;
         }
 
-        // Get name from identity or fallback to entity name
-        name = MetaData(identityEntity).EntityName;
-
-        // Get role from mind system
-        if (TryComp<MindContainerComponent>(player, out var mindContainer) &&
-            mindContainer.Mind != null)
+        // Fall back mind name if ID card name is null
+        if (string.IsNullOrEmpty(name))
         {
-            var roleSystem = EntityManager.System<SharedRoleSystem>();
-            var roleInfo = roleSystem.MindGetAllRoleInfo((mindContainer.Mind.Value, null));
-            if (roleInfo.Count > 0)
+            if (_mind.TryGetMind(player, out _, out var mind))
+                name = mind.CharacterName;
+        }
+
+        // Fall back to mind role if ID card role is null
+        if (string.IsNullOrEmpty(role))
+        {
+            if (_mind.TryGetMind(player, out var mind, out _))
             {
-                role = Loc.GetString(roleInfo[0].Name);
+                var roleInfo = _role.MindGetAllRoleInfo((mind, null));
+                if (roleInfo.Count > 0)
+                {
+                    role = Loc.GetString(roleInfo[0].Name);
+                }
             }
         }
 
-        // Format: "Rank Name, Role" or fallback combinations
-        var signature = string.Empty;
-        if (!string.IsNullOrEmpty(rank) && !string.IsNullOrEmpty(name) && !string.IsNullOrEmpty(role))
-        {
-            signature = $"{rank} {name}, {role}";
-        }
-        else if (!string.IsNullOrEmpty(rank) && !string.IsNullOrEmpty(name))
-        {
-            signature = $"{rank} {name}";
-        }
-        else if (!string.IsNullOrEmpty(name) && !string.IsNullOrEmpty(role))
+        var signature = "";
+        if (!string.IsNullOrEmpty(role))
         {
             signature = $"{name}, {role}";
         }
         else
         {
-            signature = name;
+            signature = $"{name}"; // This being blank requires you to be signing a paper without a mind component. If you do that, congratulations...??
         }
 
         return signature;

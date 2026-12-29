@@ -3026,4 +3026,27 @@
   id: 319
   time: '2026-12-28T04:06:16.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/507
+- author: Dizzy-Eevee
+  changes:
+  - message: Santa has gone back to sleep. There won't be a changelog for addition/removal
+      of the Santa anomaly next year, as the system is automated now!
+    type: Remove
+  id: 320
+  time: '2026-12-29T04:47:26.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/498
+- author: SomegnihT, Dizzy-Eevee
+  changes:
+  - message: All holiday mapping has been reverted.
+    type: Remove
+  - message: (SomegnihT) Removed a leftover security checkpoint beacon from the laundromat
+      on Elkridge
+    type: Fix
+  - message: (SomegnihT) Reporters now have a room on Packed and can also now spawn.
+    type: Add
+  - message: (Dizzy-Eevee) Removed a leftover security checkpoint beacon from the
+      laundromat on Omega
+    type: Fix
+  id: 321
+  time: '2026-12-29T04:46:16.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/478
 Order: -1
