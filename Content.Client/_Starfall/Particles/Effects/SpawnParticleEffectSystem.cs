@@ -1,6 +1,7 @@
 using Content.Shared._Starfall.Particles.Effects;
 using Content.Shared.EntityEffects;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Timing;
 
 namespace Content.Client._Starfall.Particles.Effects;
 
@@ -9,12 +10,16 @@ namespace Content.Client._Starfall.Particles.Effects;
 /// </summary>
 public sealed partial class SpawnParticleEffectSystem : EntityEffectSystem<TransformComponent, SpawnParticleEffect>
 {
-    [Dependency] private readonly ParticleSystem _particles = default!;
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private ParticleSystem _particles = null!;
+    [Dependency] private IPrototypeManager ProtoMan = null!;
+    [Dependency] private IGameTiming _timing = null!;
 
     protected override void Effect(Entity<TransformComponent> entity, ref EntityEffectEvent<SpawnParticleEffect> args)
     {
-        if (!_proto.TryIndex(args.Effect.Effect, out var proto))
+        if (!_timing.IsFirstTimePredicted)
+            return;
+
+        if (!ProtoMan.TryIndex(args.Effect.Effect, out var proto))
         {
             Log.Error($"SpawnParticleEffect references unknown particle effect '{args.Effect.Effect}'");
             return;

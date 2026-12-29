@@ -17,8 +17,8 @@ namespace Content.Server._Starfall.Particles.Visuals;
 /// TODO: KILL WHEN GIBBING IS PREDICTED/SHARED I BEG
 public sealed partial class GibMistParticleSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _proto = default!;
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
+    [Dependency] private IPrototypeManager ProtoMan = null!;
+    [Dependency] private SharedTransformSystem _transform = null!;
 
     public override void Initialize()
     {
@@ -30,7 +30,7 @@ public sealed partial class GibMistParticleSystem : EntitySystem
     {
         var color = Color.Red;
         var contents = ent.Comp.BloodReferenceSolution.Contents;
-        if (contents.Count > 0 && _proto.TryIndex(contents[0].Reagent.Prototype, out ReagentPrototype? reagentProto))
+        if (contents.Count > 0 && ProtoMan.TryIndex(contents[0].Reagent.Prototype, out ReagentPrototype? reagentProto))
             color = reagentProto.SubstanceColor;
 
         RaiseNetworkEvent(new GibMistParticleEvent(_transform.GetMapCoordinates(ent), color), Filter.Pvs(ent.Owner));
