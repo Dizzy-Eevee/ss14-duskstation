@@ -158,4 +158,12 @@ public sealed partial class DamageVisualizerSprite
     ///     Supports only hexadecimal format.
     /// </summary>
     [DataField("color")] public  string? Color;
+
+    // Start Dusk Change: Blood color changes damage overlay
+    /// <summary>
+    /// If true, this damage group will attempt to use the entity's blood color.
+    /// </summary>
+    [DataField]
+    public bool UseBloodColor = false;
+    // End Dusk Change
 }

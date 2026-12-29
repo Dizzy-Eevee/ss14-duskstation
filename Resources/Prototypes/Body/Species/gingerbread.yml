@@ -53,6 +53,7 @@
       Brute:
         sprite: Mobs/Effects/brute_damage.rsi
         color: "#896e55"
+        useBloodColor: true # Dusk Change: Brute overlay uses blood color
       Burn:
         sprite: Mobs/Effects/burn_damage.rsi
   - type: Bloodstream

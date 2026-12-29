@@ -168,6 +168,7 @@
       Brute:
         sprite: Mobs/Effects/brute_damage.rsi
         color: "#DD8822"
+        useBloodColor: true
   - type: Deathgasp
     prototype: SiliconDeathgasp
   - type: MobState

@@ -182,6 +182,7 @@
       Brute:
         sprite: _MACRO/Mobs/Effects/allulalo_brute_damage.rsi
         color: "#e5efff"
+        useBloodColor: true # Dusk Change: Brute overlay uses blood color
   - type: CanEscapeInventory
     baseResistTime: 1.0 #they break out of grabs FAST
   - type: TooShortForUI #short fucks

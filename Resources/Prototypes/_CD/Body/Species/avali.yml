@@ -150,6 +150,7 @@
       Brute:
         sprite: Mobs/Effects/brute_damage.rsi
         color: "#6C3BAA" # Dusk Change: Update to match blood color (why was this green???)
+        useBloodColor: true # Dusk Change: Brute overlay uses blood color
       Burn:
         sprite: Mobs/Effects/burn_damage.rsi
   - type: Vocal

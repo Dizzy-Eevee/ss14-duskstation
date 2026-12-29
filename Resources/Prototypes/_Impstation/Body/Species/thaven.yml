@@ -126,6 +126,7 @@
       Brute:
         sprite: Mobs/Effects/brute_damage.rsi
         color: "#ff624a"
+        useBloodColor: true # Dusk Change: Brute overlay uses blood color
   - type: MeleeWeapon
     attackRate: 0.55
     soundHit:

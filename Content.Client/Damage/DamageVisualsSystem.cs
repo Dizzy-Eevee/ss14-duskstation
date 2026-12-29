@@ -1,4 +1,7 @@
 using System.Linq;
+using Content.Client.Stylesheets.Colorspace; // Dusk Change: Blood color affects damage overlay
+using Content.Shared.Body.Components; // Dusk Change: Blood color affects damage overlay
+using Content.Shared.Chemistry.Reagent; // Dusk Change: Blood color affects damage overlay
 using Content.Shared.Damage;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Prototypes;
@@ -333,8 +336,22 @@ public sealed class DamageVisualsSystem : VisualizerSystem<DamageVisualsComponen
             index
         );
         SpriteSystem.LayerMapSet(spriteEnt, mapKey, newLayer);
-        if (sprite.Color != null)
+        // Start Dusk Change: Use blood color unless otherwise specified
+        //if (sprite.Color != null)
+        //    SpriteSystem.LayerSetColor(spriteEnt, newLayer, Color.FromHex(sprite.Color));
+        if (sprite.Color != null && !sprite.UseBloodColor)
             SpriteSystem.LayerSetColor(spriteEnt, newLayer, Color.FromHex(sprite.Color));
+        if (sprite.UseBloodColor)
+        {
+            if (!TryComp<BloodstreamComponent>(spriteEnt, out var bloodstream))
+                return;
+            var color = Color.Red;
+            var contents = bloodstream.BloodReferenceSolution.Contents;
+            if (contents.Count > 0 && _prototypeManager.TryIndex(contents[0].Reagent.Prototype, out ReagentPrototype? reagent))
+                color = reagent.SubstanceColor;
+            SpriteSystem.LayerSetColor(spriteEnt, newLayer, color.NudgeLightness(0.15f).NudgeChroma(0.15f));
+        }
+        // End Dusk Change
         SpriteSystem.LayerSetVisible(spriteEnt, newLayer, false);
     }
 
