@@ -35,13 +35,14 @@
           ChiefEngineer: [ 1, 1 ]
           ResearchDirector: [ 1, 1 ]
           Quartermaster: [ 1, 1 ]
-        #service (8)
+        #service (9)
           Bartender: [ 1, 1 ]
           Botanist: [ 1, 1 ]
           Chef: [ 1, 1 ]
           Janitor: [ 1, 1 ]
           Chaplain: [ 1, 1 ]
           Librarian: [ 1, 1 ]
+          Reporter: [ 1, 1 ]
           ServiceWorker: [ 2, 2 ]
         #engineering (4)
           AtmosphericTechnician: [ 2, 2 ]
