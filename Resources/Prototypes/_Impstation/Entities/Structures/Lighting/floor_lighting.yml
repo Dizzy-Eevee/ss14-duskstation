@@ -45,6 +45,15 @@
           radius: 0.25
         mask:
         - Impassable
+  # Start Dusk Change: Emit particles on light break
+  - type: SparkOnLightBreak
+    effects:
+    - DuskSparksShowerCenter
+    - DuskSparksShowerCenter2
+    - DuskSparksShowerCenter3
+    - DuskSparksShowerCenter4
+    - DuskSparksShowerCenter5
+  # End Dusk Change
   placement:
     mode: SnapgridCenter
 
@@ -114,15 +123,6 @@
   - type: Construction
     graph: FloorLightFixture
     node: metamorphicLightHole
-  # Start Dusk Change: Emit particles on light break
-  - type: SparkOnLightBreak
-    effects:
-    - DuskSparksShowerCenter
-    - DuskSparksShowerCenter2
-    - DuskSparksShowerCenter3
-    - DuskSparksShowerCenter4
-    - DuskSparksShowerCenter5
-  # End Dusk Change
 
 - type: entity
   id: PoweredFloorLight
