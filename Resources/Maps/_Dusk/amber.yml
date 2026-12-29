@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.6
+  engineVersion: 276.0.10
   forkId: ""
   forkVersion: ""
-  time: 11/30/2026 00:09:21
-  entityCount: 24979
+  time: 12/29/2026 21:08:36
+  entityCount: 24980
 maps:
 - 1
 grids:
@@ -71088,10 +71088,10 @@ entities:
       parent: 2
 - proto: CrateNPCHamlet
   entities:
-  - uid: 20764
+  - uid: 7560
     components:
     - type: Transform
-      pos: -16.5,-50.5
+      pos: -15.5,-50.5
       parent: 2
 - proto: CrateSecurityTrackingMindshieldImplants
   entities:
@@ -77936,6 +77936,55 @@ entities:
       rot: 1.5707963267948966 rad
       pos: -31.5,-3.5
       parent: 2
+- proto: DocumentPrinterBridge
+  entities:
+  - uid: 6137
+    components:
+    - type: Transform
+      pos: -16.5,-50.5
+      parent: 2
+- proto: DocumentPrinterEngi
+  entities:
+  - uid: 6940
+    components:
+    - type: Transform
+      pos: -12.5,-15.5
+      parent: 2
+- proto: DocumentPrinterHoP
+  entities:
+  - uid: 7097
+    components:
+    - type: Transform
+      pos: -11.5,-47.5
+      parent: 2
+- proto: DocumentPrinterMedical
+  entities:
+  - uid: 6355
+    components:
+    - type: Transform
+      pos: -31.5,-25.5
+      parent: 2
+- proto: DocumentPrinterPsych
+  entities:
+  - uid: 6362
+    components:
+    - type: Transform
+      pos: -40.5,-55.5
+      parent: 2
+- proto: DocumentPrinterSupply
+  entities:
+  - uid: 6290
+    components:
+    - type: Transform
+      pos: 1.5,16.5
+      parent: 2
+- proto: DocumentPrinterWarden
+  entities:
+  - uid: 6368
+    components:
+    - type: Transform
+      pos: -29.5,-5.5
+      parent: 2
 - proto: DogBed
   entities:
   - uid: 7547
@@ -79791,26 +79840,6 @@ entities:
     - type: Transform
       pos: 37.5,-40.5
       parent: 2
-  - uid: 6883
-    components:
-    - type: Transform
-      pos: 1.5,16.5
-      parent: 2
-  - uid: 10226
-    components:
-    - type: Transform
-      pos: -31.5,-25.5
-      parent: 2
-  - uid: 10401
-    components:
-    - type: Transform
-      pos: -40.5,-55.5
-      parent: 2
-  - uid: 12067
-    components:
-    - type: Transform
-      pos: -29.5,-5.5
-      parent: 2
   - uid: 14148
     components:
     - type: Transform
@@ -79833,16 +79862,6 @@ entities:
       parent: 2
 - proto: filingCabinetRandom
   entities:
-  - uid: 6355
-    components:
-    - type: Transform
-      pos: -16.72891,-46.37863
-      parent: 2
-  - uid: 6362
-    components:
-    - type: Transform
-      pos: -16.21824,-46.39948
-      parent: 2
   - uid: 12328
     components:
     - type: Transform
@@ -120416,7 +120435,7 @@ entities:
   - uid: 6361
     components:
     - type: Transform
-      pos: -11.495297,-47.294464
+      pos: -16.617922,-46.393845
       parent: 2
 - proto: MaterialCloth1
   entities:
@@ -120447,7 +120466,7 @@ entities:
   - uid: 7551
     components:
     - type: Transform
-      pos: -11.495297,-47.763542
+      pos: -16.295006,-46.602325
       parent: 2
 - proto: MaterialWoodPlank
   entities:
@@ -121520,10 +121539,10 @@ entities:
     - type: Transform
       pos: 20.5,-46.5
       parent: 2
-  - uid: 7591
+  - uid: 6575
     components:
     - type: Transform
-      pos: -11.5,-47.5
+      pos: -16.5,-46.5
       parent: 2
   - uid: 9391
     components:
@@ -144267,6 +144286,11 @@ entities:
     - type: Transform
       pos: 22.5,-36.5
       parent: 2
+  - uid: 6883
+    components:
+    - type: Transform
+      pos: -16.5,-46.5
+      parent: 2
   - uid: 7004
     components:
     - type: Transform
@@ -144304,12 +144328,6 @@ entities:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: -11.5,-46.5
-      parent: 2
-  - uid: 7560
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -11.5,-47.5
       parent: 2
   - uid: 7658
     components:
