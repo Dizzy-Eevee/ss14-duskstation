@@ -5,3 +5,20 @@
   category: DocCatEngineering
   paperPrototype: Paper
   contentFileName: test.txt
+
+# Memos
+- type: document
+  id: DocMemoEngineer
+  name: doc-memo-engineer-name
+  description: doc-memo-engineer-desc
+  category: DocCatEngineering
+  paperPrototype: Paper
+  contentFileName: Memo_Engineer.txt
+
+- type: document
+  id: DocMemoTechAssistant
+  name: doc-memo-tech-assistant-name
+  description: doc-memo-tech-assistant-desc
+  category: DocCatEngineering
+  paperPrototype: Paper
+  contentFileName: Memo_TechAssistant.txt

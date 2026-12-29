@@ -10,14 +10,12 @@
   group: market
 
 # Document Printer
-# # Dusk Change Start - Comment out - Not yet time
-# - type: cargoProduct
-#   id: ServiceDocumentPrinterKit
-#   icon:
-#     sprite: _Funkystation/Structures/Machines/document_printer.rsi
-#     state: icon
-#   product: CrateServiceDocumentPrinterSet
-#   cost: 900
-#   category: cargoproduct-category-name-service
-#   group: market
-# # Dusk Change End
+- type: cargoProduct
+  id: ServiceDocumentPrinterKit
+  icon:
+    sprite: _Funkystation/Structures/Machines/document_printer.rsi
+    state: icon
+  product: CrateServiceDocumentPrinterSet
+  cost: 900
+  category: cargoproduct-category-name-service
+  group: market

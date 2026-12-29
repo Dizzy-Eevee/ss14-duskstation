@@ -1,0 +1,17 @@
+# Sentence Report
+[color=#1b67a5]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+   [color=#0000]░[/color][color=#b5294e]█▄▄█[/color][color=#0000]░[/color]   [head=2]NANOTRASEN[/head]
+   [color=#b5294e]██▄▄██[/color]   [color=#b5294e][head=3]SECURITY DEPARTMENT[/head][/color]
+   [color=#b5294e]▀█▄▄█▀[/color]   [head=3]Sentence Report[/head]
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄[/color]
+
+[bold]Arrest Target:[/bold] [form]
+[bold]Arresting Personnel:[/bold] [form]
+[bold]Reason:[/bold] [form]
+[bold]Time Given:[/bold] [form]
+[bold]Sentencing Personnel:[/bold] [form]
+
+[bold]Contraband Seized:[/bold]
+[bullet/][form]
+[bullet/][form]
+[bullet/][form]
