@@ -155,6 +155,11 @@ job-name-alt-shaman = Shaman
 job-name-alt-advocate = Advocate
 job-name-alt-case-worker = Case Worker
 
+# Librarian
+
+job-name-alt-curator = Curator
+job-name-alt-archivist = Archivist
+
 # Passenger
 
 job-name-alt-assistant = Assistant

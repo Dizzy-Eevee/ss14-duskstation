@@ -671,6 +671,24 @@
   - type: Pda
     id: LawyerIDCardCaseWorker
 
+# Librarian
+
+- type: entity
+  parent: LibrarianPDA 
+  id: LibrarianPDACurator
+  name: curator PDA
+  components: 
+  - type: Pda
+    id: LibrarianIDCardCurator
+
+- type: entity
+  parent: LibrarianPDA 
+  id: LibrarianPDAArchivist
+  name: archivist PDA
+  components: 
+  - type: Pda
+    id: LibrarianIDCardArchivist
+
 # Passenger
 
 - type: entity

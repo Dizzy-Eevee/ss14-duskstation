@@ -665,6 +665,25 @@
   - type: IdCard
     jobTitle: job-name-alt-case-worker
 
+# Librarian
+
+- type: entity
+  parent: LibrarianIDCard
+  id: LibrarianIDCardCurator
+  name: curator ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-curator
+
+- type: entity
+  parent: LibrarianIDCard
+  id: LibrarianIDCardArchivist
+  name: archivist ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-archivist
+
+
 # Passenger
 
 - type: entity
