@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.7
+  engineVersion: 276.0.10
   forkId: ""
   forkVersion: ""
-  time: 12/12/2026 04:28:05
-  entityCount: 18836
+  time: 12/30/2026 05:06:24
+  entityCount: 18832
 maps:
 - 1
 grids:
@@ -17703,11 +17703,6 @@ entities:
     - type: Transform
       pos: -4.5188475,-6.370361
       parent: 2
-  - uid: 5251
-    components:
-    - type: Transform
-      pos: -9.577147,20.648823
-      parent: 2
   - uid: 14103
     components:
     - type: Transform
@@ -22580,11 +22575,6 @@ entities:
     components:
     - type: Transform
       pos: -22.5,-19.5
-      parent: 2
-  - uid: 3084
-    components:
-    - type: Transform
-      pos: -23.5,-19.5
       parent: 2
   - uid: 3087
     components:
@@ -51322,11 +51312,6 @@ entities:
     - type: Transform
       pos: 41.132133,26.684916
       parent: 2
-  - uid: 6954
-    components:
-    - type: Transform
-      pos: -9.577147,20.617573
-      parent: 2
   - uid: 14409
     components:
     - type: Transform
@@ -51346,16 +51331,6 @@ entities:
     components:
     - type: Transform
       pos: 41.486813,26.560337
-      parent: 2
-  - uid: 14869
-    components:
-    - type: Transform
-      pos: -9.733397,20.961323
-      parent: 2
-  - uid: 14871
-    components:
-    - type: Transform
-      pos: -9.342772,20.742573
       parent: 2
   - uid: 15109
     components:
@@ -54465,7 +54440,7 @@ entities:
   - uid: 5277
     components:
     - type: Transform
-      pos: -6.469688,-32.24974
+      pos: -6.434716,-31.842548
       parent: 2
 - proto: CrowbarYellow
   entities:
@@ -60155,6 +60130,76 @@ entities:
       rot: 1.5707963267948966 rad
       pos: -12.5,-13.5
       parent: 2
+- proto: DocumentPrinterBridge
+  entities:
+  - uid: 8640
+    components:
+    - type: Transform
+      pos: -33.5,-11.5
+      parent: 2
+- proto: DocumentPrinterEngi
+  entities:
+  - uid: 7314
+    components:
+    - type: Transform
+      pos: 28.5,-15.5
+      parent: 2
+- proto: DocumentPrinterHoP
+  entities:
+  - uid: 6936
+    components:
+    - type: Transform
+      pos: -12.5,-6.5
+      parent: 2
+- proto: DocumentPrinterLawyer
+  entities:
+  - uid: 5251
+    components:
+    - type: Transform
+      pos: -17.5,-41.5
+      parent: 2
+- proto: DocumentPrinterMedical
+  entities:
+  - uid: 4118
+    components:
+    - type: Transform
+      pos: 27.5,2.5
+      parent: 2
+- proto: DocumentPrinterPsych
+  entities:
+  - uid: 5582
+    components:
+    - type: Transform
+      pos: 3.5,19.5
+      parent: 2
+- proto: DocumentPrinterPublic
+  entities:
+  - uid: 1987
+    components:
+    - type: Transform
+      pos: -23.5,-19.5
+      parent: 2
+- proto: DocumentPrinterScience
+  entities:
+  - uid: 6057
+    components:
+    - type: Transform
+      pos: -13.5,20.5
+      parent: 2
+- proto: DocumentPrinterSupply
+  entities:
+  - uid: 5321
+    components:
+    - type: Transform
+      pos: 13.5,23.5
+      parent: 2
+- proto: DocumentPrinterWarden
+  entities:
+  - uid: 3084
+    components:
+    - type: Transform
+      pos: -5.5,-32.5
+      parent: 2
 - proto: DogBed
   entities:
   - uid: 5832
@@ -60292,10 +60337,10 @@ entities:
       parent: 2
 - proto: DresserWardenFilled
   entities:
-  - uid: 2081
+  - uid: 6954
     components:
     - type: Transform
-      pos: -5.5,-32.5
+      pos: -6.5,-32.5
       parent: 2
 - proto: DrinkAleBottleFull
   entities:
@@ -61720,11 +61765,6 @@ entities:
     - type: Transform
       pos: -24.5,-35.5
       parent: 2
-  - uid: 4118
-    components:
-    - type: Transform
-      pos: 27.5,2.5
-      parent: 2
   - uid: 4120
     components:
     - type: Transform
@@ -61740,11 +61780,6 @@ entities:
     - type: Transform
       pos: -17.5,-42.5
       parent: 2
-  - uid: 6057
-    components:
-    - type: Transform
-      pos: -17.5,-41.5
-      parent: 2
   - uid: 6577
     components:
     - type: Transform
@@ -61754,11 +61789,6 @@ entities:
     components:
     - type: Transform
       pos: 0.5,-39.5
-      parent: 2
-  - uid: 16823
-    components:
-    - type: Transform
-      pos: 13.5,23.5
       parent: 2
   - uid: 17185
     components:
@@ -61786,11 +61816,6 @@ entities:
     components:
     - type: Transform
       pos: -3.5,28.5
-      parent: 2
-  - uid: 7314
-    components:
-    - type: Transform
-      pos: 3.5,19.5
       parent: 2
   - uid: 9507
     components:
@@ -89103,7 +89128,7 @@ entities:
   - uid: 18719
     components:
     - type: Transform
-      pos: -9.436693,20.271149
+      pos: -9.3809395,20.27266
       parent: 2
   - uid: 18720
     components:
@@ -91682,7 +91707,7 @@ entities:
   - uid: 16016
     components:
     - type: Transform
-      pos: -12.6651745,-6.568071
+      pos: -14.6558275,-6.463413
       parent: 2
   - uid: 17028
     components:
@@ -93120,13 +93145,6 @@ entities:
     - type: Transform
       pos: 6.5,-27.5
       parent: 2
-- proto: PaperBin20
-  entities:
-  - uid: 5582
-    components:
-    - type: Transform
-      pos: -12.5,-6.5
-      parent: 2
 - proto: PaperCaptainsThoughts
   entities:
   - uid: 10509
@@ -94074,6 +94092,11 @@ entities:
     - type: Transform
       pos: 40.5,26.5
       parent: 2
+  - uid: 2081
+    components:
+    - type: Transform
+      pos: -9.5,20.5
+      parent: 2
   - uid: 3975
     components:
     - type: Transform
@@ -94099,11 +94122,6 @@ entities:
     - type: Transform
       pos: 4.5,36.5
       parent: 2
-  - uid: 6936
-    components:
-    - type: Transform
-      pos: -13.5,20.5
-      parent: 2
   - uid: 7509
     components:
     - type: Transform
@@ -94117,8 +94135,7 @@ entities:
   - uid: 9117
     components:
     - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 28.5,-15.5
+      pos: 27.5,-15.5
       parent: 2
   - uid: 10463
     components:
@@ -100986,7 +101003,7 @@ entities:
   - uid: 1072
     components:
     - type: Transform
-      pos: 27.173573,-15.335665
+      pos: 30.486786,-9.466958
       parent: 2
 - proto: SheetRGlass
   entities:
@@ -101009,7 +101026,7 @@ entities:
   - uid: 2886
     components:
     - type: Transform
-      pos: 30.624842,-9.388634
+      pos: 30.611786,-9.393991
       parent: 2
   - uid: 5474
     components:
@@ -105654,10 +105671,10 @@ entities:
       parent: 2
 - proto: SpawnPointWardenWeapon
   entities:
-  - uid: 15170
+  - uid: 8091
     components:
     - type: Transform
-      pos: -5.5,-32.5
+      pos: -6.5,-32.5
       parent: 2
 - proto: SpawnVendingMachineRestockFoodDrink
   entities:
@@ -108775,11 +108792,6 @@ entities:
     - type: Transform
       pos: 15.5,-1.5
       parent: 2
-  - uid: 11125
-    components:
-    - type: Transform
-      pos: -13.5,20.5
-      parent: 2
   - uid: 11126
     components:
     - type: Transform
@@ -110034,11 +110046,6 @@ entities:
     - type: Transform
       pos: 37.5,-16.5
       parent: 2
-  - uid: 5321
-    components:
-    - type: Transform
-      pos: -12.5,-6.5
-      parent: 2
   - uid: 5324
     components:
     - type: Transform
@@ -110048,11 +110055,6 @@ entities:
     components:
     - type: Transform
       pos: -1.5,-37.5
-      parent: 2
-  - uid: 5766
-    components:
-    - type: Transform
-      pos: -6.5,-32.5
       parent: 2
   - uid: 6390
     components:
@@ -110103,11 +110105,6 @@ entities:
     components:
     - type: Transform
       pos: 31.5,-25.5
-      parent: 2
-  - uid: 8091
-    components:
-    - type: Transform
-      pos: 28.5,-15.5
       parent: 2
   - uid: 8637
     components:
@@ -110658,7 +110655,7 @@ entities:
   - uid: 7914
     components:
     - type: Transform
-      pos: 27.78968,-15.309975
+      pos: 30.340954,-9.227209
       parent: 2
   - uid: 8064
     components:
@@ -124441,11 +124438,6 @@ entities:
       parent: 2
 - proto: WeaponCapacitorRecharger
   entities:
-  - uid: 1987
-    components:
-    - type: Transform
-      pos: -6.5,-32.5
-      parent: 2
   - uid: 2092
     components:
     - type: Transform
@@ -124460,6 +124452,11 @@ entities:
     components:
     - type: Transform
       pos: -19.5,23.5
+      parent: 2
+  - uid: 5766
+    components:
+    - type: Transform
+      pos: -4.5,-27.5
       parent: 2
   - uid: 9404
     components:
