@@ -19,7 +19,7 @@
   equipment:
     eyes: ClothingEyesGlassesSunglasses
     shoes: ClothingShoesBootsLaceup
-    id: MusicianPDA
+    #id: MusicianPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetService # Dusk Change: Headset moved to loadout option
   #storage:
     #back:

@@ -29,7 +29,7 @@
   id: AtmosphericTechnicianGear
   equipment:
     eyes: ClothingEyesGlassesMeson
-    id: AtmosPDA
+    #id: AtmosPDA # Dusk Change: PDA in loadout
     belt: ClothingBeltUtilityEngineering
     # ears: ClothingHeadsetEngineering # Dusk Change: Headset moved to loadout option
   #storage:

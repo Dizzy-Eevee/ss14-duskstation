@@ -14,7 +14,7 @@
   id: LibrarianGear
   equipment:
     shoes: ClothingShoesBootsLaceup
-    id: LibrarianPDA
+    #id: LibrarianPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetService # Dusk Change: Headset moved to loadout option
     pocket1: d20Dice
     pocket2: HandLabeler # for making named bestsellers

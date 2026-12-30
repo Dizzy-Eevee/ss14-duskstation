@@ -1,0 +1,559 @@
+- type: loadout
+  id: CaptainPDA
+  equipment:
+    id: CaptainPDA
+
+- type: loadout
+  id: CaptainPDACommander
+  equipment:
+    id: CaptainPDACommander
+
+- type: loadout
+  id: HoSPDA
+  equipment:
+    id: HoSPDA
+
+- type: loadout
+  id: HoSPDASheriff
+  equipment:
+    id: HoSPDASheriff
+
+- type: loadout
+  id: WardenPDA
+  equipment:
+    id: WardenPDA
+
+- type: loadout
+  id: WardenPDAMarshal
+  equipment:
+    id: WardenPDAMarshal
+
+- type: loadout
+  id: DetectivePDA
+  equipment:
+    id: DetectivePDA
+
+- type: loadout
+  id: DetectivePDAInspector
+  equipment:
+    id: DetectivePDAInspector
+
+- type: loadout
+  id: SecurityPDAPeacekeeper
+  equipment:
+    id: SecurityPDAPeacekeeper
+
+- type: loadout
+  id: QuartermasterPDA
+  equipment:
+    id: QuartermasterPDA
+
+- type: loadout
+  id: QuartermasterPDALogisticsOfficer
+  equipment:
+    id: QuartermasterPDALogisticsOfficer
+
+- type: loadout
+  id: QuartermasterPDASalvageTeamLeader
+  equipment:
+    id: QuartermasterPDASalvageTeamLeader
+
+- type: loadout
+  id: CargoPDADeckWorker
+  equipment:
+    id: CargoPDADeckWorker
+
+- type: loadout
+  id: CargoPDAInventoryAssociate
+  equipment:
+    id: CargoPDAInventoryAssociate
+
+- type: loadout
+  id: CargoPDACourier
+  equipment:
+    id: CargoPDACourier
+
+- type: loadout
+  id: CargoPDAMailCarrier
+  equipment:
+    id: CargoPDAMailCarrier
+
+- type: loadout
+  id: CargoPDAPilot
+  equipment:
+    id: CargoPDAPilot
+
+- type: loadout
+  id: SalvagePDAMiner
+  equipment:
+    id: SalvagePDAMiner
+
+- type: loadout
+  id: SalvagePDAExcavator
+  equipment:
+    id: SalvagePDAExcavator
+
+- type: loadout
+  id: SalvagePDAShipbreaker
+  equipment:
+    id: SalvagePDAShipbreaker
+
+- type: loadout
+  id: SalvagePDAReclaimer
+  equipment:
+    id: SalvagePDAReclaimer
+
+- type: loadout
+  id: SalvagePDAMercenary
+  equipment:
+    id: SalvagePDAMercenary
+
+- type: loadout
+  id: CEPDA
+  equipment:
+    id: CEPDA
+
+- type: loadout
+  id: CEPDADoI
+  equipment:
+    id: CEPDADoI
+
+- type: loadout
+  id: CEPDAChiefArchitect
+  equipment:
+    id: CEPDAChiefArchitect
+
+- type: loadout
+  id: EngineerPDAElectrician
+  equipment:
+    id: EngineerPDAElectrician
+
+- type: loadout
+  id: EngineerPDAMechanic
+  equipment:
+    id: EngineerPDAMechanic
+
+- type: loadout
+  id: EngineerPDAArchitect
+  equipment:
+    id: EngineerPDAArchitect
+
+- type: loadout
+  id: AtmosPDA
+  equipment:
+    id: AtmosPDA
+
+- type: loadout
+  id: AtmosPDALifeSupportTech
+  equipment:
+    id: AtmosPDALifeSupportTech
+
+- type: loadout
+  id: CMOPDA
+  equipment:
+    id: CMOPDA
+
+- type: loadout
+  id: CMOPDADoC
+  equipment:
+    id: CMOPDADoC
+
+- type: loadout
+  id: CMOPDAHeadPhysician
+  equipment:
+    id: CMOPDAHeadPhysician
+
+- type: loadout
+  id: ChemistryPDA
+  equipment:
+    id: ChemistryPDA
+
+- type: loadout
+  id: ChemistryPDAPharmacist
+  equipment:
+    id: ChemistryPDAPharmacist
+
+- type: loadout
+  id: ChemistryPDAApothacery
+  equipment:
+    id: ChemistryPDAApothacery
+
+- type: loadout
+  id: MedicalPDANurse
+  equipment:
+    id: MedicalPDANurse
+
+- type: loadout
+  id: MedicalPDAClinician
+  equipment:
+    id: MedicalPDAClinician
+
+- type: loadout
+  id: ParamedicPDA
+  equipment:
+    id: ParamedicPDA
+
+- type: loadout
+  id: ParamedicPDAFirstResponder
+  equipment:
+    id: ParamedicPDAFirstResponder
+
+- type: loadout
+  id: ParamedicPDAEMT
+  equipment:
+    id: ParamedicPDAEMT
+
+- type: loadout
+  id: PsychologistPDA
+  equipment:
+    id: PsychologistPDA
+
+- type: loadout
+  id: PsychologistPDATherapist
+  equipment:
+    id: PsychologistPDATherapist
+
+- type: loadout
+  id: PsychologistPDAPsychiatrist
+  equipment:
+    id: PsychologistPDAPsychiatrist
+
+- type: loadout
+  id: PsychologistPDACounselor
+  equipment:
+    id: PsychologistPDACounselor
+
+- type: loadout
+  id: PsychologistPDASocialWorker
+  equipment:
+    id: PsychologistPDASocialWorker
+
+- type: loadout
+  id: RnDPDA
+  equipment:
+    id: RnDPDA
+
+- type: loadout
+  id: RnDPDAProfessor
+  equipment:
+    id: RnDPDAProfessor
+
+- type: loadout
+  id: SciencePDAResearcher
+  equipment:
+    id: SciencePDAResearcher
+
+- type: loadout
+  id: SciencePDAXenoarcheologist
+  equipment:
+    id: SciencePDAXenoarcheologist
+
+- type: loadout
+  id: SciencePDALabTech
+  equipment:
+    id: SciencePDALabTech
+
+- type: loadout
+  id: SciencePDARoboticist
+  equipment:
+    id: SciencePDARoboticist
+
+- type: loadout
+  id: HoPPDA
+  equipment:
+    id: HoPPDA
+
+- type: loadout
+  id: HoPPDAHD
+  equipment:
+    id: HoPPDAHD
+
+- type: loadout
+  id: BartenderPDA
+  equipment:
+    id: BartenderPDA
+
+- type: loadout
+  id: BartenderPDAMixologist
+  equipment:
+    id: BartenderPDAMixologist
+
+- type: loadout
+  id: BartenderPDABarista
+  equipment:
+    id: BartenderPDABarista
+
+- type: loadout
+  id: BotanistPDA
+  equipment:
+    id: BotanistPDA
+
+- type: loadout
+  id: BotanistPDAGardener
+  equipment:
+    id: BotanistPDAGardener
+
+- type: loadout
+  id: BotanistPDAHydroponicsTech
+  equipment:
+    id: BotanistPDAHydroponicsTech
+
+- type: loadout
+  id: BotanistPDAFarmer
+  equipment:
+    id: BotanistPDAFarmer
+
+- type: loadout
+  id: BotanistPDAFlorist
+  equipment:
+    id: BotanistPDAFlorist
+
+- type: loadout
+  id: BotanistPDAHerbalist
+  equipment:
+    id: BotanistPDAHerbalist
+
+- type: loadout
+  id: BotanistPDAPhytogeneticist
+  equipment:
+    id: BotanistPDAPhytogeneticist
+
+- type: loadout
+  id: BotanistPDARancher
+  equipment:
+    id: BotanistPDARancher
+
+- type: loadout
+  id: ChefPDA
+  equipment:
+    id: ChefPDA
+
+- type: loadout
+  id: ChefPDABaker
+  equipment:
+    id: ChefPDABaker
+
+- type: loadout
+  id: ChefPDACook
+  equipment:
+    id: ChefPDACook
+
+- type: loadout
+  id: ChefPDAMessTech
+  equipment:
+    id: ChefPDAMessTech
+
+- type: loadout
+  id: ClownPDA
+  equipment:
+    id: ClownPDA
+
+- type: loadout
+  id: ClownPDAJester
+  equipment:
+    id: ClownPDAJester
+
+- type: loadout
+  id: ClownPDAFool
+  equipment:
+    id: ClownPDAFool
+
+- type: loadout
+  id: ClownPDAHarlequin
+  equipment:
+    id: ClownPDAHarlequin
+
+- type: loadout
+  id: ClownPDAEntertainer
+  equipment:
+    id: ClownPDAEntertainer
+
+- type: loadout
+  id: JanitorPDA
+  equipment:
+    id: JanitorPDA
+
+- type: loadout
+  id: JanitorPDACustodian
+  equipment:
+    id: JanitorPDACustodian
+
+- type: loadout
+  id: JanitorPDAMaid
+  equipment:
+    id: JanitorPDAMaid
+
+- type: loadout
+  id: JanitorPDAButler
+  equipment:
+    id: JanitorPDAButler
+
+- type: loadout
+  id: MimePDA
+  equipment:
+    id: MimePDA
+
+- type: loadout
+  id: MusicianPDA
+  equipment:
+    id: MusicianPDA
+
+- type: loadout
+  id: MusicianPDAPerformer
+  equipment:
+    id: MusicianPDAPerformer
+
+- type: loadout
+  id: MusicianPDADJ
+  equipment:
+    id: MusicianPDADJ
+
+- type: loadout
+  id: MusicianPDASinger
+  equipment:
+    id: MusicianPDASinger
+
+- type: loadout
+  id: MusicianPDABusker
+  equipment:
+    id: MusicianPDABusker
+
+- type: loadout
+  id: ServiceWorkerPDA
+  equipment:
+    id: ServiceWorkerPDA
+
+- type: loadout
+  id: ServiceWorkerPDAWaiter
+  equipment:
+    id: ServiceWorkerPDAWaiter
+
+- type: loadout
+  id: ServiceWorkerPDAStagehand
+  equipment:
+    id: ServiceWorkerPDAStagehand
+
+- type: loadout
+  id: ZookeeperPDA
+  equipment:
+    id: ZookeeperPDA
+
+- type: loadout
+  id: BoxerPDA
+  equipment:
+    id: BoxerPDA
+
+- type: loadout
+  id: BoxerPDAMartialArtist
+  equipment:
+    id: BoxerPDAMartialArtist
+
+- type: loadout
+  id: BoxerPDAWrestler
+  equipment:
+    id: BoxerPDAWrestler
+
+- type: loadout
+  id: BoxerPDAPhysicalTrainer
+  equipment:
+    id: BoxerPDAPhysicalTrainer
+
+- type: loadout
+  id: ChaplainPDA
+  equipment:
+    id: ChaplainPDA
+
+- type: loadout
+  id: ChaplainPDAPriest
+  equipment:
+    id: ChaplainPDAPriest
+
+- type: loadout
+  id: ChaplainPDAPriestess
+  equipment:
+    id: ChaplainPDAPriestess
+
+- type: loadout
+  id: ChaplainPDACleric
+  equipment:
+    id: ChaplainPDACleric
+
+- type: loadout
+  id: ChaplainPDAReverend
+  equipment:
+    id: ChaplainPDAReverend
+
+- type: loadout
+  id: ChaplainPDAShaman
+  equipment:
+    id: ChaplainPDAShaman
+
+- type: loadout
+  id: LawyerPDA
+  equipment:
+    id: LawyerPDA
+
+- type: loadout
+  id: LawyerPDAAdvocate
+  equipment:
+    id: LawyerPDAAdvocate
+
+- type: loadout
+  id: LawyerPDACaseworker
+  equipment:
+    id: LawyerPDACaseworker
+
+- type: loadout
+  id: LibrarianPDA
+  equipment:
+    id: LibrarianPDA
+
+- type: loadout
+  id: LibrarianPDACurator
+  equipment:
+    id: LibrarianPDACurator
+
+- type: loadout
+  id: LibrarianPDAArchivist
+  equipment:
+    id: LibrarianPDAArchivist
+
+- type: loadout
+  id: PassengerPDA
+  equipment:
+    id: PassengerPDA
+
+- type: loadout
+  id: PassengerPDAAssistant
+  equipment:
+    id: PassengerPDAAssistant
+
+- type: loadout
+  id: PassengerPDAOffDutyCrew
+  equipment:
+    id: PassengerPDAOffDutyCrew
+
+- type: loadout
+  id: PassengerPDATourist
+  equipment:
+    id: PassengerPDATourist
+
+- type: loadout
+  id: ReporterPDA
+  equipment:
+    id: ReporterPDA
+
+- type: loadout
+  id: ReporterPDAJournalist
+  equipment:
+    id: ReporterPDAJournalist
+
+- type: loadout
+  id: ReporterPDADocumentarian
+  equipment:
+    id: ReporterPDADocumentarian
+
+- type: loadout
+  id: ReporterPDAInterviewer
+  equipment:
+    id: ReporterPDAInterviewer

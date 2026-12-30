@@ -8,6 +8,7 @@
   - CaptainJumpsuit
   - CaptainBackpack
   - CaptainOuterClothing
+  - CaptainPDA # Dusk Change: PDA
   - Survival
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -25,6 +26,7 @@
   - HoPBackpack
   - HoPOuterClothing
   - HoPShoesHarmony # Harmony
+  - HoPPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -56,6 +58,7 @@
   - PassengerGloves
   - PassengerOuterClothing
   - PassengerShoes
+  - PassengerPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -72,6 +75,7 @@
   - BartenderJumpsuit
   - CommonBackpack
   - BartenderOuterClothing
+  - BartenderPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -86,6 +90,7 @@
   - HeadsetsService # Dusk Change - Headsets
   - BartenderJumpsuit
   - CommonBackpack
+  - ServiceWorkerPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -103,6 +108,7 @@
   - ChefJumpsuit
   - CommonBackpack
   - ChefOuterClothing
+  - ChefPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -119,6 +125,7 @@
   - LibrarianOuterClothingHarmony #Harmony Change: Librarian clothing addition -- Curator Coat
   - LibrarianNeckHarmony #Harmony Change: Librarian clothing addition -- Curator Mantle
   - CommonBackpack
+  - LibrarianPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -134,6 +141,7 @@
   - LawyerNeck
   - LawyerJumpsuit
   - CommonBackpack
+  - LawyerPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -153,6 +161,7 @@
   - CommonBackpack
   - ChaplainOuterClothing
   - ChaplainBible
+  - ChaplainPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -170,6 +179,7 @@
   - JanitorGloves
   - CommonBackpack
   - JanitorOuterClothing
+  - JanitorPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -186,6 +196,7 @@
   - BotanistJumpsuit
   - BotanistBackpack
   - BotanistOuterClothing
+  - BotanistPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -204,6 +215,7 @@
   - ClownBackpack
   - ClownOuterClothing
   - ClownShoes
+  - ClownPDA # Dusk Change: PDA
   - Glasses
   - SurvivalClown
   - Trinkets
@@ -222,6 +234,7 @@
   - MimeBackpack
   - MimeOuterClothing
   - MimeBelt
+  - MimePDA # Dusk Change: PDA
   - Glasses
   - SurvivalMime
   - Trinkets
@@ -237,6 +250,7 @@
   - MusicianJumpsuit
   - CommonBackpack
   - MusicianOuterClothing
+  - MusicianPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -257,6 +271,7 @@
   - CargoTechnicianBackpack
   - QuartermasterOuterClothing
   - QuartermasterShoes
+  - QMPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -311,6 +326,7 @@
   - ChiefEngineerNeck
   - ChiefEngineerOuterClothing
   - ChiefEngineerShoes
+  - CEPDA # Dusk Change: PDA
   - SurvivalExtended
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -356,6 +372,7 @@
   - AtmosphericTechnicianBackpack
   - AtmosphericTechnicianOuterClothing
   - AtmosphericTechnicianShoes
+  - AtmosTechnicianPDA # Dusk Change: PDA
   - SurvivalExtended
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -375,6 +392,7 @@
   - ResearchDirectorOuterClothing
   - ScientistGloves
   - ResearchDirectorShoes
+  - RDPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -428,6 +446,7 @@
   - SecurityBelt
   - HeadofSecurityOuterClothing
   - SecurityShoes
+  - HoSPDA # Dusk Change: PDA
   - SurvivalSecurity
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -444,6 +463,7 @@
   - SecurityBelt
   - WardenOuterClothing
   - SecurityShoes
+  - WardenPDA # Dusk Change: PDA
   - SurvivalSecurity
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -461,6 +481,7 @@
   - SecurityShoes
   - SecurityPDA
   - SecurityBelt
+  - SecurityGuardPDA # Dusk Change: PDA
   - SurvivalSecurity
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -477,6 +498,7 @@
   - SecurityBackpack
   - DetectiveOuterClothing
   - SecurityShoes
+  - DetectivePDA # Dusk Change: PDA
   - SurvivalSecurity
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -510,6 +532,7 @@
   - ChiefMedicalOfficerNeck
   - ChiefMedicalOfficerShoes
   - MedicalEyewear
+  - CMOPDA # Dusk Change: PDA
   - SurvivalMedical
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -562,6 +585,7 @@
   - ChemistBackpack
   - ChemistOuterClothing
   - MedicalShoes
+  - ChemistPDA # Dusk Change: PDA
   - SurvivalMedical
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -581,6 +605,7 @@
   - ParamedicOuterClothing
   - ParamedicShoes
   - MedicalEyewear
+  - ParamedicPDA # Dusk Change: PDA
   - SurvivalMedical
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -595,6 +620,7 @@
   - HeadsetsService # Dusk Change - Headsets
   - ReporterJumpsuit
   - CommonBackpack
+  - ReporterPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets
@@ -609,6 +635,7 @@
   - HeadsetsDoctor # Dusk Change - Headsets
   - PsychologistJumpsuit
   - MedicalBackpack
+  - PsychologistPDA # Dusk Change: PDA
   - Glasses
   - Survival
   - Trinkets

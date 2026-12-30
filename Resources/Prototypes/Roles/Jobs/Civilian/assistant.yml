@@ -11,8 +11,8 @@
 
 - type: startingGear
   id: PassengerGear
-  equipment:
-    id: PassengerPDA
+  #equipment: # Dusk Change: oops it's null now
+    #id: PassengerPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetGrey # Dusk Change: Headset moved to loadout option
   #storage:
     #back:

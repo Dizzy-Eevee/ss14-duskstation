@@ -945,6 +945,13 @@
   loadouts:
   - CargoTechnicianPDA
   - SeniorCourierPDA
+  # Start Dusk Change: More PDAs
+  - CargoPDADeckWorker
+  - CargoPDAInventoryAssociate
+  - CargoPDACourier
+  - CargoPDAMailCarrier
+  - CargoPDAPilot
+  # End Dusk Change
 
 - type: loadoutGroup
   id: CargoTechnicianJobTrinkets
@@ -1102,6 +1109,11 @@
   loadouts:
   - StationEngineerPDA
   - SeniorEngineerPDA
+  # Start Dusk Change: More PDAs
+  - EngineerPDAElectrician
+  - EngineerPDAMechanic
+  - EngineerPDAArchitect
+  # End Dusk Change
 
 - type: loadoutGroup
   id: StationEngineerJobTrinkets
@@ -1284,6 +1296,12 @@
   loadouts:
   - ScientistPDA
   - SeniorResearcherPDA
+  # Start Dusk Change: More PDAs
+  - SciencePDAResearcher
+  - SciencePDAXenoarcheologist
+  - SciencePDALabTech
+  - SciencePDARoboticist
+  # End Dusk Change
 
 - type: loadoutGroup
   id: ScientistJobTrinkets
@@ -1653,6 +1671,10 @@
   loadouts:
   - MedicalDoctorPDA
   - SeniorPhysicianPDA
+  # Start Dusk Change: More PDAs
+  - MedicalPDANurse
+  - MedicalPDAClinician
+  # End Dusk Change
 
 - type: loadoutGroup
   id: MedicalGloves

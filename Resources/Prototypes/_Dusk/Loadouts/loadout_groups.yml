@@ -228,3 +228,253 @@
   - ClothingHeadsetMedical
   - ClothingWristsetMedical
   - ClothingWristsetParamedic
+
+# PDAs
+
+- type: loadoutGroup
+  id: CaptainPDA
+  name: loadout-group-captain-id
+  loadouts:
+  - CaptainPDA
+  - CaptainPDACommander
+
+- type: loadoutGroup
+  id: HoSPDA
+  name: loadout-group-hos-id
+  loadouts:
+  - HoSPDA
+  - HoSPDASheriff
+
+- type: loadoutGroup
+  id: WardenPDA
+  name: loadout-group-warden-id
+  loadouts:
+  - WardenPDA
+  - WardenPDAMarshal
+
+- type: loadoutGroup
+  id: DetectivePDA
+  name: loadout-group-detective-id
+  loadouts:
+  - DetectivePDA
+  - DetectivePDAInspector
+
+- type: loadoutGroup
+  id: SecurityGuardPDA
+  name: loadout-group-security-guard-id
+  loadouts:
+  - SecurityPDA
+  - SecurityPDAPeacekeeper
+
+- type: loadoutGroup
+  id: QMPDA
+  name: loadout-group-qm-id
+  loadouts:
+  - QuartermasterPDA
+  - QuartermasterPDALogisticsOfficer
+  - QuartermasterPDASalvageTeamLeader
+
+# Cargo Technician exists upstrream
+
+# Salvage Specialist exists from Harmony
+
+- type: loadoutGroup
+  id: CEPDA
+  name: loadout-group-ce-id
+  loadouts:
+  - CEPDA
+  - CEPDADoI
+  - CEPDAChiefArchitect
+
+# Station Engineer exists upstream
+
+- type: loadoutGroup
+  id: AtmosTechnicianPDA # You are not long for this world
+  name: loadout-group-atmos-technician-id
+  loadouts:
+  - AtmosPDA
+  - AtmosPDALifeSupportTech
+
+- type: loadoutGroup
+  id: CMOPDA
+  name: loadout-group-cmo-id
+  loadouts:
+  - CMOPDA
+  - CMOPDADoC
+  - CMOPDAHeadPhysician
+
+- type: loadoutGroup
+  id: ChemistPDA
+  name: loadout-group-chemist-id
+  loadouts:
+  - ChemistryPDA
+  - ChemistryPDAPharmacist
+  - ChemistryPDAApothacery
+
+# Medical Doctor exists upstream
+
+- type: loadoutGroup
+  id: ParamedicPDA # You are also not long for this world
+  name: loadout-group-paramedic-id
+  loadouts:
+  - ParamedicPDA
+  - ParamedicPDAFirstResponder
+  - ParamedicPDAEMT
+
+- type: loadoutGroup
+  id: PsychologistPDA
+  name: loadout-group-psychologist-id
+  loadouts:
+  - PsychologistPDA
+  - PsychologistPDATherapist
+  - PsychologistPDAPsychiatrist
+  - PsychologistPDACounselor
+  - PsychologistPDASocialWorker
+
+- type: loadoutGroup
+  id: RDPDA
+  name: loadout-group-rd-id
+  loadouts:
+  - RnDPDA
+  - RnDPDAProfessor
+
+# Scientist exists upstream
+
+- type: loadoutGroup
+  id: HoPPDA
+  name: loadout-group-hop-id
+  loadouts:
+  - HoPPDA
+  - HoPPDAHD
+
+- type: loadoutGroup
+  id: BartenderPDA
+  name: loadout-group-bartender-id
+  loadouts:
+  - BartenderPDA
+  - BartenderPDAMixologist
+  - BartenderPDABarista
+
+- type: loadoutGroup
+  id: BotanistPDA
+  name: loadout-group-botanist-id
+  loadouts:
+  - BotanistPDA
+  - BotanistPDAGardener
+  - BotanistPDAHydroponicsTech
+  - BotanistPDAFarmer
+  - BotanistPDAFlorist
+  - BotanistPDAHerbalist
+  - BotanistPDAPhytogeneticist
+  - BotanistPDARancher
+
+- type: loadoutGroup
+  id: ChefPDA
+  name: loadout-group-chef-id
+  loadouts:
+  - ChefPDA
+  - ChefPDABaker
+  - ChefPDACook
+  - ChefPDAMessTech
+
+- type: loadoutGroup
+  id: ClownPDA
+  name: loadout-group-clown-id
+  loadouts:
+  - ClownPDAJester
+  - ClownPDAFool
+  - ClownPDAHarlequin
+  - ClownPDAEntertainer
+
+- type: loadoutGroup
+  id: JanitorPDA
+  name: loadout-group-janitor-id
+  loadouts:
+  - JanitorPDA
+  - JanitorPDACustodian
+  - JanitorPDAMaid
+  - JanitorPDAButler
+
+- type: loadoutGroup
+  id: MimePDA
+  name: loadout-group-mime-id
+  loadouts:
+  - MimePDA
+
+- type: loadoutGroup
+  id: MusicianPDA
+  name: loadout-group-musician-id
+  loadouts:
+  - MusicianPDA
+  - MusicianPDAPerformer
+  - MusicianPDADJ
+  - MusicianPDASinger
+  - MusicianPDABusker
+
+- type: loadoutGroup
+  id: ServiceWorkerPDA
+  name: loadout-group-service-worker-id
+  loadouts:
+  - ServiceWorkerPDA
+  - ServiceWorkerPDAWaiter
+  - ServiceWorkerPDAStagehand
+
+- type: loadoutGroup
+  id: ZookeeperPDA
+  name: loadout-group-zookeeper-id
+  loadouts:
+  - ZookeeperPDA
+
+- type: loadoutGroup
+  id: BoxerPDA
+  name: loadout-group-boxer-id
+  loadouts:
+  - BoxerPDA
+  - BoxerPDAMartialArtist
+  - BoxerPDAWrestler
+  - BoxerPDAPhysicalTrainer
+
+- type: loadoutGroup
+  id: ChaplainPDA
+  name: loadout-group-chaplain-id
+  loadouts:
+  - ChaplainPDA
+  - ChaplainPDAPriest
+  - ChaplainPDAPriestess
+  - ChaplainPDACleric
+  - ChaplainPDAReverend
+  - ChaplainPDAShaman
+
+- type: loadoutGroup
+  id: LawyerPDA
+  name: loadout-group-lawyer-id
+  loadouts:
+  - LawyerPDA
+  - LawyerPDAAdvocate
+  - LawyerPDACaseworker
+
+- type: loadoutGroup
+  id: LibrarianPDA
+  name: loadout-group-librarian-id
+  loadouts:
+  - LibrarianPDA
+  - LibrarianPDACurator
+  - LibrarianPDAArchivist
+
+- type: loadoutGroup
+  id: PassengerPDA
+  name: loadout-group-passenger-id
+  loadouts:
+  - PassengerPDA
+  - PassengerPDAAssistant
+  - PassengerPDAOffDutyCrew
+  - PassengerPDATourist
+
+- type: loadoutGroup
+  id: ReporterPDA
+  name: loadout-group-reporter-id
+  loadouts:
+  - ReporterPDA
+  - ReporterPDAJournalist
+  - ReporterPDADocumentarian
+  - ReporterPDAInterviewer
