@@ -65,9 +65,20 @@
   parent: QuartermasterIDCard
   id: QuartermasterIDCardSalvageTeamLeader
   name: logistics officer ID card
-  components: # TODO: Icon change?
+  components:
+  - type: Sprite
+    layers:
+    - state: silver
+    - state: stripe_top
+      color: &color-supply-top "#b18644"
+    - state: stripe_bottom
+      color: &color-supply-bottom "#5b4523"
+    - sprite: &dusk-icon-rsi /Textures/_Dusk/Interface/Misc/job_icons.rsi
+      offset: &icon-offset -0.09375, 0.0625
+      state: SalvageTeamLeader
   - type: IdCard
     jobTitle: job-name-alt-salvage-team-leader
+    jobIcon: JobIconSalvageTeamLeader
 
 # Cargo Technician
 
@@ -91,17 +102,39 @@
   parent: CargoIDCard
   id: CargoIDCardCourier
   name: courier ID card
-  components: # TODO: Icon change?
+  components:
+  - type: Sprite
+    layers:
+    - state: default
+    - state: stripe_top
+      color: *color-supply-top
+    - state: stripe_bottom
+      color: *color-supply-bottom
+    - sprite: &imp-icon-rsi _Impstation/Interface/Misc/job_icons.rsi
+      offset: *icon-offset
+      state: Courier
   - type: IdCard
     jobTitle: job-name-alt-courier
+    jobIcon: JobIconCourier
 
 - type: entity
   parent: CargoIDCard
   id: CargoIDCardMailCarrier
   name: mail carrier ID card
-  components: # TODO: Icon change?
+  components:
+  - type: Sprite
+    layers:
+    - state: default
+    - state: stripe_top
+      color: *color-supply-top
+    - state: stripe_bottom
+      color: *color-supply-bottom
+    - sprite: *imp-icon-rsi
+      offset: *icon-offset
+      state: Courier
   - type: IdCard
     jobTitle: job-name-alt-mail-carrier
+    jobIcon: JobIconCourier
 
 - type: entity
   parent: CargoIDCard
@@ -117,7 +150,7 @@
   parent: SalvageIDCard
   id: SalvageIDCardMiner
   name: miner ID card
-  components: # TODO: Icon change? purple?
+  components:
   - type: IdCard
     jobTitle: job-name-alt-miner
 
@@ -125,7 +158,7 @@
   parent: SalvageIDCard
   id: SalvageIDCardExcavator
   name: excavator ID card
-  components: # TODO: Icon change? purple?
+  components:
   - type: IdCard
     jobTitle: job-name-alt-excavator
 
@@ -149,7 +182,7 @@
   parent: SalvageIDCard
   id: SalvageIDCardMercenary
   name: mercenary ID card
-  components: # TODO: Icon change? Dogtag sprite
+  components: # TODO: Dogtag sprite
   - type: IdCard
     jobTitle: job-name-alt-mercenary
 
@@ -349,9 +382,20 @@
   parent: ResearchIDCard
   id: ResearchIDCardRoboticist
   name: roboticist ID card
-  components: # TODO: Icon change
+  components:
+  - type: Sprite
+    layers:
+    - state: default
+    - state: stripe_top
+      color: &color-science-top "#a53aaa"
+    - state: stripe_bottom
+      color: &color-science-bottom "#652368"
+    - sprite: &icon-rsi Interface/Misc/job_icons.rsi
+      offset: *icon-offset
+      state: Roboticist
   - type: IdCard
     jobTitle: job-name-alt-roboticist
+    jobIcon: JobIconRoboticist
 
 # Head of Personnel
 
@@ -359,9 +403,20 @@
   parent: HoPIDCard
   id: HoPIDCardHD
   name: hospitality director ID card
-  components: # TODO: Icon change?
+  components:
+  - type: Sprite
+    layers:
+    - state: silver
+    - state: stripe_top
+      color: &color-service-top "#639137"
+    - state: stripe_bottom
+      color: &color-service-bottom "#446326"
+    - sprite: *dusk-icon-rsi
+      offset: *icon-offset
+      state: HospitalityDirector
   - type: IdCard
     jobTitle: job-name-alt-hospitality-director
+    jobIcon: JobIconHospitalityDirector
 
 # Bartender
 
@@ -435,7 +490,7 @@
   parent: BotanistIDCard
   id: BotanistIDCardRancher
   name: rancher ID card
-  components: # TODO: Icon change, look at tg/goon?
+  components: # TODO: Icon change? would need a new sprite, nothing on /tg/
   - type: IdCard
     jobTitle: job-name-alt-rancher
 
@@ -692,25 +747,46 @@
   parent: PassengerIDCard
   id: PassengerIDCardAssistant
   name: assistant ID card
-  components: # TODO: Icon change? Green A like forks that have fully renamed passenger to assistant
+  components:
+  - type: Sprite
+    layers:
+    - state: default
+    - sprite: *imp-icon-rsi
+      offset: *icon-offset
+      state: Assistant
   - type: IdCard
     jobTitle: job-name-alt-assistant
+    jobIcon: JobIconAssistant
 
 - type: entity
   parent: PassengerIDCard
   id: PassengerIDCardOffDutyCrew
   name: off-duty crew ID card
   components:
+  - type: Sprite
+    layers:
+    - state: default
+    - sprite: *dusk-icon-rsi
+      offset: *icon-offset
+      state: OffDuty
   - type: IdCard
     jobTitle: job-name-alt-off-duty-crew
+    jobicon: JobIconOffDuty
 
 - type: entity
   parent: PassengerIDCard
   id: PassengerIDCardTourist
   name: tourist ID card
   components:
+  - type: Sprite
+    layers:
+    - state: default
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: Visitor
   - type: IdCard
     jobTitle: job-name-alt-tourist
+    jobIcon: JobIconVisitor
 
 # Reporter
 

@@ -5,3 +5,52 @@
     sprite: /Textures/_Dusk/Interface/Misc/job_icons.rsi
     state: SupplyAssistant
   jobName: job-name-supply-assistant
+  
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconSalvageTeamLeader
+  icon:
+    sprite: /Textures/_Dusk/Interface/Misc/job_icons.rsi
+    state: SalvageTeamLeader
+  jobName: job-name-alt-salvage-team-leader
+  
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCourier
+  icon:
+    sprite: /Textures/_Impstation/Interface/Misc/job_icons.rsi
+    state: Courier
+  jobName: job-name-alt-courier
+  
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconHospitalityDirector
+  icon:
+    sprite: /Textures/_Dusk/Interface/Misc/job_icons.rsi
+    state: HospitalityDirector
+  jobName: job-name-alt-hospitality-director
+  
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconAssistant
+  icon:
+    sprite: /Textures/_Impstation/Interface/Misc/job_icons.rsi
+    state: Assistant
+  jobName: job-name-alt-assistant
+  
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconSeniorCargo
+  icon:
+    sprite: /Textures/_Impstation/Interface/Misc/job_icons.rsi
+    state: SeniorCargo
+  jobName: job-name-alt-senior-cargo
+  
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconOffDuty
+  icon:
+    sprite: /Textures/_Dusk/Interface/Misc/job_icons.rsi
+    state: OffDuty
+  jobName: job-name-alt-off-duty-crew
+
