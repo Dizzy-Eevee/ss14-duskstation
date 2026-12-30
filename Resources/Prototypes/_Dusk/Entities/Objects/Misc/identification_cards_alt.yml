@@ -647,6 +647,24 @@
   - type: IdCard
     jobTitle: job-name-alt-shaman
 
+# Lawyer
+
+- type: entity
+  parent: LawyerIDCard
+  id: LawyerIDCardAdvocate
+  name: advocate ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-advocate
+
+- type: entity
+  parent: LawyerIDCard
+  id: LawyerIDCardCaseWorker
+  name: case worker ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-case-worker
+
 # Passenger
 
 - type: entity
@@ -672,24 +690,6 @@
   components:
   - type: IdCard
     jobTitle: job-name-alt-tourist
-
-# Lawyer
-
-- type: entity
-  parent: LawyerIDCard
-  id: LawyerIDCardAdvocate
-  name: advocate ID card
-  components:
-  - type: IdCard
-    jobTitle: job-name-alt-advocate
-
-- type: entity
-  parent: LawyerIDCard
-  id: LawyerIDCardCaseWorker
-  name: case worker ID card
-  components:
-  - type: IdCard
-    jobTitle: job-name-alt-case-worker
 
 # Reporter
 

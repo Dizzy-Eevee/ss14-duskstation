@@ -468,7 +468,7 @@
 # Clown
 
 - type: entity
-  parent: ChefPDA 
+  parent: ClownPDA 
   id: ClownPDAJester
   name: jester PDA
   components:
@@ -478,7 +478,7 @@
       startingItem: CrayonGreen
 
 - type: entity
-  parent: ChefPDA 
+  parent: ClownPDA 
   id: ClownPDAFool
   name: fool PDA
   components:
@@ -488,7 +488,7 @@
       startingItem: CrayonRed
 
 - type: entity
-  parent: ChefPDA 
+  parent: ClownPDA 
   id: ClownPDAHarlequin
   name: harlequin PDA
   components:
@@ -498,7 +498,7 @@
       startingItem: CrayonBlack
 
 - type: entity
-  parent: ChefPDA 
+  parent: ClownPDA 
   id: ClownPDAEntertainer
   name: entertainer PDA
   components:
@@ -653,6 +653,24 @@
   - type: Pda
     id: ChaplainIDCardShaman
 
+# Lawyer
+
+- type: entity
+  parent: LawyerPDA 
+  id: LawyerPDAAdvocate
+  name: advocate PDA
+  components: 
+  - type: Pda
+    id: LawyerIDCardAdvocate
+
+- type: entity
+  parent: LawyerPDA 
+  id: LawyerPDACaseworker
+  name: case worker PDA
+  components: 
+  - type: Pda
+    id: LawyerIDCardCaseWorker
+
 # Passenger
 
 - type: entity
@@ -678,24 +696,6 @@
   components: # TODO: Wholly unique sprite for tourists, non-standard PDA/ID card model
   - type: Pda
     id: PassengerIDCardTourist
-
-# Lawyer
-
-- type: entity
-  parent: LawyerPDA 
-  id: LawyerPDAAdvocate
-  name: advocate PDA
-  components: 
-  - type: Pda
-    id: LawyerIDCardAdvocate
-
-- type: entity
-  parent: LawyerPDA 
-  id: LawyerPDACaseworker
-  name: case worker PDA
-  components: 
-  - type: Pda
-    id: LawyerIDCardCaseWorker
 
 # Reporter
 

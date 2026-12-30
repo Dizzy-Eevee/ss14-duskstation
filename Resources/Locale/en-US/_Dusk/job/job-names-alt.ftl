@@ -150,16 +150,16 @@ job-name-alt-cleric = Cleric
 job-name-alt-reverend = Reverend
 job-name-alt-shaman = Shaman
 
+# Lawyer
+
+job-name-alt-advocate = Advocate
+job-name-alt-case-worker = Case Worker
+
 # Passenger
 
 job-name-alt-assistant = Assistant
 job-name-alt-off-duty-crew = Off-duty Crew
 job-name-alt-tourist = Tourist
-
-# Lawyer
-
-job-name-alt-advocate = Advocate
-job-name-alt-case-worker = Case Worker
 
 # Reporter
 
