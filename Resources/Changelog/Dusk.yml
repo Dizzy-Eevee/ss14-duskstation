@@ -3049,4 +3049,11 @@
   id: 321
   time: '2026-12-29T04:46:16.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/478
+- author: Dizzy-Eevee
+  changes:
+  - message: The lobby screen will no longer tell you to touch grass.
+    type: Remove
+  id: 322
+  time: '2026-12-30T01:31:52.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/515
 Order: -1
