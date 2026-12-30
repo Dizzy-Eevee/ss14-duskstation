@@ -1,7 +1,7 @@
 - type: marking
   id: MakeupLips
   bodyPart: Head
-  groupWhitelist: [Human, Slime]
+  groupWhitelist: [Human, Slime, Harpy] # Dusk Change: Add Harpy
   coloring:
     default:
       type:
@@ -14,7 +14,7 @@
 - type: marking
   id: MakeupBlush
   bodyPart: Head
-  groupWhitelist: [Human, Reptilian, Slime]
+  groupWhitelist: [Human, Reptilian, Slime, Harpy] # Dusk Change: Add Harpy
   coloring:
     default:
       type:
