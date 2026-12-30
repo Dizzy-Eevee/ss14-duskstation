@@ -19,7 +19,7 @@
     enum.HumanoidVisualLayers.Head:
       limit: 6
       required: false
-      onlyGroupWhitelisted: false
+      onlyGroupWhitelisted: false # Dusk Change
   # Dusk Change End
     enum.HumanoidVisualLayers.HeadTop:
       limit: 2 # Dusk Change - 1 > 2 - Allow harpies to have tufts and funny ears
@@ -30,7 +30,6 @@
     enum.HumanoidVisualLayers.Snout:
       limit: 1
       required: false
-      onlyGroupWhitelisted: false
   # Dusk Change End
     enum.HumanoidVisualLayers.Chest:
       limit: 2
