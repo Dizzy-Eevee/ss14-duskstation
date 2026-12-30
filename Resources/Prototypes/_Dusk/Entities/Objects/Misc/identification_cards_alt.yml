@@ -1,0 +1,718 @@
+## ID cards for existing jobs that give alternate titles
+## TODO: Some of these should maybe change sprite? 
+
+# Captain
+
+- type: entity
+  parent: CaptainIDCard
+  id: CaptainIDCardCommander
+  name: commander ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-commander
+
+# Head of Security
+
+- type: entity
+  parent: HoSIDCard
+  id: HoSIDCardSheriff
+  name: sheriff ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-sheriff
+
+# Warden
+
+- type: entity
+  parent: WardenIDCard
+  id: WardenIDCardMarshal
+  name: sheriff ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-marshal
+
+# Detective
+
+- type: entity
+  parent: DetectiveIDCard
+  id: DetectiveIDCardInspector
+  name: inspector ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-inspector
+
+# Security Guard
+
+- type: entity
+  parent: SecurityIDCard
+  id: SecurityIDCardPeacekeeper
+  name: peacekeeper ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-peacekeeper
+
+# Quartermaster
+
+- type: entity
+  parent: QuartermasterIDCard
+  id: QuartermasterIDCardLogisticsOfficer
+  name: logistics officer ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-logistics-officer
+
+- type: entity
+  parent: QuartermasterIDCard
+  id: QuartermasterIDCardSalvageTeamLeader
+  name: logistics officer ID card
+  components: # TODO: Icon change?
+  - type: IdCard
+    jobTitle: job-name-alt-salvage-team-leader
+
+# Cargo Technician
+
+- type: entity
+  parent: CargoIDCard
+  id: CargoIDCardDeckWorker
+  name: deck worker ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-deck-worker
+
+- type: entity
+  parent: CargoIDCard
+  id: CargoIDCardInventoryAssociate
+  name: inventory associate ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-inventory-associate
+
+- type: entity
+  parent: CargoIDCard
+  id: CargoIDCardCourier
+  name: courier ID card
+  components: # TODO: Icon change?
+  - type: IdCard
+    jobTitle: job-name-alt-courier
+
+- type: entity
+  parent: CargoIDCard
+  id: CargoIDCardMailCarrier
+  name: mail carrier ID card
+  components: # TODO: Icon change?
+  - type: IdCard
+    jobTitle: job-name-alt-mail-carrier
+
+- type: entity
+  parent: CargoIDCard
+  id: CargoIDCardPilot
+  name: pilot ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-pilot
+
+# Salvage Specialist
+
+- type: entity
+  parent: SalvageIDCard
+  id: SalvageIDCardMiner
+  name: miner ID card
+  components: # TODO: Icon change? purple?
+  - type: IdCard
+    jobTitle: job-name-alt-miner
+
+- type: entity
+  parent: SalvageIDCard
+  id: SalvageIDCardExcavator
+  name: excavator ID card
+  components: # TODO: Icon change? purple?
+  - type: IdCard
+    jobTitle: job-name-alt-excavator
+
+- type: entity
+  parent: SalvageIDCard
+  id: SalvageIDCardShipbreaker
+  name: shipbreaker ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-shipbreaker
+
+- type: entity
+  parent: SalvageIDCard
+  id: SalvageIDCardReclaimer
+  name: reclaimer ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-reclaimer
+
+- type: entity
+  parent: SalvageIDCard
+  id: SalvageIDCardMercenary
+  name: mercenary ID card
+  components: # TODO: Icon change? Dogtag sprite
+  - type: IdCard
+    jobTitle: job-name-alt-mercenary
+
+# Chief Engineer
+
+- type: entity
+  parent: CEIDCard
+  id: CEIDCardDoi
+  name: director of infrastructure ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-director-of-infrastructure
+
+- type: entity
+  parent: CEIDCard
+  id: CEIDCardChiefArchitect
+  name: chief architect ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-chief-architect
+
+# Station Engineer
+
+- type: entity
+  parent: EngineeringIDCard
+  id: EngineeringIDCardElectrician
+  name: electrician ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-electrician
+
+- type: entity
+  parent: EngineeringIDCard
+  id: EngineeringIDCardMechanic
+  name: mechanic ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-mechanic
+
+- type: entity
+  parent: EngineeringIDCard
+  id: EngineeringIDCardArchitect
+  name: architect ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-architect
+
+- type: entity
+  parent: AtmosIDCard
+  id: AtmosIDCardLifeSupportTech
+  name: life support technician ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-life-support-technician
+
+# Chief Medical Officer
+
+- type: entity
+  parent: CMOIDCard
+  id: CMOIDCardDoC
+  name: director of care ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-life-director-of-care
+
+- type: entity
+  parent: CMOIDCard
+  id: CMOIDCardHeadPhysician
+  name: head physician ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-life-head-physician
+
+# Chemist
+
+- type: entity
+  parent: ChemistIDCard
+  id: ChemistIDCardPharmacist
+  name: pharmacist ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-pharmacist
+
+- type: entity
+  parent: ChemistIDCard
+  id: ChemistIDCardApothacery
+  name: apothacery ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-apothacery
+
+# Medical Doctor
+
+- type: entity
+  parent: MedicalIDCard
+  id: MedicalIDCardNurse
+  name: nurse ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-nurse
+
+- type: entity
+  parent: MedicalIDCard
+  id: MedicalIDCardClinician
+  name: clinician ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-clinician
+
+- type: entity
+  parent: ParamedicIDCard
+  id: ParamedicIDCardFirstResponder
+  name: first responder ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-first-responder
+
+- type: entity
+  parent: ParamedicIDCard
+  id: ParamedicIDCardEMT
+  name: emergency medical technician ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-first-emergency-medical-technician
+
+# Psychologist
+
+- type: entity
+  parent: PsychologistIDCard
+  id: PsychologistIDCardTherapist
+  name: therapist ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-first-therapist
+
+- type: entity
+  parent: PsychologistIDCard
+  id: PsychologistIDCardPsychiatrist
+  name: psychiatrist ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-first-psychiatrist
+
+- type: entity
+  parent: PsychologistIDCard
+  id: PsychologistIDCardCounselor
+  name: counselor ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-first-counselor
+
+- type: entity
+  parent: PsychologistIDCard
+  id: PsychologistIDCardSocialWorker
+  name: social worker ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-first-social-worker
+
+# Research Director
+
+- type: entity
+  parent: RDIDCard
+  id: RDIDCardProfessor
+  name: professor ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-professor
+
+# Scientist
+
+- type: entity
+  parent: ResearchIDCard
+  id: ResearchIDCardResearcher
+  name: researcher ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-researcher
+
+- type: entity
+  parent: ResearchIDCard
+  id: ResearchIDCardXenoarcheologist
+  name: xenoarcheologist ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-xenoarcheologist
+
+- type: entity
+  parent: ResearchIDCard
+  id: ResearchIDCardLabTech
+  name: lab technician ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-lab-technician
+
+- type: entity
+  parent: ResearchIDCard
+  id: ResearchIDCardRoboticist
+  name: roboticist ID card
+  components: # TODO: Icon change
+  - type: IdCard
+    jobTitle: job-name-alt-roboticist
+
+# Head of Personnel
+
+- type: entity
+  parent: HoPIDCard
+  id: HoPIDCardHD
+  name: hospitality director ID card
+  components: # TODO: Icon change?
+  - type: IdCard
+    jobTitle: job-name-alt-hospitality-director
+
+# Bartender
+
+- type: entity
+  parent: BartenderIDCard
+  id: BartenderIDCardMixologist
+  name: mixologist ID card
+  components: 
+  - type: IdCard
+    jobTitle: job-name-alt-mixologist
+
+- type: entity
+  parent: BartenderIDCard
+  id: BartenderIDCardBarista
+  name: barista ID card
+  components: 
+  - type: IdCard
+    jobTitle: job-name-alt-barista
+
+# Botanist
+
+- type: entity
+  parent: BotanistIDCard
+  id: BotanistIDCardGardener
+  name: gardener ID card
+  components: 
+  - type: IdCard
+    jobTitle: job-name-alt-gardener
+
+- type: entity
+  parent: BotanistIDCard
+  id: BotanistIDCardHydroponicsTech
+  name: hydroponics technician ID card
+  components: 
+  - type: IdCard
+    jobTitle: job-name-alt-hydroponics-technician
+
+- type: entity
+  parent: BotanistIDCard
+  id: BotanistIDCardFarmer
+  name: farmer ID card
+  components: 
+  - type: IdCard
+    jobTitle: job-name-alt-farmer
+
+- type: entity
+  parent: BotanistIDCard
+  id: BotanistIDCardFlorist
+  name: florist ID card
+  components: 
+  - type: IdCard
+    jobTitle: job-name-alt-florist
+
+- type: entity
+  parent: BotanistIDCard
+  id: BotanistIDCardHerbalist
+  name: herbalist ID card
+  components: 
+  - type: IdCard
+    jobTitle: job-name-alt-herbalist
+
+- type: entity
+  parent: BotanistIDCard
+  id: BotanistIDCardPhytogeneticist
+  name: phytogeneticist ID card
+  components: 
+  - type: IdCard
+    jobTitle: job-name-alt-phytogeneticist
+
+- type: entity
+  parent: BotanistIDCard
+  id: BotanistIDCardRancher
+  name: rancher ID card
+  components: # TODO: Icon change, look at tg/goon?
+  - type: IdCard
+    jobTitle: job-name-alt-rancher
+
+# Chef
+
+- type: entity
+  parent: ChefIDCard
+  id: ChefIDCardBaker
+  name: baker ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-baker
+
+- type: entity
+  parent: ChefIDCard
+  id: ChefIDCardCook
+  name: cook ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-cook
+
+- type: entity
+  parent: ChefIDCard
+  id: ChefIDCardMessTech
+  name: mess technician ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-mess-technician
+
+# Clown
+
+- type: entity
+  parent: ClownIDCard
+  id: ClownIDCardJester
+  name: jester ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-jester
+
+- type: entity
+  parent: ClownIDCard
+  id: ClownIDCardFool
+  name: fool ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-fool
+
+- type: entity
+  parent: ClownIDCard
+  id: ClownIDCardHarlequin
+  name: harlequin ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-harlequin
+
+- type: entity
+  parent: ClownIDCard
+  id: ClownIDCardEntertainer
+  name: entertainer ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-entertainer
+
+# Janitor
+
+- type: entity
+  parent: JanitorIDCard
+  id: JanitorIDCardCustodian
+  name: custodian ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-custodian
+
+- type: entity
+  parent: JanitorIDCard
+  id: JanitorIDCardMaid
+  name: maid ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-maid
+
+- type: entity
+  parent: JanitorIDCard
+  id: JanitorIDCardButler
+  name: butler ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-butler
+
+# Mime
+
+# Musician
+
+- type: entity
+  parent: MusicianIDCard
+  id: MusicianIDCardPerformer
+  name: performer ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-performer
+
+- type: entity
+  parent: MusicianIDCard
+  id: MusicianIDCardDJ
+  name: DJ ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-dj
+
+- type: entity
+  parent: MusicianIDCard
+  id: MusicianIDCardSinger
+  name: singer ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-singer
+
+- type: entity
+  parent: MusicianIDCard
+  id: MusicianIDCardBusker
+  name: busker ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-busker
+
+# Service Worker
+
+- type: entity
+  parent: ServiceWorkerIDCard
+  id: ServiceWorkerIDCardWaiter
+  name: waiter ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-waiter
+
+- type: entity
+  parent: ServiceWorkerIDCard
+  id: ServiceWorkerIDCardStagehand
+  name: stagehand ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-stagehand
+
+# Boxer
+
+- type: entity
+  parent: BoxerIDCard
+  id: BoxerIDCardMartialArtist
+  name: martial artist ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-martial-artist
+
+- type: entity
+  parent: BoxerIDCard
+  id: BoxerIDCardWrestler
+  name: wrestler ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-wrestler
+
+- type: entity
+  parent: BoxerIDCard
+  id: BoxerIDCardPhysicalTrainer
+  name: physical trainer ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-physical-trainer
+
+# Chaplain
+
+- type: entity
+  parent: ChaplainIDCard
+  id: ChaplainIDCardPriest
+  name: priest ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-priest
+
+- type: entity
+  parent: ChaplainIDCard
+  id: ChaplainIDCardPriestess
+  name: priestess ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-priestess
+
+- type: entity
+  parent: ChaplainIDCard
+  id: ChaplainIDCardCleric
+  name: cleric ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-cleric
+
+- type: entity
+  parent: ChaplainIDCard
+  id: ChaplainIDCardReverend
+  name: reverend ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-reverend
+
+- type: entity
+  parent: ChaplainIDCard
+  id: ChaplainIDCardShaman
+  name: shaman ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-shaman
+
+# Passenger
+
+- type: entity
+  parent: PassengerIDCard
+  id: PassengerIDCardAssistant
+  name: assistant ID card
+  components: # TODO: Icon change? Green A like forks that have fully renamed passenger to assistant
+  - type: IdCard
+    jobTitle: job-name-alt-assistant
+
+- type: entity
+  parent: PassengerIDCard
+  id: PassengerIDCardOffDutyCrew
+  name: off-duty crew ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-off-duty-crew
+
+- type: entity
+  parent: PassengerIDCard
+  id: PassengerIDCardTourist
+  name: tourist ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-tourist
+
+# Lawyer
+
+- type: entity
+  parent: LawyerIDCard
+  id: LawyerIDCardAdvocate
+  name: advocate ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-advocate
+
+- type: entity
+  parent: LawyerIDCard
+  id: LawyerIDCardCaseWorker
+  name: case worker ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-case-worker
+
+# Reporter
+
+- type: entity
+  parent: ReporterIDCard
+  id: ReporterIDCardJournalist
+  name: journalist ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-journalist
+
+- type: entity
+  parent: ReporterIDCard
+  id: ReporterIDCardDocumentarian
+  name: documentarian ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-documentarian
+
+- type: entity
+  parent: ReporterIDCard
+  id: ReporterIDCardInterviewer
+  name: interviewer ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-interviewer

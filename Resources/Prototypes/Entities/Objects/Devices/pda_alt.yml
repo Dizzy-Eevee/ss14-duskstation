@@ -1,0 +1,724 @@
+## PDAs for existing jobs that give alternate titles
+## TODO: Add unique descriptions to most of these
+
+# Captain
+
+- type: entity
+  parent: CaptainPDA
+  id: CaptainPDACommander
+  name: commander PDA
+  components:
+  - type: Pda
+    id: CaptainIDCardCommander
+
+# Head of Security
+
+- type: entity
+  parent: HoSPDA
+  id: HoSPDASheriff
+  name: sheriff PDA
+  components:
+  - type: Pda
+    id: HoSIDCardSheriff
+
+# Warden
+
+- type: entity
+  parent: WardenPDA
+  id: WardenPDAMarshal
+  name: marshal PDA
+  components:
+  - type: Pda
+    id: WardenIDCardMarshal
+
+# Detective
+
+- type: entity
+  parent: DetectivePDA
+  id: DetectivePDAInspector
+  name: inspector PDA
+  components:
+  - type: Pda
+    id: DetectiveIDCardInspector
+
+# Security Guard
+
+- type: entity
+  parent: SecurityPDA
+  id: SecurityPDAPeacekeeper
+  name: peacekeeper PDA
+  components:
+  - type: Pda
+    id: SecurityIDCardPeacekeeper
+
+# Quartermasterr
+
+- type: entity
+  parent: QuartermasterPDA
+  id: QuartermasterPDALogisticsOfficer
+  name: logistics officer PDA
+  components:
+  - type: Pda
+    id: QuartermasterIDCardLogisticsOfficer
+
+- type: entity
+  parent: QuartermasterPDA
+  id: QuartermasterPDASalvageTeamLeader
+  name: salvage team leader PDA
+  components: # TODO: Sprite?
+  - type: Pda
+    id: QuartermasterIDCardSalvageTeamLeader
+
+# Cargo Technician
+
+- type: entity
+  parent: CargoPDA
+  id: CargoPDADeckWorker
+  name: deck worker PDA
+  components:
+  - type: Pda
+    id: CargoIDCardDeckWorker
+
+- type: entity
+  parent: CargoPDA
+  id: CargoPDAInventoryAssociate
+  name: inventory associate PDA
+  components:
+  - type: Pda
+    id: CargoIDCardInventoryAssociate
+
+- type: entity
+  parent: CargoPDA
+  id: CargoPDACourier
+  name: courier PDA
+  components: # TODO: Sprite. this should be blueish, like DV courier
+  - type: Pda
+    id: CargoIDCardCourier
+
+- type: entity
+  parent: CargoPDA
+  id: CargoPDAMailCarrier
+  name: mail carrier PDA
+  components: # TODO: Sprite, see above
+  - type: Pda
+    id: CargoIDCardMailCarrier
+
+- type: entity
+  parent: CargoPDA
+  id: CargoPDAPilot
+  name: pilot PDA
+  components: # TODO: Sprite
+  - type: Pda
+    id: CargoIDCardPilot
+
+# Salvage Specialist
+
+- type: entity
+  parent: SalvagePDA
+  id: SalvagePDAMiner
+  name: miner PDA
+  components: # TODO: Sprite. more purple?
+  - type: Pda
+    id: SalvageIDCardMiner
+
+- type: entity
+  parent: SalvagePDA
+  id: SalvagePDAExcavator
+  name: excavator PDA
+  components: # TODO: Sprite. same as miner
+  - type: Pda
+    id: SalvageIDCardExcavator
+
+- type: entity
+  parent: SalvagePDA
+  id: SalvagePDAShipbreaker
+  name: shipbreaker PDA
+  components: # TODO: Sprite. slate? more sci-fi spacer vibes
+  - type: Pda
+    id: SalvageIDCardShipbreaker
+
+- type: entity
+  parent: SalvagePDA
+  id: SalvagePDAReclaimer
+  name: reclaimer PDA
+  components: # TODO: Sprite. same as shipbreaker
+  - type: Pda
+    id: SalvageIDCardReclaimer
+
+- type: entity
+  parent: SalvagePDA
+  id: SalvagePDAMercenary
+  name: mercenary PDA
+  components: # TODO: Sprite. wholly unique sprite, representing an out-of-sector mercenary with a nonstandard pda. dogtags for id card, too.
+  - type: Pda
+    id: SalvageIDCardMercenary
+
+# Chief Engineer
+
+- type: entity
+  parent: CEPDA
+  id: CEPDADoI
+  name: director of infrastructure PDA
+  components:
+  - type: Pda
+    id: CEIDCardDoi
+
+- type: entity
+  parent: CEPDA
+  id: CEPDAChiefArchitect
+  name: chief architect PDA
+  components:
+  - type: Pda
+    id: CEIDCardChiefArchitect
+
+# Station Engineer
+
+- type: entity
+  parent: EngineerPDA
+  id: EngineerPDAElectrician
+  name: electrician PDA
+  components:
+  - type: Pda
+    id: EngineeringIDCardElectrician
+
+- type: entity
+  parent: EngineerPDA
+  id: EngineerPDAMechanic
+  name: mechanic PDA
+  components:
+  - type: Pda
+    id: EngineeringIDCardMechanic
+
+- type: entity
+  parent: EngineerPDA
+  id: EngineerPDAArchitect
+  name: architect PDA
+  components:
+  - type: Pda
+    id: EngineeringIDCardArchitect
+
+- type: entity
+  parent: AtmosPDA
+  id: AtmosPDAPDALifeSupportTech
+  name: life support technician PDA
+  components:
+  - type: Pda
+    id: AtmosIDCardLifeSupportTech
+
+# Chief Medical Officer
+
+- type: entity
+  parent: CMOPDA
+  id: CMOPDADoC
+  name: director of care PDA
+  components: # TODO: Sprite, port from frontier
+  - type: Pda
+    id: CMOIDCardDoC
+
+- type: entity
+  parent: CMOPDA
+  id: CMOPDAHeadPhysician
+  name: head physician PDA
+  components:
+  - type: Pda
+    id: CMOIDCardHeadPhysician
+
+# Chemist
+
+- type: entity
+  parent: ChemistryPDA
+  id: ChemistryPDAPharmacist
+  name: pharmacist PDA
+  components:
+  - type: Pda
+    id: ChemistIDCardPharmacist
+
+- type: entity
+  parent: ChemistryPDA
+  id: ChemistryPDAApothacery
+  name: apothacery PDA
+  components:
+  - type: Pda
+    id: ChemistIDCardApothacery
+
+# Medical Doctor
+
+- type: entity
+  parent: MedicalPDA
+  id: MedicalPDANurse
+  name: nurse PDA
+  components:
+  - type: Pda
+    id: MedicalIDCardNurse
+
+- type: entity
+  parent: MedicalPDA
+  id: MedicalPDAClinician
+  name: clinician PDA
+  components:
+  - type: Pda
+    id: MedicalIDCardClinician
+
+- type: entity
+  parent: ParamedicPDA
+  id: ParamedicPDAFirstResponder
+  name: first responder PDA
+  components:
+  - type: Pda
+    id: ParamedicIDCardFirstResponder
+
+- type: entity
+  parent: ParamedicPDA
+  id: ParamedicPDAEMT
+  name: emergency medical technician PDA
+  components:
+  - type: Pda
+    id: ParamedicIDCardEMT
+
+# Psychologist
+
+- type: entity
+  parent: PsychologistPDA
+  id: PsychologistPDATherapist
+  name: therapist PDA
+  components:
+  - type: Pda
+    id: PsychologistIDCardTherapist
+
+- type: entity
+  parent: PsychologistPDA
+  id: PsychologistPDAPsychiatrist
+  name: psychiatrist PDA
+  components:
+  - type: Pda
+    id: PsychologistIDCardPsychiatrist
+
+- type: entity
+  parent: PsychologistPDA
+  id: PsychologistPDACounselor
+  name: counselor PDA
+  components:
+  - type: Pda
+    id: PsychologistIDCardCounselor
+
+- type: entity
+  parent: PsychologistPDA
+  id: PsychologistPDASocialWorker
+  name: counselor PDA
+  components:
+  - type: Pda
+    id: PsychologistIDCardSocialWorker
+
+# Research director
+
+- type: entity
+  parent: RnDPDA # Why 'RnD'?
+  id: RnDPDAProfessor
+  name: professor PDA
+  components:
+  - type: Pda
+    id: RDIDCardProfessor
+
+# Scientist
+
+- type: entity
+  parent: SciencePDA 
+  id: SciencePDAResearcher
+  name: researcher PDA
+  components:
+  - type: Pda
+    id: ResearchIDCardResearcher
+
+- type: entity
+  parent: SciencePDA 
+  id: SciencePDAXenoarcheologist
+  name: xenoarcheologist PDA
+  components:
+  - type: Pda
+    id: ResearchIDCardXenoarcheologist
+
+- type: entity
+  parent: SciencePDA 
+  id: SciencePDALabTech
+  name: lab technician PDA
+  components:
+  - type: Pda
+    id: ResearchIDCardLabTech
+
+- type: entity
+  parent: SciencePDA 
+  id: SciencePDARoboticist
+  name: roboticist PDA
+  components: # TODO: Sprite
+  - type: Pda
+    id: ResearchIDCardRoboticist
+
+# Head of Personnel
+
+- type: entity
+  parent: HoPPDA 
+  id: HoPPDAHD
+  name: hospitality director PDA # Maybe you'll be real some day...
+  components: # TODO: Sprite, port from imp
+  - type: Pda
+    id: HoPIDCardHD
+
+# Bartender
+
+- type: entity
+  parent: BartenderPDA 
+  id: BartenderPDAMixologist
+  name: mixologist PDA
+  components:
+  - type: Pda
+    id: BartenderIDCardMixologist
+
+- type: entity
+  parent: BartenderPDA 
+  id: BartenderPDABarista
+  name: barista PDA
+  components: # TODO: Sprite?
+  - type: Pda
+    id: BartenderIDCardBarista
+
+# Botanist
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDAGardener
+  name: gardener PDA
+  components:
+  - type: Pda
+    id: BotanistIDCardGardener
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDAHydroponicsTech
+  name: hydroponics technician PDA
+  components:
+  - type: Pda
+    id: BotanistIDCardHydroponicsTech
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDAFarmer
+  name: farmer PDA
+  components:
+  - type: Pda
+    id: BotanistIDCardFarmer
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDAFlorist
+  name: florist PDA
+  components:
+  - type: Pda
+    id: BotanistIDCardFlorist
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDAHerbalist
+  name: herbalist PDA
+  components:
+  - type: Pda
+    id: BotanistIDCardHerbalist
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDAPhytogeneticist
+  name: phytogeneticist PDA
+  components:
+  - type: Pda
+    id: BotanistIDCardPhytogeneticist
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDARancher
+  name: rancher PDA
+  components: # TODO: Sprite?
+  - type: Pda
+    id: BotanistIDCardRancher
+
+# Chef
+
+- type: entity
+  parent: ChefPDA 
+  id: ChefPDABaker
+  name: baker PDA
+  components:
+  - type: Pda
+    id: ChefIDCardBaker
+
+- type: entity
+  parent: ChefPDA 
+  id: ChefPDACook
+  name: cook PDA
+  components:
+  - type: Pda
+    id: ChefIDCardCook
+
+- type: entity
+  parent: ChefPDA 
+  id: ChefPDAMessTech
+  name: mess technician PDA
+  components: # TODO: Sprite, should be more military colors
+  - type: Pda
+    id: ChefIDCardMessTech
+
+# Clown
+
+- type: entity
+  parent: ChefPDA 
+  id: ClownPDAJester
+  name: jester PDA
+  components:
+  - type: Pda
+    id: ClownIDCardJester
+    penSlot:
+      startingItem: CrayonGreen
+
+- type: entity
+  parent: ChefPDA 
+  id: ClownPDAFool
+  name: fool PDA
+  components:
+  - type: Pda
+    id: ClownIDCardFool
+    penSlot:
+      startingItem: CrayonRed
+
+- type: entity
+  parent: ChefPDA 
+  id: ClownPDAHarlequin
+  name: harlequin PDA
+  components:
+  - type: Pda
+    id: ClownIDCardHarlequin
+    penSlot:
+      startingItem: CrayonBlack
+
+- type: entity
+  parent: ChefPDA 
+  id: ClownPDAEntertainer
+  name: entertainer PDA
+  components:
+  - type: Pda
+    id: ClownIDCardEntertainer
+
+# Janitor
+
+- type: entity
+  parent: JanitorPDA 
+  id: JanitorPDACustodian
+  name: custodian PDA
+  components:
+  - type: Pda
+    id: JanitorIDCardCustodian
+
+- type: entity
+  parent: JanitorPDA 
+  id: JanitorPDAMaid
+  name: maid PDA
+  components: # TODO: Sprite, black and white
+  - type: Pda
+    id: JanitorIDCardMaid
+
+- type: entity
+  parent: JanitorPDA 
+  id: JanitorPDAButler
+  name: butler PDA
+  components: # TODO: Sprite, same as maid
+  - type: Pda
+    id: JanitorIDCardButler
+
+# Mime
+
+# Musician
+
+- type: entity
+  parent: MusicianPDA 
+  id: MusicianPDAPerformer
+  name: performer PDA
+  components:
+  - type: Pda
+    id: MusicianIDCardPerformer
+
+- type: entity
+  parent: MusicianPDA 
+  id: MusicianPDADJ
+  name: DJ PDA
+  components: # TODO: Sprite?
+  - type: Pda
+    id: MusicianIDCardDJ
+
+- type: entity
+  parent: MusicianPDA 
+  id: MusicianPDASinger
+  name: singer PDA
+  components:
+  - type: Pda
+    id: MusicianIDCardSinger
+
+- type: entity
+  parent: MusicianPDA 
+  id: MusicianPDABusker
+  name: busker PDA
+  components: # TODO: Sprite? Something more worn-down, because busker.
+  - type: Pda
+    id: MusicianIDCardBusker
+
+# Service Worker
+
+- type: entity
+  parent: ServiceWorkerPDA 
+  id: ServiceWorkerPDAWaiter
+  name: waiter PDA
+  components: 
+  - type: Pda
+    id: ServiceWorkerIDCardWaiter
+
+- type: entity
+  parent: ServiceWorkerPDA 
+  id: ServiceWorkerPDAStagehand
+  name: stagehand PDA
+  components: 
+  - type: Pda
+    id: ServiceWorkerIDCardStagehand
+
+# Boxer
+
+- type: entity
+  parent: BoxerPDA 
+  id: BoxerPDAMartialArtist
+  name: martial artist PDA
+  components:
+  - type: Pda
+    id: BoxerIDCardMartialArtist
+
+- type: entity
+  parent: BoxerPDA 
+  id: BoxerPDAWrestler
+  name: wrestler PDA
+  components:
+  - type: Pda
+    id: BoxerIDCardWrestler
+
+- type: entity
+  parent: BoxerPDA 
+  id: BoxerPDAPhysicalTrainer
+  name: physical trainer PDA
+  components:
+  - type: Pda
+    id: BoxerIDCardPhysicalTrainer
+
+# Chaplain
+
+- type: entity
+  parent: ChaplainPDA 
+  id: ChaplainPDAPriest
+  name: priest PDA
+  components:
+  - type: Pda
+    id: ChaplainIDCardPriest
+
+- type: entity
+  parent: ChaplainPDA 
+  id: ChaplainPDAPriestess
+  name: priestess PDA
+  components:
+  - type: Pda
+    id: ChaplainIDCardPriestess
+
+- type: entity
+  parent: ChaplainPDA 
+  id: ChaplainPDACleric
+  name: cleric PDA
+  components:
+  - type: Pda
+    id: ChaplainIDCardCleric
+
+- type: entity
+  parent: ChaplainPDA 
+  id: ChaplainPDAReverend
+  name: reverend PDA
+  components:
+  - type: Pda
+    id: ChaplainIDCardReverend
+
+- type: entity
+  parent: ChaplainPDA 
+  id: ChaplainPDAShaman
+  name: shaman PDA
+  components:
+  - type: Pda
+    id: ChaplainIDCardShaman
+
+# Passenger
+
+- type: entity
+  parent: PassengerPDA 
+  id: PassengerPDAAssistant
+  name: assistant PDA
+  components:
+  - type: Pda
+    id: PassengerIDCardAssistant
+
+- type: entity
+  parent: PassengerPDA 
+  id: PassengerPDAOffDutyCrew
+  name: off-duty crew PDA
+  components: # TODO: Sprite?
+  - type: Pda
+    id: PassengerIDCardOffDutyCrew
+
+- type: entity
+  parent: PassengerPDA 
+  id: PassengerPDATourist
+  name: tourist PDA
+  components: # TODO: Wholly unique sprite for tourists, non-standard PDA/ID card model
+  - type: Pda
+    id: PassengerIDCardTourist
+
+# Lawyer
+
+- type: entity
+  parent: LawyerPDA 
+  id: LawyerPDAAdvocate
+  name: advocate PDA
+  components: 
+  - type: Pda
+    id: LawyerIDCardAdvocate
+
+- type: entity
+  parent: LawyerPDA 
+  id: LawyerPDACaseworker
+  name: case worker PDA
+  components: 
+  - type: Pda
+    id: LawyerIDCardCaseWorker
+
+# Reporter
+
+- type: entity
+  parent: ReporterPDA 
+  id: ReporterPDAJournalist
+  name: journalist PDA
+  components: 
+  - type: Pda
+    id: ReporterIDCardJournalist
+
+- type: entity
+  parent: ReporterPDA 
+  id: ReporterPDADocumentarian
+  name: documentarian PDA
+  components: 
+  - type: Pda
+    id: ReporterIDCardDocumentarian
+
+- type: entity
+  parent: ReporterPDA 
+  id: ReporterPDAInterviewer
+  name: interviewer PDA
+  components: 
+  - type: Pda
+    id: ReporterIDCardInterviewer
