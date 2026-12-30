@@ -4,8 +4,8 @@ meta:
   engineVersion: 276.0.10
   forkId: ""
   forkVersion: ""
-  time: 12/30/2026 03:05:24
-  entityCount: 24979
+  time: 12/30/2026 04:31:35
+  entityCount: 24977
 maps:
 - 1
 grids:
@@ -71091,7 +71091,7 @@ entities:
   - uid: 10226
     components:
     - type: Transform
-      pos: -15.5,-50.5
+      pos: -16.5,-50.5
       parent: 2
 - proto: CrateSecurityTrackingMindshieldImplants
   entities:
@@ -77938,10 +77938,10 @@ entities:
       parent: 2
 - proto: DocumentPrinterBridge
   entities:
-  - uid: 6137
+  - uid: 8664
     components:
     - type: Transform
-      pos: -16.5,-50.5
+      pos: -20.5,-51.5
       parent: 2
 - proto: DocumentPrinterEngi
   entities:
@@ -77987,10 +77987,10 @@ entities:
       parent: 2
 - proto: DocumentPrinterScience
   entities:
-  - uid: 8664
+  - uid: 6137
     components:
     - type: Transform
-      pos: 19.5,-27.5
+      pos: 21.5,-27.5
       parent: 2
 - proto: DocumentPrinterSupply
   entities:
@@ -121554,11 +121554,6 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -21.5,-37.5
       parent: 2
-  - uid: 23696
-    components:
-    - type: Transform
-      pos: 21.5,-27.5
-      parent: 2
 - proto: PaperCNCSheet
   entities:
   - uid: 5996
@@ -143085,11 +143080,6 @@ entities:
     components:
     - type: Transform
       pos: 17.5,15.5
-      parent: 2
-  - uid: 23695
-    components:
-    - type: Transform
-      pos: 21.5,-27.5
       parent: 2
   - uid: 24074
     components:

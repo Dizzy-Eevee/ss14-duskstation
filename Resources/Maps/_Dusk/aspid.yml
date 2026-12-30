@@ -4,8 +4,8 @@ meta:
   engineVersion: 276.0.10
   forkId: ""
   forkVersion: ""
-  time: 12/30/2026 03:20:33
-  entityCount: 19167
+  time: 12/30/2026 04:33:37
+  entityCount: 19168
 maps:
 - 6526
 grids:
@@ -8741,6 +8741,26 @@ entities:
     - type: Transform
       pos: -15.528809,40.591038
       parent: 1
+- proto: ActionToggleInternals
+  entities:
+  - uid: 3983
+    mapInit: true
+    paused: true
+    components:
+    - type: Transform
+      parent: 10585
+    - type: Action
+      originalIconColor: '#FFFFFFFF'
+      container: 10585
+  - uid: 19164
+    mapInit: true
+    paused: true
+    components:
+    - type: Transform
+      parent: 10586
+    - type: Action
+      originalIconColor: '#FFFFFFFF'
+      container: 10586
 - proto: ActionToggleLight
   entities:
   - uid: 2358
@@ -11694,7 +11714,7 @@ entities:
       pos: 14.5,-35.5
       parent: 1
     - type: Door
-      secondsUntilStateChange: -1484.7845
+      secondsUntilStateChange: -1573.3337
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -48849,7 +48869,7 @@ entities:
   - uid: 4631
     components:
     - type: Transform
-      pos: 8.797867,-11.362499
+      pos: 8.605815,-15.195409
       parent: 1
   - uid: 8645
     components:
@@ -55859,10 +55879,10 @@ entities:
       parent: 1
 - proto: DocumentPrinterEngi
   entities:
-  - uid: 19164
+  - uid: 19168
     components:
     - type: Transform
-      pos: 6.5,-15.5
+      pos: 8.5,-11.5
       parent: 1
 - proto: DocumentPrinterHoP
   entities:
@@ -55974,15 +55994,31 @@ entities:
   - uid: 10585
     components:
     - type: Transform
-      pos: 8.388398,-15.339792
+      pos: 8.689148,-15.528974
       parent: 1
+    - type: GasTank
+      toggleActionEntity: 3983
+    - type: ActionsContainer
+    - type: ContainerContainer
+      containers:
+        actions: !type:Container
+          ents:
+          - 3983
 - proto: DoubleEmergencyOxygenTankFilled
   entities:
   - uid: 10586
     components:
     - type: Transform
-      pos: 8.591523,-15.449167
+      pos: 8.480815,-15.51855
       parent: 1
+    - type: GasTank
+      toggleActionEntity: 19164
+    - type: ActionsContainer
+    - type: ContainerContainer
+      containers:
+        actions: !type:Container
+          ents:
+          - 19164
 - proto: Dresser
   entities:
   - uid: 931
@@ -96870,17 +96906,17 @@ entities:
   - uid: 4205
     components:
     - type: Transform
-      pos: 8.3046055,-11.373151
+      pos: 8.189148,-15.101594
       parent: 1
   - uid: 4214
     components:
     - type: Transform
-      pos: 8.3671055,-11.326276
+      pos: 8.199565,-15.2058325
       parent: 1
   - uid: 4360
     components:
     - type: Transform
-      pos: 8.4921055,-11.326276
+      pos: 8.230815,-15.320496
       parent: 1
   - uid: 11037
     components:
@@ -108716,11 +108752,6 @@ entities:
     components:
     - type: Transform
       pos: 13.5,-29.5
-      parent: 1
-  - uid: 3983
-    components:
-    - type: Transform
-      pos: 8.5,-11.5
       parent: 1
   - uid: 3984
     components:
