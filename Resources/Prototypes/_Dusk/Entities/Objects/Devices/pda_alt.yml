@@ -304,7 +304,7 @@
 - type: entity
   parent: PsychologistPDA
   id: PsychologistPDASocialWorker
-  name: counselor PDA
+  name: social worker PDA
   components:
   - type: Pda
     id: PsychologistIDCardSocialWorker
