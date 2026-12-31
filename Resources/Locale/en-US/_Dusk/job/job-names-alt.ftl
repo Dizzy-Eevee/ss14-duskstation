@@ -115,6 +115,7 @@ job-name-alt-rancher = Rancher
 
 # Chef
 
+job-name-alt-baker = Baker
 job-name-alt-cook = Cook
 job-name-alt-mess-technician = Mess Technician
 
