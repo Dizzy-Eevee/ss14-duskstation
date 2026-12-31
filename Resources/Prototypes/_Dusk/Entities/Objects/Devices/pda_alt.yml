@@ -65,6 +65,7 @@
   parent: QuartermasterPDA
   id: QuartermasterPDASalvageTeamLeader
   name: salvage team leader PDA
+  description: Smells like ash and plasma.
   components:
   - type: Sprite
     layers:
@@ -117,6 +118,7 @@
   parent: CargoPDA
   id: CargoPDACourier
   name: courier PDA
+  description: PDA for the guys that deliver the mail.
   components:
   - type: Pda
     id: CargoIDCardCourier
@@ -125,6 +127,7 @@
   parent: CargoPDA
   id: CargoPDAMailCarrier
   name: mail carrier PDA
+  description: PDA for the guys that deliver the mail.
   components:
   - type: Pda
     id: CargoIDCardMailCarrier
@@ -133,6 +136,7 @@
   parent: CargoPDA
   id: CargoPDAPilot
   name: pilot PDA
+  description: PDA for the guys that deliver the pizzas.
   components:
   - type: Appearance
     appearanceDataInit:
@@ -150,6 +154,7 @@
   parent: SalvagePDA
   id: SalvagePDAMiner
   name: miner PDA
+  description: Smells like coal.
   components:
   - type: Sprite
     layers:
@@ -184,6 +189,7 @@
   parent: SalvagePDA
   id: SalvagePDAExcavator
   name: excavator PDA
+  description: Smells like coal.
   components:
   - type: Sprite
     layers:
@@ -218,6 +224,7 @@
   parent: SalvagePDA
   id: SalvagePDAShipbreaker
   name: shipbreaker PDA
+  description: Smells like molten steel.
   components:
   - type: Sprite
     layers:
@@ -252,6 +259,7 @@
   parent: SalvagePDA
   id: SalvagePDAReclaimer
   name: reclaimer PDA
+  description: Smells like molten steel.
   components:
   - type: Sprite
     layers:
@@ -286,6 +294,7 @@
   parent: SalvagePDA
   id: SalvagePDAMercenary
   name: mercenary PDA
+  description: Smells like gunpowder.
   components:
   - type: Sprite
     layers:
@@ -530,6 +539,7 @@
   parent: HoPPDA 
   id: HoPPDAHD
   name: hospitality director PDA # Maybe you'll be real some day...
+  description: Looks recently cleaned.
   components:
   - type: Sprite
     layers:
@@ -566,6 +576,7 @@
   parent: BartenderPDA 
   id: BartenderPDAMixologist
   name: mixologist PDA
+  description: Smells like too many drinks to count.
   components:
   - type: Pda
     id: BartenderIDCardMixologist
@@ -574,6 +585,7 @@
   parent: BartenderPDA 
   id: BartenderPDABarista
   name: barista PDA
+  description: Smells like coffee.
   components: # TODO: Sprite?
   - type: Pda
     id: BartenderIDCardBarista
@@ -592,6 +604,7 @@
   parent: BotanistPDA 
   id: BotanistPDAHydroponicsTech
   name: hydroponics technician PDA
+  description: Surprisingly clean.
   components:
   - type: Pda
     id: BotanistIDCardHydroponicsTech
@@ -608,6 +621,7 @@
   parent: BotanistPDA 
   id: BotanistPDAFlorist
   name: florist PDA
+  description: Smells like flowers.
   components:
   - type: Pda
     id: BotanistIDCardFlorist
@@ -616,6 +630,7 @@
   parent: BotanistPDA 
   id: BotanistPDAHerbalist
   name: herbalist PDA
+  description: Smells like leaves.
   components:
   - type: Pda
     id: BotanistIDCardHerbalist
@@ -624,6 +639,7 @@
   parent: BotanistPDA 
   id: BotanistPDAPhytogeneticist
   name: phytogeneticist PDA
+  description: Surprisingly clean.
   components:
   - type: Pda
     id: BotanistIDCardPhytogeneticist
@@ -632,6 +648,7 @@
   parent: BotanistPDA 
   id: BotanistPDARancher
   name: rancher PDA
+  description: Smells like... Well.
   components: # TODO: Sprite?
   - type: Pda
     id: BotanistIDCardRancher
@@ -1002,6 +1019,7 @@
   parent: PassengerPDA 
   id: PassengerPDAOffDutyCrew
   name: off-duty crew PDA
+  description: 99 and 44/100ths percent pure plastic.
   components:
   - type: Appearance
     appearanceDataInit:
@@ -1017,6 +1035,7 @@
   parent: PassengerPDA 
   id: PassengerPDATourist
   name: tourist PDA
+  description: 99 and 44/100ths percent pure plastic.
   components:
   - type: Appearance
     appearanceDataInit:
