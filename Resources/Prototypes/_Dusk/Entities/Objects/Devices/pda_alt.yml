@@ -65,7 +65,33 @@
   parent: QuartermasterPDA
   id: QuartermasterPDASalvageTeamLeader
   name: salvage team leader PDA
-  components: # TODO: Sprite?
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-stl
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-stl
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-stl
+  - type: PdaBorderColor
+    borderColor: "#e39751"
+    accentVColor: "#8900c9"
   - type: Pda
     id: QuartermasterIDCardSalvageTeamLeader
 
@@ -91,7 +117,7 @@
   parent: CargoPDA
   id: CargoPDACourier
   name: courier PDA
-  components: # TODO: Sprite. this should be blueish, like DV courier
+  components:
   - type: Pda
     id: CargoIDCardCourier
 
@@ -99,7 +125,7 @@
   parent: CargoPDA
   id: CargoPDAMailCarrier
   name: mail carrier PDA
-  components: # TODO: Sprite, see above
+  components:
   - type: Pda
     id: CargoIDCardMailCarrier
 
@@ -107,7 +133,14 @@
   parent: CargoPDA
   id: CargoPDAPilot
   name: pilot PDA
-  components: # TODO: Sprite
+  components:
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-clear
+  - type: PdaBorderColor
+    borderColor: "#288e4d"
   - type: Pda
     id: CargoIDCardPilot
 
@@ -117,7 +150,33 @@
   parent: SalvagePDA
   id: SalvagePDAMiner
   name: miner PDA
-  components: # TODO: Sprite. more purple?
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-miner
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-miner
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-miner
+  - type: PdaBorderColor
+    borderColor: "#8900c9"
+    accentVColor: "#af9366"
   - type: Pda
     id: SalvageIDCardMiner
 
@@ -125,7 +184,33 @@
   parent: SalvagePDA
   id: SalvagePDAExcavator
   name: excavator PDA
-  components: # TODO: Sprite. same as miner
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-miner
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-miner
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-miner
+  - type: PdaBorderColor
+    borderColor: "#8900c9"
+    accentVColor: "#af9366"
   - type: Pda
     id: SalvageIDCardExcavator
 
@@ -133,7 +218,33 @@
   parent: SalvagePDA
   id: SalvagePDAShipbreaker
   name: shipbreaker PDA
-  components: # TODO: Sprite. slate? more sci-fi spacer vibes
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-shipbreaker
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-shipbreaker
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-shipbreaker
+  - type: PdaBorderColor
+    borderColor: "#405769"
+    accentVColor: "#8900c9"
   - type: Pda
     id: SalvageIDCardShipbreaker
 
@@ -141,7 +252,33 @@
   parent: SalvagePDA
   id: SalvagePDAReclaimer
   name: reclaimer PDA
-  components: # TODO: Sprite. same as shipbreaker
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-shipbreaker
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-shipbreaker
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-shipbreaker
+  - type: PdaBorderColor
+    borderColor: "#405769"
+    accentVColor: "#8900c9"
   - type: Pda
     id: SalvageIDCardReclaimer
 
@@ -149,7 +286,33 @@
   parent: SalvagePDA
   id: SalvagePDAMercenary
   name: mercenary PDA
-  components: # TODO: Sprite. wholly unique sprite, representing an out-of-sector mercenary with a nonstandard pda. dogtags for id card, too.
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-mercenary
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-mercenary
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-mercenary
+  - type: PdaBorderColor
+    borderColor: "#5A6230"
+    accentVColor: "#5A6230"
   - type: Pda
     id: SalvageIDCardMercenary
 
@@ -211,7 +374,7 @@
   parent: CMOPDA
   id: CMOPDADoC
   name: director of care PDA
-  components: # TODO: Sprite, port from frontier
+  components:
   - type: Pda
     id: CMOIDCardDoC
 
@@ -349,7 +512,15 @@
   parent: SciencePDA 
   id: SciencePDARoboticist
   name: roboticist PDA
-  components: # TODO: Sprite
+  components:
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-roboticist
+  - type: PdaBorderColor
+    borderColor: "#484848"
+    accentVColor: "#D33725"
   - type: Pda
     id: ResearchIDCardRoboticist
 
@@ -359,7 +530,33 @@
   parent: HoPPDA 
   id: HoPPDAHD
   name: hospitality director PDA # Maybe you'll be real some day...
-  components: # TODO: Sprite, port from imp
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Impstation/Objects/Devices/pda.rsi
+      state: pda-hd
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Impstation/Objects/Devices/pda.rsi
+    state: pda-hd
+  - type: Appearance
+    appearanceDataInit:
+    enum.PdaVisuals.PdaType:
+      !type:String
+      pda-hd
+  - type: PdaBorderColor
+    borderColor: "#77b861"
+    accentHColor: "#447987"
   - type: Pda
     id: HoPIDCardHD
 
@@ -461,7 +658,33 @@
   parent: ChefPDA 
   id: ChefPDAMessTech
   name: mess technician PDA
-  components: # TODO: Sprite, should be more military colors
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-messtech
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-messtech
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-messtech
+  - type: PdaBorderColor
+    borderColor: "#5A6230"
+    accentHColor: "#FFFFFF"
   - type: Pda
     id: ChefIDCardMessTech
 
@@ -519,7 +742,33 @@
   parent: JanitorPDA 
   id: JanitorPDAMaid
   name: maid PDA
-  components: # TODO: Sprite, black and white
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-maid
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-maid
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-maid
+  - type: PdaBorderColor
+    borderColor: "#252525"
+    accentVColor: "#FFFFFF"
   - type: Pda
     id: JanitorIDCardMaid
 
@@ -527,7 +776,33 @@
   parent: JanitorPDA 
   id: JanitorPDAButler
   name: butler PDA
-  components: # TODO: Sprite, same as maid
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-maid
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-maid
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-maid
+  - type: PdaBorderColor
+    borderColor: "#252525"
+    accentVColor: "#FFFFFF"
   - type: Pda
     id: JanitorIDCardButler
 
@@ -705,7 +980,14 @@
   parent: PassengerPDA 
   id: PassengerPDAOffDutyCrew
   name: off-duty crew PDA
-  components: # TODO: Sprite?
+  components:
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-clear
+  - type: PdaBorderColor
+    borderColor: "#288e4d"
   - type: Pda
     id: PassengerIDCardOffDutyCrew
 
@@ -713,7 +995,14 @@
   parent: PassengerPDA 
   id: PassengerPDATourist
   name: tourist PDA
-  components: # TODO: Wholly unique sprite for tourists, non-standard PDA/ID card model
+  components:
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-clear
+  - type: PdaBorderColor
+    borderColor: "#288e4d"
   - type: Pda
     id: PassengerIDCardTourist
 

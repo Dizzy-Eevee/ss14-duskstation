@@ -1,5 +1,4 @@
 ## ID cards for existing jobs that give alternate titles
-## TODO: Some of these should maybe change sprite? 
 
 # Captain
 
@@ -207,7 +206,7 @@
   parent: SalvageIDCard
   id: SalvageIDCardMercenary
   name: mercenary ID card
-  components: # TODO: Dogtag sprite
+  components:
   - type: IdCard
     jobTitle: job-name-alt-mercenary
 
