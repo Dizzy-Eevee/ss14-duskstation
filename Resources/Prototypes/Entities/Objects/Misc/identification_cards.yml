@@ -32,6 +32,7 @@
   parent: IDCardStandard
   id: PassengerIDCard
   name: passenger ID card
+  suffix: Passenger # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -48,6 +49,7 @@
   parent: [IDCardStandard, BaseGrandTheftContraband]
   id: CaptainIDCard
   name: captain ID card
+  suffix: Captain # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -76,6 +78,7 @@
   parent: IDCardStandard
   id: HoPIDCard
   name: head of personnel ID card
+  suffix: Head of Personnel # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -96,6 +99,7 @@
   parent: IDCardStandard
   id: CEIDCard
   name: chief engineer ID card
+  suffix: Chief Engineer # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -116,6 +120,7 @@
   parent: IDCardStandard
   id: CMOIDCard
   name: chief medical officer ID card
+  suuffix: Chief Medical Officer # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -136,6 +141,7 @@
   parent: IDCardStandard
   id: RDIDCard
   name: research director ID card
+  suffix: Research Director # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -156,6 +162,7 @@
   parent: IDCardStandard
   id: HoSIDCard
   name: head of security ID card
+  suffix: Head of Security # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -176,6 +183,7 @@
   parent: IDCardStandard
   id: QuartermasterIDCard
   name: quartermaster ID card
+  suffix: Quartermaster # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -216,6 +224,7 @@
   parent: IDCardStandard
   id: EngineeringIDCard
   name: engineer ID card
+  suffix: Station Engineer # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -234,6 +243,7 @@
   parent: IDCardStandard
   id: AtmosIDCard
   name: atmospheric technician ID card
+  suffix: Atmospheric Technician # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -288,6 +298,7 @@
   parent: IDCardStandard
   id: MedicalIDCard
   name: medical ID card
+  suffix: Medical Doctor # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -306,6 +317,7 @@
   parent: IDCardStandard
   id: ParamedicIDCard
   name: paramedic ID card
+  suffix: Paramedic # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -324,6 +336,7 @@
   parent: IDCardStandard
   id: ChemistIDCard
   name: chemist ID card
+  suffix: Chemist # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -342,6 +355,7 @@
   parent: IDCardStandard
   id: PsychologistIDCard
   name: psychologist ID card
+  suffix: Psychologist # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -396,6 +410,7 @@
   parent: IDCardStandard
   id: ResearchIDCard
   name: research ID card
+  suffix: Scientist # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -450,6 +465,7 @@
   parent: IDCardStandard
   id: SecurityIDCard
   name: security ID card
+  suffix: Security Guard # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -468,6 +484,7 @@
   parent: IDCardStandard
   id: WardenIDCard
   name: warden ID card
+  suffix: Warden # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -486,6 +503,7 @@
   parent: IDCardStandard
   id: DetectiveIDCard
   name: detective ID card
+  suffix: Detective # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -542,6 +560,7 @@
   parent: IDCardStandard
   id: ServiceWorkerIDCard
   name: service worker ID card
+  suffix: Service Worker # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -560,6 +579,7 @@
   parent: IDCardStandard
   id: ClownIDCard
   name: clown ID card
+  suffix: Clown # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -575,6 +595,7 @@
   parent: IDCardStandard
   id: MimeIDCard
   name: mime ID card
+  suffix: Mime # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -593,6 +614,7 @@
   parent: IDCardStandard
   id: MusicianIDCard
   name: musician ID card
+  suffix: Musician # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -611,6 +633,7 @@
   parent: IDCardStandard
   id: ChaplainIDCard
   name: chaplain ID card
+  suffix: Chaplain # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -629,6 +652,7 @@
   parent: IDCardStandard
   id: JanitorIDCard
   name: janitor ID card
+  suffix: Janitor # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -647,6 +671,7 @@
   parent: IDCardStandard
   id: BartenderIDCard
   name: bartender ID card
+  suffix: Bartender # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -687,6 +712,7 @@
   parent: IDCardStandard
   id: ChefIDCard
   name: chef ID card
+  suffix: Chef # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -705,6 +731,7 @@
   parent: IDCardStandard
   id: BotanistIDCard
   name: botanist ID card
+  suffix: Botanist # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -723,6 +750,7 @@
   parent: IDCardStandard
   id: LibrarianIDCard
   name: librarian ID card
+  suffix: Librarian # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -741,6 +769,7 @@
   parent: IDCardStandard
   id: LawyerIDCard
   name: lawyer ID card
+  suffix: Lawyer # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -759,6 +788,7 @@
   parent: IDCardStandard
   id: ReporterIDCard
   name: reporter ID card
+  suffix: Reporter # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -777,6 +807,7 @@
   parent: IDCardStandard
   id: BoxerIDCard
   name: boxer ID card
+  suffix: Boxer # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -797,6 +828,7 @@
   parent: IDCardStandard
   id: ZookeeperIDCard
   name: zookeeper ID card
+  suffix: Zookeeper # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -819,6 +851,7 @@
   parent: IDCardStandard
   id: CargoIDCard
   name: cargo ID card
+  suffix: Cargo Technician # Dusk Change
   components:
   - type: Sprite
     layers:
@@ -837,6 +870,7 @@
   parent: IDCardStandard
   id: SalvageIDCard
   name: salvage ID card
+  suffix: Salvage Specialist # Dusk Change
   components:
   - type: Sprite
     layers:
