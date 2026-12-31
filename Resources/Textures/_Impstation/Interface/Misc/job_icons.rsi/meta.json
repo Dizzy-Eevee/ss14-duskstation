@@ -1,7 +1,7 @@
 {
     "version": 1,
     "license": "CC-BY-SA-3.0",
-    "copyright": "Courier icon by honeyed-lemons (github). SeniorCargo by DinnerCalzone(github). Assistant by eviltori (uncredited on imp, dusk add)",
+    "copyright": "Courier icon by honeyed-lemons (github). Assistant by eviltori (uncredited on imp, dusk add)",
     "size": {
         "x": 8,
         "y": 8
@@ -12,9 +12,6 @@
         },
         {
             "name": "Courier"
-        },
-        {
-            "name": "SeniorCargo"
         }
     ]
 }

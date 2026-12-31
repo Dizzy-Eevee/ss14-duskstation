@@ -8,7 +8,7 @@
   - type: Sprite
     sprite: _Harmony/Objects/Devices/pda.rsi
   - type: Pda
-    id: SalvageIDCard
+    id: SalvageIDCardSenior # Dusk Change: SalvageIDCard -> SalvageIDCardSenior
   - type: Appearance
     appearanceDataInit:
      enum.PdaVisuals.PdaType:

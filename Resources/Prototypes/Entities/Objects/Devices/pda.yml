@@ -1412,7 +1412,7 @@
   description: Seems to have been taken apart and put back together several times.
   components:
   - type: Pda
-    id: SeniorEngineerIDCard
+    id: EngineeringIDCardSenior # Dusk Change: SeniorEngineerIDCard -> EngineeringIDCardSenior
   - type: Appearance
     appearanceDataInit:
      enum.PdaVisuals.PdaType:
@@ -1431,7 +1431,7 @@
   description: Looks like it's been through years of chemical burns and explosions.
   components:
   - type: Pda
-    id: SeniorResearcherIDCard
+    id: ResearchIDCardSenior # Dusk Change: SeniorResearcherIDCard -> ResearchIDCardSenior
   - type: Appearance
     appearanceDataInit:
      enum.PdaVisuals.PdaType:
@@ -1451,7 +1451,7 @@
   description: Smells faintly like iron and chemicals.
   components:
   - type: Pda
-    id: SeniorPhysicianIDCard
+    id: MedicalIDCardSenior # Dusk Change: SeniorPhysicianIDCard -> MedicalIDCardSenior
   - type: Appearance
     appearanceDataInit:
      enum.PdaVisuals.PdaType:
@@ -1471,7 +1471,7 @@
   description: Beaten, battered and broken, but just barely useable.
   components:
   - type: Pda
-    id: SeniorOfficerIDCard
+    id: SecurityIDCardSenior # Dusk Change: SeniorOfficerIDCard -> SecurityIDCardSenior
   - type: Appearance
     appearanceDataInit:
      enum.PdaVisuals.PdaType:
@@ -1490,7 +1490,7 @@
   description: Smells like postage stamps and shuttle fuel.
   components:
   - type: Pda
-    id: CargoIDCard
+    id: CargoIDCardSenior # Dusk Change: CargoIDCard -> CargoIDCardSenior
   - type: Appearance
     appearanceDataInit:
      enum.PdaVisuals.PdaType:

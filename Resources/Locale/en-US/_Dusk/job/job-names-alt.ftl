@@ -18,6 +18,7 @@ job-name-alt-inspector = Inspector
 
 # Security Guard
 
+job-name-alt-senior-guard = Senior Guard
 job-name-alt-peacekeeper = Peacekeeper
 
 # Quartermaster
@@ -32,6 +33,7 @@ job-name-alt-inventory-associate = Inventory Associate
 job-name-alt-courier = Courier
 job-name-alt-mail-carrier = Mail Carrier
 job-name-alt-pilot = Pilot
+job-name-alt-senior-courier = Senior Courier
 
 # Salvage Specialist
 
@@ -40,6 +42,7 @@ job-name-alt-excavator = Excavator
 job-name-alt-shipbreaker = Shipbreaker
 job-name-alt-reclaimer = Reclaimer
 job-name-alt-mercenary = Mercenary
+job-name-alt-senior-salvager = Senior Salvager
 
 # Chief Engineer
 
@@ -51,6 +54,7 @@ job-name-alt-chief-architect = Chief Architect
 job-name-alt-electrician = Electrician
 job-name-alt-mechanic = Mechanic
 job-name-alt-architect = Architect
+job-name-alt-senior-engineer = Senior Engineer
 job-name-alt-life-support-technician = Life Support Technician
 
 # Chief Medical Officer
@@ -69,6 +73,7 @@ job-name-alt-nurse = Nurse
 job-name-alt-clinician = Clinician
 job-name-alt-first-responder = First Responder
 job-name-alt-first-emergency-medical-technician = Emergency Medical Technician
+job-name-alt-senior-physician = Senior Physician
 
 # Psychologist
 
@@ -87,6 +92,7 @@ job-name-alt-researcher = Researcher
 job-name-alt-xenoarcheologist = Xenoarcheologist
 job-name-alt-lab-technician = Lab Technician
 job-name-alt-roboticist = Roboticist
+job-name-alt-senior-researcher = Senior Researcher
 
 # Head of Personnel
 

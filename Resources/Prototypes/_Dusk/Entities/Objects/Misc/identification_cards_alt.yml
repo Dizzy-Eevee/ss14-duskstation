@@ -45,6 +45,15 @@
 
 - type: entity
   parent: SecurityIDCard
+  id: SecurityIDCardSenior
+  name: senior guard ID card
+  suffix: Dusk, Security Guard
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-senior-guard
+
+- type: entity
+  parent: SecurityIDCard
   id: SecurityIDCardPeacekeeper
   name: peacekeeper ID card
   components:
@@ -81,6 +90,14 @@
     jobIcon: JobIconSalvageTeamLeader
 
 # Cargo Technician
+
+- type: entity
+  parent: CargoIDCard
+  id: CargoIDCardSenior
+  name: senior courier ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-senior-courier
 
 - type: entity
   parent: CargoIDCard
@@ -148,6 +165,14 @@
 
 - type: entity
   parent: SalvageIDCard
+  id: SalvageIDCardSenior
+  name: senior salvager ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-senior-salvager
+
+- type: entity
+  parent: SalvageIDCard
   id: SalvageIDCardMiner
   name: miner ID card
   components:
@@ -205,6 +230,15 @@
     jobTitle: job-name-alt-chief-architect
 
 # Station Engineer
+
+- type: entity
+  parent: EngineeringIDCard
+  id: EngineeringIDCardSenior
+  name: senior engineer ID card
+  suffix: Dusk, Station Engineer
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-senior-engineer
 
 - type: entity
   parent: EngineeringIDCard
@@ -275,6 +309,15 @@
     jobTitle: job-name-alt-apothacery
 
 # Medical Doctor
+
+- type: entity
+  parent: MedicalIDCard
+  id: MedicalIDCardSenior
+  name: senior physycian ID card
+  suffix: Dusk, Medical Doctor
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-senior-physician
 
 - type: entity
   parent: MedicalIDCard
@@ -353,6 +396,15 @@
     jobTitle: job-name-alt-professor
 
 # Scientist
+
+- type: entity
+  parent: ResearchIDCard
+  id: ResearchIDCardSenior
+  name: senior researcher ID card
+  suffix: Dusk, Scientist
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-senior-researcher
 
 - type: entity
   parent: ResearchIDCard

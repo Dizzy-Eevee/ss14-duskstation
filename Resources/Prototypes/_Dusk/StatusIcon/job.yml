@@ -37,15 +37,7 @@
     sprite: /Textures/_Impstation/Interface/Misc/job_icons.rsi
     state: Assistant
   jobName: job-name-alt-assistant
-  
-- type: jobIcon
-  parent: JobIcon
-  id: JobIconSeniorCargo
-  icon:
-    sprite: /Textures/_Impstation/Interface/Misc/job_icons.rsi
-    state: SeniorCargo
-  jobName: job-name-alt-senior-cargo
-  
+
 - type: jobIcon
   parent: JobIcon
   id: JobIconOffDuty
