@@ -120,7 +120,7 @@
   parent: IDCardStandard
   id: CMOIDCard
   name: chief medical officer ID card
-  suuffix: Chief Medical Officer # Dusk Change
+  suffix: Chief Medical Officer # Dusk Change
   components:
   - type: Sprite
     layers:

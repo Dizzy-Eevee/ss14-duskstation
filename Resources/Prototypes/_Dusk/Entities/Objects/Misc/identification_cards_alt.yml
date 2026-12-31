@@ -822,7 +822,7 @@
       state: OffDuty
   - type: IdCard
     jobTitle: job-name-alt-off-duty-crew
-    jobicon: JobIconOffDuty
+    jobIcon: JobIconOffDuty
 
 - type: entity
   parent: PassengerIDCard

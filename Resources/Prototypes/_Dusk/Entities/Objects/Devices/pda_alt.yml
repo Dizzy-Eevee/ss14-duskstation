@@ -561,9 +561,9 @@
     state: pda-hd
   - type: Appearance
     appearanceDataInit:
-    enum.PdaVisuals.PdaType:
-      !type:String
-      pda-hd
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-hd
   - type: PdaBorderColor
     borderColor: "#77b861"
     accentHColor: "#447987"
