@@ -699,6 +699,11 @@
     id: ClownIDCardJester
     penSlot:
       startingItem: CrayonGreen
+      ejectSound: /Audio/Items/bikehorn.ogg
+      priority: -1
+      whitelist:
+        tags:
+        - Write
 
 - type: entity
   parent: ClownPDA 
@@ -709,6 +714,11 @@
     id: ClownIDCardFool
     penSlot:
       startingItem: CrayonRed
+      ejectSound: /Audio/Items/bikehorn.ogg
+      priority: -1
+      whitelist:
+        tags:
+        - Write
 
 - type: entity
   parent: ClownPDA 
@@ -719,6 +729,11 @@
     id: ClownIDCardHarlequin
     penSlot:
       startingItem: CrayonBlack
+      ejectSound: /Audio/Items/bikehorn.ogg
+      priority: -1
+      whitelist:
+        tags:
+        - Write
 
 - type: entity
   parent: ClownPDA 
@@ -727,6 +742,13 @@
   components:
   - type: Pda
     id: ClownIDCardEntertainer
+    penSlot:
+      startingItem: CrayonBlue
+      ejectSound: /Audio/Items/bikehorn.ogg
+      priority: -1
+      whitelist:
+        tags:
+        - Write
 
 # Janitor
 
