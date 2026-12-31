@@ -72,7 +72,7 @@
 - type: entity
   parent: QuartermasterIDCard
   id: QuartermasterIDCardSalvageTeamLeader
-  name: logistics officer ID card
+  name: salvage team leader ID card
   components:
   - type: Sprite
     layers:
