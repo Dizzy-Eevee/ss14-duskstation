@@ -9,6 +9,7 @@ using Content.Shared.GameTicking.Components;
 using Robust.Shared.Timing;
 using Robust.Shared.Utility;
 using Robust.Shared.Random;
+using Content.Shared.Explosion.EntitySystems; // Dusk Change
 
 namespace Content.Server._Funkystation.StationEvents.Events;
 
@@ -20,6 +21,7 @@ public sealed partial class UtilityLineRuptureRule : StationEventSystem<UtilityL
     [Dependency] private IGameTiming _timing = null!;
     [Dependency] private PuddleSystem _puddle = null!;
     [Dependency] private IRobustRandom _random = null!;
+    [Dependency] private SharedExplosionSystem _explosion = null!; // Dusk Change: Boom :>
 
     protected override void Started(EntityUid uid, UtilityLineRuptureRuleComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
     {
@@ -65,6 +67,7 @@ public sealed partial class UtilityLineRuptureRule : StationEventSystem<UtilityL
 
         if (_puddle.TrySpillAt(coords, solution, out var puddleUid))
         {
+            _explosion.QueueExplosion(puddleUid, "Default", 10, 1, 1, canCreateVacuum: false); // Dusk Change: Boom :>
             // Ignite yum yum yum
             var fireEv = new TileFireEvent(1000f, 100f);
             RaiseLocalEvent(puddleUid, ref fireEv);
