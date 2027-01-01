@@ -48408,7 +48408,7 @@ entities:
       parent: 2
 - proto: DocumentPrinterBridge
   entities:
-  - uid: 1652
+  - uid: 1607
     components:
     - type: Transform
       pos: -4.5,-40.5
