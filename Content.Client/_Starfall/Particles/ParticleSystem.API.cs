@@ -128,7 +128,7 @@ public sealed partial class ParticleSystem
     }
 
     /// <summary>Spawns a particle effect at a given map coordinate.</summary>
-    public ActiveEmitter? SpawnEffect(ProtoId<ParticleEffectPrototype> effectId, MapCoordinates coords, EntityUid? attachedEntity = null, Color? colorOverride = null, ParticleRuntimeOverrides? overrides = null, Vector2? initialVelocity = null)
+    public ActiveEmitter? SpawnEffect(ProtoId<ParticleEffectPrototype> effectId, MapCoordinates coords, EntityUid? attachedEntity = null, Color? colorOverride = null, ParticleRuntimeOverrides? overrides = null, Vector2? initialVelocity = null, float intensity = 1f)
     {
         return SpawnEffect(effectId,
             coords,
@@ -136,10 +136,11 @@ public sealed partial class ParticleSystem
             attachedEntity: attachedEntity,
             colorOverride: colorOverride,
             overrides: overrides,
-            initialVelocity: initialVelocity);
+            initialVelocity: initialVelocity,
+            intensity: intensity);
     }
 
-    private ActiveEmitter? SpawnEffect(ProtoId<ParticleEffectPrototype> effectId, MapCoordinates coords, int depth, EntityUid? attachedEntity = null, Color? colorOverride = null, ParticleRuntimeOverrides? overrides = null, Vector2? initialVelocity = null)
+    private ActiveEmitter? SpawnEffect(ProtoId<ParticleEffectPrototype> effectId, MapCoordinates coords, int depth, EntityUid? attachedEntity = null, Color? colorOverride = null, ParticleRuntimeOverrides? overrides = null, Vector2? initialVelocity = null, float intensity = 1f)
     {
         if (coords.MapId == MapId.Nullspace || !_mapSystem.MapExists(coords.MapId))
             return null;
@@ -150,7 +151,7 @@ public sealed partial class ParticleSystem
             return null;
         }
 
-        if (!_protoManager.TryIndex(effectId, out var proto))
+        if (!ProtoMan.TryIndex(effectId, out var proto))
             return null;
 
         if (!ValidatePrototypeForSpawn(proto))
@@ -176,6 +177,7 @@ public sealed partial class ParticleSystem
         var emitter = CreateEmitter(proto, coords, attachedEntity);
         emitter.ColorOverride = colorOverride;
         emitter.SubEmitterDepth = depth;
+        emitter.Intensity = Math.Max(intensity, 0f);
 
         if (overrides != null)
             ApplyOverrides(emitter, overrides);
@@ -193,7 +195,10 @@ public sealed partial class ParticleSystem
         _emittersByHandle.Add(emitter.Handle, emitter);
 
         if (proto.Burst)
+        {
             BurstEmit(emitter);
+            emitter.Exhausted = true;
+        }
 
         return emitter;
     }

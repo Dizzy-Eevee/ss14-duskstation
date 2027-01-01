@@ -341,6 +341,7 @@
       - Shock
   - type: MindExaminable
     prefix: ipc-
+  - type: SetExamine # Dusk - Umbra Change, all species can set additional examine text.
 
 - type: entity
   parent: OrganBase

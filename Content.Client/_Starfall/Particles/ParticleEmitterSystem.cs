@@ -40,15 +40,13 @@ public sealed class ParticleEmitterSystem : EntitySystem
         if (coords.MapId == MapId.Nullspace)
             return;
 
-        var emitter = _particles.SpawnEffect(ent.Comp.Effect, coords, ent.Owner, ent.Comp.ColorOverride);
+        var overrides = ent.Comp.SpawnOffset != default
+            ? new ParticleRuntimeOverrides { SpawnOffset = ent.Comp.SpawnOffset }
+            : null;
+        var emitter = _particles.SpawnEffect(ent.Comp.Effect, coords, ent.Owner, ent.Comp.ColorOverride,
+            overrides: overrides, intensity: ent.Comp.Intensity);
         if (emitter == null)
             return;
-
-        if (ent.Comp.Intensity != 1f) // ᓚᘏᗢ <(loss of precision is fineeeeeee
-            emitter.Intensity = ent.Comp.Intensity;
-
-        if (ent.Comp.SpawnOffset != default)
-            emitter.SpawnOffset = ent.Comp.SpawnOffset;
 
         _activeEmitters[ent.Owner] = emitter;
     }

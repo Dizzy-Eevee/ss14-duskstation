@@ -9,9 +9,9 @@ namespace Content.Client._Starfall.Particles;
 /// <summary>Draws all live particles for every active emitter each frame.</summary>
 public sealed class ParticleOverlay : Overlay
 {
-    [Dependency] private readonly IEyeManager _eye = default!;
-    [Dependency] private readonly IEntityManager _entityManager = default!;
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IEyeManager _eye = null!;
+    [Dependency] private IEntityManager _entityManager = null!;
+    [Dependency] private IPrototypeManager ProtoMan = null!;
     private readonly SharedTransformSystem _transform;
 
     private readonly ParticleSystem _system;
@@ -100,7 +100,7 @@ public sealed class ParticleOverlay : Overlay
                 {
                     if (!_shaderCache.TryGetValue(wantedShader, out var cached))
                     {
-                        cached = _proto.TryIndex<ShaderPrototype>(wantedShader, out var shaderProto)
+                        cached = ProtoMan.TryIndex<ShaderPrototype>(wantedShader, out var shaderProto)
                             ? shaderProto.Instance()
                             : null;
                         _shaderCache[wantedShader] = cached;

@@ -15,3 +15,36 @@
   category: DocCatMedical
   paperPrototype: Paper
   contentFileName: test.txt
+
+# Memos
+- type: document
+  id: DocMemoDoctor
+  name: doc-memo-doctor-name
+  description: doc-memo-doctor-desc
+  category: DocCatMedical
+  paperPrototype: Paper
+  contentFileName: Memo_Doctor.txt
+
+- type: document
+  id: DocMemoChemist
+  name: doc-memo-chemist-name
+  description: doc-memo-chemist-desc
+  category: DocCatMedical
+  paperPrototype: Paper
+  contentFileName: Memo_Chemist.txt
+
+- type: document
+  id: DocMemoMedIntern
+  name: doc-memo-med-intern-name
+  description: doc-memo-med-intern-desc
+  category: DocCatMedical
+  paperPrototype: Paper
+  contentFileName: Memo_MedIntern.txt
+
+- type: document
+  id: DocMemoPsychologist
+  name: doc-memo-psychologist-name
+  description: doc-memo-psychologist-desc
+  category: DocCatMedical
+  paperPrototype: Paper
+  contentFileName: Memo_Psychologist.txt

@@ -1,0 +1,12 @@
+# MEMO - Chief Medical Officer
+[color=#1b67a5]═══════════════════════════════════════
+ [color=#0000]░░[/color][color=#1b67a5]██[/color][color=#0000]░░[/color]   [head=2]NANOTRASEN[/head]
+ [color=#1b67a5]██████[/color]   [color=#3cafd6][head=3]Chief Medical Officer's Memo[/head][/color]
+ [color=#0000]░░[/color][color=#1b67a5]██[/color][color=#0000]░░[/color]   [head=3]From:[/head] [signature].
+───────────────────────────────────────
+ [color=#3cafd6][italic]"Remember to turn your sensors on!"[/italic][/color]
+═══════════════════════════════════════[/color]
+
+    [form]
+
+    [form]

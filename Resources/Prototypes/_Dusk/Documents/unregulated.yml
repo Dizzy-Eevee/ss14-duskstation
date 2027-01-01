@@ -5,3 +5,28 @@
   category: DocCatUnregulated
   paperPrototype: Paper
   contentFileName: test.txt
+
+- type: document
+  id: DocLizardScare
+  name: doc-lizard-scare-name
+  description: doc-lizard-scare-desc
+  category: DocCatUnregulated
+  paperPrototype: Paper
+  contentFileName: Lizard_Jumpscare.txt
+
+# Memos
+- type: document
+  id: DocMemoError
+  name: doc-memo-error-name
+  description: doc-memo-error-desc
+  category: DocCatUnregulated
+  paperPrototype: Paper
+  contentFileName: Memo_Error.txt
+
+- type: document
+  id: DocMemoBorg
+  name: doc-memo-borg-name
+  description: doc-memo-borg-desc
+  category: DocCatUnregulated
+  paperPrototype: Paper
+  contentFileName: Memo_Borg.txt

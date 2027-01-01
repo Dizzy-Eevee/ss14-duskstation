@@ -1,5 +1,7 @@
 # Dusk Comment: DocumentPrinterPublic, DocumentPrinterBridge, and DocumentPrinterCC are migrated from _Funkystation, because we will give them different documents.
 
+# Documents will show up in the order listed. They do not sort by alphabetical.
+
 # CentComm, should have All documents.
 - type: entity
   parent: BaseDocumentPrinter
@@ -9,23 +11,69 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocCCTest
-    - DocCommandTest
-    - DocHoPTest
-    - DocSecTest
-    - DocWardenTest
-    - DocEngiTest
-    - DocMedicalTest
-    - DocSupplyTest
-    - DocScienceTest
-    - DocGeneralTest
-    - DocUnregulatedTest
-    - DocSyndicateTest
-    - DocPsychTest
-    - DocLawyerTest
-    - DocSyndicateRecruitment
-    - DocClownAAForm
-    - DocXOMurder
+    # Security
+    - DocDepartmentalEquipment
+    - DocWardenArrest
+    - DocWardenSentenceReport
+    - DocWardenParole
+    - DocSecCommunityService
+    - DocSecPermit
+    - DocSecPersonnelSearch
+    - DocSecDepartmentSearch
+    # Memos
+    - DocMemoCentCommAdmiral
+    - DocMemoCentCommIntern
+    - DocMemoERTLeadership
+    - DocMemoERTSecurity
+    - DocMemoERTMedical
+    - DocMemoERTEngineering
+    - DocMemoERTChaplain
+    - DocMemoERTJanitorial
+    - DocMemoERTRose
+    - DocMemoERTDeathSquad
+    - DocMemoCaptain
+    - DocMemoCO
+    - DocMemoXO
+    - DocMemoHoS
+    - DocMemoWarden
+    - DocMemoDetective
+    - DocMemoGuard
+    - DocMemoCadet
+    - DocMemoCE
+    - DocMemoEngineer
+    - DocMemoTechAssistant
+    - DocMemoCMO
+    - DocMemoDoctor
+    - DocMemoChemist
+    - DocMemoMedIntern
+    - DocMemoPsychologist
+    - DocMemoQM
+    - DocMemoCargoTech
+    - DocMemoSalvager
+    - DocMemoSupplyAssistant
+    - DocMemoRD
+    - DocMemoScientist
+    - DocMemoResearchAssistant
+    - DocMemoHoP
+    - DocMemoBartender
+    - DocMemoChef
+    - DocMemoBotanist
+    - DocMemoServiceWorker
+    - DocMemoJanitor
+    - DocMemoMusician
+    - DocMemoClown
+    - DocMemoMime
+    - DocMemoLawyer
+    - DocMemoLibrarian
+    - DocMemoChaplain
+    - DocMemoReporter
+    - DocMemoPassenger
+    # Unregulated
+    - DocMemoError
+    - DocLizardScare
+    - DocMemoBorg
+    # E-Mag
+    - FunkyDocMemoSyndicate
 
 # Command, mapped in Bridge
 - type: entity
@@ -37,11 +85,22 @@
     board: DocumentPrinterBridgeCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocCommandTest
+    # Memos
+    - DocMemoCaptain
+    - DocMemoCO
+    - DocMemoXO
+    - DocMemoHoS
+    - DocMemoCE
+    - DocMemoCMO
+    - DocMemoQM
+    - DocMemoRD
+    - DocMemoHoP
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
-    - DocUnregulatedTest
+    - DocMemoError
+    - DocLizardScare
+    - DocMemoBorg
 
 # HoP
 - type: entity
@@ -53,11 +112,11 @@
     board: DocumentPrinterHoPCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocHoPTest
+    - DocMemoHoP
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Supply
 - type: entity
@@ -69,11 +128,16 @@
     board: DocumentPrinterSupplyCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocSupplyTest
+    - DocDepartmentalEquipment
+    # Memos
+    - DocMemoQM
+    - DocMemoCargoTech
+    - DocMemoSalvager
+    - DocMemoSupplyAssistant
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Science
 - type: entity
@@ -85,11 +149,15 @@
     board: DocumentPrinterScienceCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocScienceTest
+    - DocDepartmentalEquipment
+    # Memos
+    - DocMemoRD
+    - DocMemoScientist
+    - DocMemoResearchAssistant
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Engineering
 - type: entity
@@ -101,11 +169,15 @@
     board: DocumentPrinterEngiCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocEngiTest
+    - DocDepartmentalEquipment
+    # Memos
+    - DocMemoCE
+    - DocMemoEngineer
+    - DocMemoTechAssistant
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Medbay
 - type: entity
@@ -117,12 +189,17 @@
     board: DocumentPrinterMedicalCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocMedicalTest
-    - DocPsychTest
+    - DocDepartmentalEquipment
+    # Memos
+    - DocMemoCMO
+    - DocMemoDoctor
+    - DocMemoChemist
+    - DocMemoMedIntern
+    - DocMemoPsychologist
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Warden
 - type: entity
@@ -134,12 +211,19 @@
     board: DocumentPrinterWardenCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocSecTest
-    - DocWardenTest
+    - DocWardenArrest
+    - DocWardenSentenceReport
+    - DocWardenParole
+    - DocSecCommunityService
+    - DocSecPermit
+    - DocSecPersonnelSearch
+    - DocSecDepartmentSearch
+    - DocDepartmentalEquipment
+    - DocMemoWarden
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Lawyer
 - type: entity
@@ -151,11 +235,12 @@
     board: DocumentPrinterLawyerCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocLawyerTest
+    # Memos
+    - DocMemoLawyer
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
 # Psychologist
 - type: entity
@@ -167,13 +252,13 @@
     board: DocumentPrinterPsychCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocPsychTest
+    - DocMemoPsychologist
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
-    - DocUnregulatedTest
+    - DocLizardScare
 
-# Non-departmental Non-job documents; Public documents; Civ/Service documents
+# Non-departmental Non-job documents; Public documents; Civ/Service documents; Memos
 - type: entity
   parent: BaseDocumentPrinter
   id: DocumentPrinterPublic
@@ -181,8 +266,47 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralTest
+    # Memos
+    - DocMemoCaptain
+    - DocMemoCO
+    - DocMemoXO
+    - DocMemoHoS
+    - DocMemoWarden
+    - DocMemoDetective
+    - DocMemoGuard
+    - DocMemoCadet
+    - DocMemoCE
+    - DocMemoEngineer
+    - DocMemoTechAssistant
+    - DocMemoCMO
+    - DocMemoDoctor
+    - DocMemoChemist
+    - DocMemoMedIntern
+    - DocMemoPsychologist
+    - DocMemoQM
+    - DocMemoCargoTech
+    - DocMemoSalvager
+    - DocMemoSupplyAssistant
+    - DocMemoRD
+    - DocMemoScientist
+    - DocMemoResearchAssistant
+    - DocMemoHoP
+    - DocMemoBartender
+    - DocMemoChef
+    - DocMemoBotanist
+    - DocMemoServiceWorker
+    - DocMemoJanitor
+    - DocMemoMusician
+    - DocMemoClown
+    - DocMemoMime
+    - DocMemoLawyer
+    - DocMemoLibrarian
+    - DocMemoChaplain
+    - DocMemoReporter
+    - DocMemoPassenger
     emagDocuments:
-    - DocSyndicateTest
+    - FunkyDocMemoSyndicate
     managerDocuments:
-    - DocUnregulatedTest
+    - DocMemoError
+    - DocLizardScare
+    - DocMemoBorg
