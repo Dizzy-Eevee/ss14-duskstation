@@ -3056,4 +3056,11 @@
   id: 322
   time: '2026-12-30T01:31:52.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/515
+- author: BlueMoon059
+  changes:
+  - message: Added the ability to set a custom examine text, ported from Umbra.
+    type: Add
+  id: 323
+  time: '2027-01-01T00:46:11.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/523
 Order: -1
