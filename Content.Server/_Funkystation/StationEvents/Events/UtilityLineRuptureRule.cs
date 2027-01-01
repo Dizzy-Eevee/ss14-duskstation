@@ -10,6 +10,7 @@ using Robust.Shared.Timing;
 using Robust.Shared.Utility;
 using Robust.Shared.Random;
 using Content.Shared.Explosion.EntitySystems; // Dusk Change
+using Robust.Shared.Audio; // Dusk Change
 
 namespace Content.Server._Funkystation.StationEvents.Events;
 
@@ -48,7 +49,7 @@ public sealed partial class UtilityLineRuptureRule : StationEventSystem<UtilityL
             //var msg = Loc.GetString("utility-line-rupture-announcement", ("location", locationName));
             //_chat.DispatchStationAnnouncement(targetStation.Value, msg, Loc.GetString("utility-line-rupture-sender"), playDefaultSound: true, colorOverride: Color.FromHex("#f9a524"));
             var msg = Loc.GetString("utility-line-rupture-announcement-dusk", ("location", locationName));
-            _chat.DispatchStationAnnouncement(targetStation.Value, msg, playDefaultSound: true, colorOverride: Color.FromHex("#f9a524"));
+            _chat.DispatchStationAnnouncement(targetStation.Value, msg, colorOverride: Color.Gold, announcementSound: new SoundPathSpecifier("/Audio/Announcements/attention.ogg"));
             // End Dusk Change
         }
     }
