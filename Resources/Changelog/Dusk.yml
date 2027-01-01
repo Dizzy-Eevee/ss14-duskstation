@@ -3063,4 +3063,13 @@
   id: 323
   time: '2027-01-01T00:46:11.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/523
+- author: Dizzy-Eevee
+  changes:
+  - message: 'Amber, Aspid, Atlas: Added document printers for each department, and
+      one for public use inside the library (in the hallway outside on Atlas, due
+      to the library''s size.)'
+    type: Add
+  id: 324
+  time: '2027-01-01T12:19:27.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/517
 Order: -1
