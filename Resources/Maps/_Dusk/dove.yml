@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.6
+  engineVersion: 276.0.10
   forkId: ""
   forkVersion: ""
-  time: 11/30/2026 00:15:49
-  entityCount: 21597
+  time: 12/30/2026 05:00:35
+  entityCount: 21603
 maps:
 - 1
 grids:
@@ -15102,11 +15102,6 @@ entities:
     components:
     - type: Transform
       pos: 16.5,-7.5
-      parent: 2
-  - uid: 1367
-    components:
-    - type: Transform
-      pos: 19.5,-2.5
       parent: 2
   - uid: 1368
     components:
@@ -47776,7 +47771,7 @@ entities:
   - uid: 7727
     components:
     - type: Transform
-      pos: -17.4725,-37.423832
+      pos: -17.256292,-37.395912
       parent: 2
 - proto: ClothingShoesTourist
   entities:
@@ -57276,6 +57271,69 @@ entities:
     - type: Transform
       pos: -4.5,-39.5
       parent: 2
+- proto: DocumentPrinterBridge
+  entities:
+  - uid: 18398
+    components:
+    - type: Transform
+      pos: 16.5,19.5
+      parent: 2
+- proto: DocumentPrinterEngi
+  entities:
+  - uid: 18473
+    components:
+    - type: Transform
+      pos: -39.5,3.5
+      parent: 2
+- proto: DocumentPrinterLawyer
+  entities:
+  - uid: 9637
+    components:
+    - type: Transform
+      pos: 14.5,7.5
+      parent: 2
+- proto: DocumentPrinterMedical
+  entities:
+  - uid: 19013
+    components:
+    - type: Transform
+      pos: -3.5,-24.5
+      parent: 2
+- proto: DocumentPrinterPsych
+  entities:
+  - uid: 19014
+    components:
+    - type: Transform
+      pos: -15.5,-6.5
+      parent: 2
+- proto: DocumentPrinterPublic
+  entities:
+  - uid: 1367
+    components:
+    - type: Transform
+      pos: 19.5,-2.5
+      parent: 2
+- proto: DocumentPrinterScience
+  entities:
+  - uid: 19015
+    components:
+    - type: Transform
+      pos: 16.5,-25.5
+      parent: 2
+- proto: DocumentPrinterSupply
+  entities:
+  - uid: 18363
+    components:
+    - type: Transform
+      pos: -18.5,-37.5
+      parent: 2
+- proto: DocumentPrinterWarden
+  entities:
+  - uid: 19016
+    components:
+    - type: Transform
+      pos: 32.5,9.5
+      parent: 2
 - proto: DogBed
   entities:
   - uid: 9324
@@ -59194,11 +59252,6 @@ entities:
       parent: 2
 - proto: filingCabinetRandom
   entities:
-  - uid: 9637
-    components:
-    - type: Transform
-      pos: 14.5,7.5
-      parent: 2
   - uid: 9638
     components:
     - type: Transform
@@ -104035,12 +104088,12 @@ entities:
   - uid: 15507
     components:
     - type: Transform
-      pos: -17.8408,-37.17132
+      pos: -17.797958,-37.406338
       parent: 2
   - uid: 15508
     components:
     - type: Transform
-      pos: -17.8408,-37.17132
+      pos: -17.818792,-37.41676
       parent: 2
 - proto: MailCart
   entities:
@@ -104553,7 +104606,7 @@ entities:
   - uid: 15595
     components:
     - type: Transform
-      pos: -18.275518,-37.497612
+      pos: -17.422958,-37.28125
       parent: 2
 - proto: MaterialCloth
   entities:
@@ -122920,11 +122973,6 @@ entities:
     components:
     - type: Transform
       pos: -17.5,-37.5
-      parent: 2
-  - uid: 18398
-    components:
-    - type: Transform
-      pos: -18.5,-37.5
       parent: 2
   - uid: 18401
     components:
