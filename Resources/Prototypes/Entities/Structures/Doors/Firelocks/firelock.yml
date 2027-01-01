@@ -3,7 +3,10 @@
   abstract: true
   parent: BaseStructure
   name: firelock
-  description: Apply crowbar.
+  # Start Dusk Change: Rewrite description
+  #description: Apply crowbar.
+  description: A firelock. Locks when there's a fire. In case of emergency, unscrew the maintenance panel to manually override the door's bolts.
+  # End Dusk Change
   components:
     - type: Anchorable
       flags:
