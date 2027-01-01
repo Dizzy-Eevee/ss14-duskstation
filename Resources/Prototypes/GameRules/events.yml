@@ -26,7 +26,7 @@
     - id: CarpMigration # Harmony Change
     - id: LesserDroneSpawn # Dusk Change: Lesser drones
     - id: VentClog
-    - id: UtilityLineRupture # Funky Station
+    - id: UtilityLineRupture # Dusk Change: Funky Station utility pipe rupture event
 
 - type: entityTable
   id: BasicAntagEventsTable
