@@ -5,3 +5,36 @@
   category: DocCatMisc
   paperPrototype: Paper
   contentFileName: test.txt
+
+# Memos
+- type: document
+  id: DocMemoLibrarian
+  name: doc-memo-librarian-name
+  description: doc-memo-librarian-desc
+  category: DocCatMisc
+  paperPrototype: Paper
+  contentFileName: Memo_Librarian.txt
+
+- type: document
+  id: DocMemoChaplain
+  name: doc-memo-chaplain-name
+  description: doc-memo-chaplain-desc
+  category: DocCatMisc
+  paperPrototype: Paper
+  contentFileName: Memo_Chaplain.txt
+
+- type: document
+  id: DocMemoReporter
+  name: doc-memo-reporter-name
+  description: doc-memo-reporter-desc
+  category: DocCatMisc
+  paperPrototype: Paper
+  contentFileName: Memo_Reporter.txt
+
+- type: document
+  id: DocMemoPassenger
+  name: doc-memo-passenger-name
+  description: doc-memo-passenger-desc
+  category: DocCatMisc
+  paperPrototype: Paper
+  contentFileName: Memo_Passenger.txt

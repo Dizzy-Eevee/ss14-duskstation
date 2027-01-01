@@ -1,0 +1,23 @@
+# Parole Warrant
+[color=#1b67a5]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+   [color=#0000]░[/color][color=#b5294e]█▄▄█[/color][color=#0000]░[/color]   [head=2]NANOTRASEN[/head]
+   [color=#b5294e]██▄▄██[/color]   [color=#b5294e][head=3]SECURITY DEPARTMENT[/head][/color]
+   [color=#b5294e]▀█▄▄█▀[/color]   [head=3]Parole Warrant[/head]
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄[/color]
+
+[bold]Name of Detainee:[/bold] [form]
+[bold]Trusted Authority:[/bold] [form]
+[bold]Terms:[/bold]
+[bullet/][form]
+[bullet/][form]
+[bullet/][form]
+
+[bold]Approved by:[/bold] [signature]
+
+[italic] I, [signature], understand that breaching the terms of my Parole contract will result in the restarting of my sentence, and an additional charge of [bolditalic]Breach of Custody[/bolditalic] may be applied circumstantially.
+
+I also acknowledge that during Red Alert, I must return to the Brig for my own safety.
+
+______________________________________________________________________________
+
+This document is only legally enforceable with an appropriate stamp from the Warden.[/italic]

@@ -7,6 +7,37 @@
   paperPrototype: Paper
   contentFileName: test.txt
 
+- type: document
+  id: DocSecPermit
+  name: doc-sec-permit-name
+  description: doc-sec-permit-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Contra_Permit.txt
+
+- type: document
+  id: DocSecPersonnelSearch
+  name: doc-sec-person-search-name
+  description: doc-sec-person-search-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Personnel_Search.txt
+
+- type: document
+  id: DocSecDepartmentSearch
+  name: doc-sec-dept-search-name
+  description: doc-sec-dept-search-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Departmental_Search.txt
+
+- type: document
+  id: DocSecCommunityService
+  name: doc-sec-community-service-name
+  description: doc-sec-community-service-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Community_Service.txt
 
 # Warden Only
 - type: document
@@ -16,6 +47,30 @@
   category: DocCatSecurity
   paperPrototype: Paper
   contentFileName: test.txt
+
+- type: document
+  id: DocWardenArrest
+  name: doc-warden-arrest-name
+  description: doc-warden-arrest-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Arrest_Warrant.txt
+
+- type: document
+  id: DocWardenSentenceReport
+  name: doc-warden-sentence-report-name
+  description: doc-warden-sentence-report-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Sentence_Report.txt
+
+- type: document
+  id: DocWardenParole
+  name: doc-warden-parole-name
+  description: doc-warden-parole-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Parole_Warrant.txt
 
 # Detective Only
 
@@ -27,3 +82,53 @@
   category: DocCatSecurity
   paperPrototype: Paper
   contentFileName: test.txt
+
+# Other
+- type: document
+  id: DocDepartmentalEquipment
+  name: doc-departmental-equipment-name
+  description: doc-departmental-equipment-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Departmental_Equipment.txt
+
+# Memos
+- type: document
+  id: DocMemoWarden
+  name: doc-memo-warden-name
+  description: doc-warden-hos-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Memo_Warden.txt
+
+- type: document
+  id: DocMemoDetective
+  name: doc-memo-detective-name
+  description: doc-memo-detective-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Memo_Detective.txt
+
+- type: document
+  id: DocMemoGuard
+  name: doc-memo-guard-name
+  description: doc-memo-guard-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Memo_Guard.txt
+
+- type: document
+  id: DocMemoCadet
+  name: doc-memo-cadet-name
+  description: doc-memo-cadet-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Memo_Cadet.txt
+
+- type: document
+  id: DocMemoLawyer
+  name: doc-memo-lawyer-name
+  description: doc-memo-lawyer-desc
+  category: DocCatSecurity
+  paperPrototype: Paper
+  contentFileName: Memo_Lawyer.txt

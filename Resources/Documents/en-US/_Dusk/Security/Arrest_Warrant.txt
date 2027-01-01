@@ -1,0 +1,22 @@
+# Arrest Warrant
+[color=#1b67a5]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+   [color=#0000]░[/color][color=#b5294e]█▄▄█[/color][color=#0000]░[/color]   [head=2]NANOTRASEN[/head]
+   [color=#b5294e]██▄▄██[/color]   [color=#b5294e][head=3]SECURITY DEPARTMENT[/head][/color]
+   [color=#b5294e]▀█▄▄█▀[/color]   [head=3]Arrest Warrant[/head]
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄[/color]
+
+[bold]Arrest Target:[/bold] [form]
+[bold]Reason:[/bold] [form]
+
+This Warrant grants any Member of Security authority to enter any doors locked with the accesses below for the sole purpose of arresting the Arrest Target.
+
+[bold]Access Granted:[/bold]
+  [bullet] [form]
+  [bullet] [form]
+  [bullet] [form]
+
+Arrest Warrants are legally binding for any Trusted Authority as long as they are valid and verifiable.
+
+This Warrant is only good for one Arrest.
+
+[italic]This document is only legally enforceable with an appropriate stamp from the Warden.[/italic]

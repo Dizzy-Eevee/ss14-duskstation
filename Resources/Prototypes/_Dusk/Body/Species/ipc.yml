@@ -341,6 +341,7 @@
       - Shock
   - type: CrewMonitorSpriteOverride
     sprite: "/Textures/_Dusk/Interface/Alerts/ipc_crew_monitoring.rsi"
+  - type: SetExamine # Dusk - Umbra Change, all species can set additional examine text.
 
 - type: entity
   parent: OrganBase
