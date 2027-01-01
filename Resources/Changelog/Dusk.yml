@@ -3088,4 +3088,12 @@
   id: 326
   time: '2027-01-01T12:38:36.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/527
+- author: SomegnihT
+  changes:
+  - message: 'Mira, Omega, Packed: Added document printers for each department, and
+      one for public use in the library.'
+    type: Add
+  id: 327
+  time: '2027-01-01T19:13:35.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/522
 Order: -1
