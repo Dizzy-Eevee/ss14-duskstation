@@ -3072,4 +3072,20 @@
   id: 324
   time: '2027-01-01T12:19:27.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/517
+- author: Dizzy-Eevee
+  changes:
+  - message: 'Barratry, Dove, Elkridge: Added document printers for each department,
+      and one for public use in the library.'
+    type: Tweak
+  id: 325
+  time: '2027-01-01T12:38:26.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/518
+- author: Dizzy-Eevee
+  changes:
+  - message: 'Jellyfish, Prime: Added document printers for each department, and one
+      for public use in the library.'
+    type: Add
+  id: 326
+  time: '2027-01-01T12:38:36.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/527
 Order: -1
