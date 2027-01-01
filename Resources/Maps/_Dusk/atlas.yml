@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.8
+  engineVersion: 276.0.10
   forkId: ""
   forkVersion: ""
-  time: 12/14/2026 16:52:37
-  entityCount: 9717
+  time: 12/30/2026 03:31:28
+  entityCount: 9724
 maps:
 - 1
 grids:
@@ -4484,6 +4484,8 @@ entities:
     - type: Transform
       pos: -8.5,-7.5
       parent: 2
+    - type: AccessReader
+      accessListsOriginal: []
   - uid: 144
     components:
     - type: Transform
@@ -4909,7 +4911,7 @@ entities:
       pos: -25.5,-21.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -113918.08
+      secondsUntilStateChange: -114558.46
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -26062,6 +26064,67 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 5.5,-1.5
       parent: 2
+- proto: DocumentPrinterBridge
+  entities:
+  - uid: 6615
+    components:
+    - type: Transform
+      pos: 37.5,4.5
+      parent: 2
+- proto: DocumentPrinterEngi
+  entities:
+  - uid: 6616
+    components:
+    - type: Transform
+      pos: -31.5,1.5
+      parent: 2
+- proto: DocumentPrinterHoP
+  entities:
+  - uid: 3858
+    components:
+    - type: Transform
+      pos: 27.5,-1.5
+      parent: 2
+- proto: DocumentPrinterLawyer
+  entities:
+  - uid: 3857
+    components:
+    - type: Transform
+      pos: 3.5,7.5
+      parent: 2
+- proto: DocumentPrinterMedical
+  entities:
+  - uid: 6202
+    components:
+    - type: Transform
+      pos: 6.5,-9.5
+      parent: 2
+- proto: DocumentPrinterPublic
+  entities:
+  - uid: 6620
+    components:
+    - type: Transform
+      pos: -7.5,-6.5
+      parent: 2
+- proto: DocumentPrinterSupply
+  entities:
+  - uid: 6621
+    components:
+    - type: Transform
+      pos: -19.5,-12.5
+      parent: 2
+  - uid: 6622
+    components:
+    - type: Transform
+      pos: -18.5,13.5
+      parent: 2
+- proto: DocumentPrinterWarden
+  entities:
+  - uid: 6623
+    components:
+    - type: Transform
+      pos: 9.5,14.5
+      parent: 2
 - proto: DogBed
   entities:
   - uid: 1716
@@ -26641,18 +26704,6 @@ entities:
     components:
     - type: Transform
       pos: -11.5,-11.5
-      parent: 2
-  - uid: 3857
-    components:
-    - type: Transform
-      pos: 3.5,7.5
-      parent: 2
-- proto: filingCabinetDrawerRandom
-  entities:
-  - uid: 3858
-    components:
-    - type: Transform
-      pos: 27.5,-1.5
       parent: 2
 - proto: filingCabinetTallRandom
   entities:
@@ -44478,14 +44529,11 @@ entities:
     - type: Transform
       pos: 20.5,25.5
       parent: 2
-  - uid: 6202
+  - uid: 6617
     components:
     - type: Transform
-      pos: 6.5,-9.5
+      pos: 6.5,-8.5
       parent: 2
-    - type: ContainerContainer
-      containers:
-        stash: !type:ContainerSlot {}
   - uid: 9748
     components:
     - type: Transform
@@ -54128,6 +54176,9 @@ entities:
     - type: Transform
       pos: -4.5,-8.5
       parent: 2
+    - type: AccessReader
+      accessListsOriginal:
+      - - Service
 - proto: VendingMachineDetDrobe
   entities:
   - uid: 7515
@@ -60990,6 +61041,8 @@ entities:
       pos: -10.5,-10.5
       parent: 2
     - type: AccessReader
+      accessListsOriginal:
+      - - Service
       access:
       - - Service
   - uid: 5254
@@ -61005,6 +61058,8 @@ entities:
       pos: -9.5,-11.5
       parent: 2
     - type: AccessReader
+      accessListsOriginal:
+      - - Service
       access:
       - - Service
   - uid: 8724

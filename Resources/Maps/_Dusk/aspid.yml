@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.6
+  engineVersion: 276.0.10
   forkId: ""
   forkVersion: ""
-  time: 11/30/2026 00:10:30
-  entityCount: 19161
+  time: 12/30/2026 04:33:37
+  entityCount: 19168
 maps:
 - 6526
 grids:
@@ -8741,6 +8741,26 @@ entities:
     - type: Transform
       pos: -15.528809,40.591038
       parent: 1
+- proto: ActionToggleInternals
+  entities:
+  - uid: 3983
+    mapInit: true
+    paused: true
+    components:
+    - type: Transform
+      parent: 10585
+    - type: Action
+      originalIconColor: '#FFFFFFFF'
+      container: 10585
+  - uid: 19164
+    mapInit: true
+    paused: true
+    components:
+    - type: Transform
+      parent: 10586
+    - type: Action
+      originalIconColor: '#FFFFFFFF'
+      container: 10586
 - proto: ActionToggleLight
   entities:
   - uid: 2358
@@ -11296,6 +11316,8 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 29.5,4.5
       parent: 1
+    - type: AccessReader
+      accessListsOriginal: []
   - uid: 3054
     components:
     - type: Transform
@@ -11692,7 +11714,7 @@ entities:
       pos: 14.5,-35.5
       parent: 1
     - type: Door
-      secondsUntilStateChange: -643.54254
+      secondsUntilStateChange: -1573.3337
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -48847,7 +48869,7 @@ entities:
   - uid: 4631
     components:
     - type: Transform
-      pos: 8.797867,-11.362499
+      pos: 8.605815,-15.195409
       parent: 1
   - uid: 8645
     components:
@@ -55848,6 +55870,76 @@ entities:
     - type: Transform
       pos: 24.5,-8.5
       parent: 1
+- proto: DocumentPrinterBridge
+  entities:
+  - uid: 8438
+    components:
+    - type: Transform
+      pos: 2.5,71.5
+      parent: 1
+- proto: DocumentPrinterEngi
+  entities:
+  - uid: 19168
+    components:
+    - type: Transform
+      pos: 8.5,-11.5
+      parent: 1
+- proto: DocumentPrinterHoP
+  entities:
+  - uid: 565
+    components:
+    - type: Transform
+      pos: 5.5,43.5
+      parent: 1
+- proto: DocumentPrinterLawyer
+  entities:
+  - uid: 3360
+    components:
+    - type: Transform
+      pos: 2.5,62.5
+      parent: 1
+- proto: DocumentPrinterMedical
+  entities:
+  - uid: 19163
+    components:
+    - type: Transform
+      pos: 13.5,27.5
+      parent: 1
+- proto: DocumentPrinterPsych
+  entities:
+  - uid: 19165
+    components:
+    - type: Transform
+      pos: 24.5,5.5
+      parent: 1
+- proto: DocumentPrinterPublic
+  entities:
+  - uid: 8092
+    components:
+    - type: Transform
+      pos: -22.5,10.5
+      parent: 1
+- proto: DocumentPrinterScience
+  entities:
+  - uid: 19166
+    components:
+    - type: Transform
+      pos: -13.5,25.5
+      parent: 1
+- proto: DocumentPrinterSupply
+  entities:
+  - uid: 19167
+    components:
+    - type: Transform
+      pos: -37.5,-0.5
+      parent: 1
+- proto: DocumentPrinterWarden
+  entities:
+  - uid: 19162
+    components:
+    - type: Transform
+      pos: -17.5,42.5
+      parent: 1
 - proto: DogBed
   entities:
   - uid: 2157
@@ -55902,15 +55994,31 @@ entities:
   - uid: 10585
     components:
     - type: Transform
-      pos: 8.388398,-15.339792
+      pos: 8.689148,-15.528974
       parent: 1
+    - type: GasTank
+      toggleActionEntity: 3983
+    - type: ActionsContainer
+    - type: ContainerContainer
+      containers:
+        actions: !type:Container
+          ents:
+          - 3983
 - proto: DoubleEmergencyOxygenTankFilled
   entities:
   - uid: 10586
     components:
     - type: Transform
-      pos: 8.591523,-15.449167
+      pos: 8.480815,-15.51855
       parent: 1
+    - type: GasTank
+      toggleActionEntity: 19164
+    - type: ActionsContainer
+    - type: ContainerContainer
+      containers:
+        actions: !type:Container
+          ents:
+          - 19164
 - proto: Dresser
   entities:
   - uid: 931
@@ -56196,7 +56304,7 @@ entities:
   - uid: 9208
     components:
     - type: Transform
-      pos: 2.5492742,71.47509
+      pos: 2.6720407,72.94064
       parent: 1
 - proto: DrinkMugDog
   entities:
@@ -56241,7 +56349,7 @@ entities:
   - uid: 9207
     components:
     - type: Transform
-      pos: 2.4034402,71.704254
+      pos: 2.35146,72.84868
       parent: 1
   - uid: 17299
     components:
@@ -57298,11 +57406,6 @@ entities:
       parent: 1
 - proto: filingCabinetDrawerRandom
   entities:
-  - uid: 3360
-    components:
-    - type: Transform
-      pos: 5.5,43.5
-      parent: 1
   - uid: 4850
     components:
     - type: Transform
@@ -57312,13 +57415,6 @@ entities:
     components:
     - type: Transform
       pos: 37.5,1.5
-      parent: 1
-- proto: filingCabinetTall
-  entities:
-  - uid: 8438
-    components:
-    - type: Transform
-      pos: 2.5,62.5
       parent: 1
 - proto: FireAlarm
   entities:
@@ -60622,7 +60718,7 @@ entities:
   - uid: 8097
     components:
     - type: Transform
-      pos: 2.518909,73.08398
+      pos: 2.3722935,73.098854
       parent: 1
 - proto: FoodBoxDonut
   entities:
@@ -96810,17 +96906,17 @@ entities:
   - uid: 4205
     components:
     - type: Transform
-      pos: 8.3046055,-11.373151
+      pos: 8.189148,-15.101594
       parent: 1
   - uid: 4214
     components:
     - type: Transform
-      pos: 8.3671055,-11.326276
+      pos: 8.199565,-15.2058325
       parent: 1
   - uid: 4360
     components:
     - type: Transform
-      pos: 8.4921055,-11.326276
+      pos: 8.230815,-15.320496
       parent: 1
   - uid: 11037
     components:
@@ -108033,11 +108129,6 @@ entities:
       parent: 1
 - proto: TableCarpet
   entities:
-  - uid: 565
-    components:
-    - type: Transform
-      pos: -22.5,10.5
-      parent: 1
   - uid: 775
     components:
     - type: Transform
@@ -108662,11 +108753,6 @@ entities:
     - type: Transform
       pos: 13.5,-29.5
       parent: 1
-  - uid: 3983
-    components:
-    - type: Transform
-      pos: 8.5,-11.5
-      parent: 1
   - uid: 3984
     components:
     - type: Transform
@@ -109043,11 +109129,6 @@ entities:
     components:
     - type: Transform
       pos: 33.5,56.5
-      parent: 1
-  - uid: 8092
-    components:
-    - type: Transform
-      pos: 2.5,71.5
       parent: 1
   - uid: 8551
     components:
@@ -123957,12 +124038,16 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 25.5,4.5
       parent: 1
+    - type: AccessReader
+      accessListsOriginal: []
   - uid: 11819
     components:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: 25.5,3.5
       parent: 1
+    - type: AccessReader
+      accessListsOriginal: []
   - uid: 12958
     components:
     - type: Transform
