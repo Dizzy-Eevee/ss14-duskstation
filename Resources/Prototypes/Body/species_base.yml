@@ -240,3 +240,4 @@
     alternateState: Standing
   - type: StunVisuals
   - type: FootprintOwner # Dusk Change: starcup footprints
+  - type: SetExamine # Dusk - Umbra Change, all species can set additional examine text.
