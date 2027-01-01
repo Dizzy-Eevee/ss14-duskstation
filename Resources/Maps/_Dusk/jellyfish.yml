@@ -42791,7 +42791,7 @@ entities:
       parent: 2
 - proto: CrateContrabandStorageSecure
   entities:
-  - uid: 1652
+  - uid: 1607
     components:
     - type: Transform
       pos: 27.5,6.5
@@ -48408,7 +48408,7 @@ entities:
       parent: 2
 - proto: DocumentPrinterBridge
   entities:
-  - uid: 1607
+  - uid: 1652
     components:
     - type: Transform
       pos: -4.5,-40.5
@@ -49371,7 +49371,7 @@ entities:
     - type: Transform
       pos: 24.5,15.5
       parent: 2
-  - uid: 5014
+  - uid: 5012
     components:
     - type: Transform
       pos: 26.5,-17.5
@@ -83734,7 +83734,7 @@ entities:
     - type: Transform
       pos: -18.5,-9.5
       parent: 2
-  - uid: 11374
+  - uid: 14192
     components:
     - type: Transform
       pos: -18.5,-12.5
