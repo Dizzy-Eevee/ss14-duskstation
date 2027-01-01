@@ -1,0 +1,1 @@
+﻿utility-line-rupture-announcement-dusk = Systems detect a high-pressure utility line nearing rupture point {$location}. Expulsion of flammable materials imminent. Immediate evacuation advised. Engineering personnel are instructed to extinguish the fire and repair any damaged infrastructure.

@@ -44,8 +44,12 @@ public sealed partial class UtilityLineRuptureRule : StationEventSystem<UtilityL
 
         {
             // Announce 10 seconds before it happens (if you weren't paying attention you get round removed bye)
-            var msg = Loc.GetString("utility-line-rupture-announcement", ("location", locationName));
-            _chat.DispatchStationAnnouncement(targetStation.Value, msg, Loc.GetString("utility-line-rupture-sender"), playDefaultSound: true, colorOverride: Color.FromHex("#f9a524"));
+            // Start Dusk Change: Announcement changes
+            //var msg = Loc.GetString("utility-line-rupture-announcement", ("location", locationName));
+            //_chat.DispatchStationAnnouncement(targetStation.Value, msg, Loc.GetString("utility-line-rupture-sender"), playDefaultSound: true, colorOverride: Color.FromHex("#f9a524"));
+            var msg = Loc.GetString("utility-line-rupture-announcement-dusk", ("location", locationName));
+            _chat.DispatchStationAnnouncement(targetStation.Value, msg, playDefaultSound: true, colorOverride: Color.FromHex("#f9a524"));
+            // End Dusk Change
         }
     }
 
