@@ -2,6 +2,7 @@ using Content.Shared._Starfall.Particles;
 using Content.Shared._Starfall.Particles.Effects;
 using Content.Shared.Throwing;
 using Content.Shared.Weapons.Ranged.Events;
+using Robust.Shared.Timing;
 
 namespace Content.Client._Starfall.Particles;
 
@@ -13,9 +14,10 @@ namespace Content.Client._Starfall.Particles;
 /// although you should put this on the projectile entity itself as an emitter ideally.
 /// All other event particle needs should use <see cref="SpawnParticleEffect"/> in <c>EntityEffectOnTrigger</c> component instead of dedicated components here.
 /// </summary>
-public sealed class ParticleOnEventSystem : EntitySystem
+public sealed partial class ParticleOnEventSystem : EntitySystem // Dusk Change: Partial
 {
-    [Dependency] private readonly ParticleSystem _particles = default!;
+    [Dependency] private ParticleSystem _particles = null!;
+    [Dependency] private IGameTiming _timing = null!;
 
     // Track emitters spawned by OnThrown so we can stop them when the entity lands
     private readonly Dictionary<EntityUid, ActiveEmitter> _thrownEmitters = new();
@@ -33,6 +35,9 @@ public sealed class ParticleOnEventSystem : EntitySystem
 
     private void OnThrown(Entity<ParticleOnThrownComponent> ent, ref ThrownEvent args)
     {
+        if (!_timing.IsFirstTimePredicted)
+            return;
+
         // Stop any existing emitter first to avoid orphaning it on a re-throw.
         StopThrownEmitter(ent.Owner);
 
@@ -44,6 +49,9 @@ public sealed class ParticleOnEventSystem : EntitySystem
 
     private void OnThrownLanded(Entity<ParticleOnThrownComponent> ent, ref LandEvent args)
     {
+        if (!_timing.IsFirstTimePredicted)
+            return;
+
         StopThrownEmitter(ent.Owner);
     }
 
@@ -60,6 +68,9 @@ public sealed class ParticleOnEventSystem : EntitySystem
 
     private void OnGunShotProjectile(Entity<ParticleOnGunShotProjectileComponent> ent, ref AmmoShotEvent args)
     {
+        if (!_timing.IsFirstTimePredicted)
+            return;
+
         // Infinite-duration allowed: the emitter is cleaned up when the projectile is destroyed.
         foreach (var projectile in args.FiredProjectiles)
         {

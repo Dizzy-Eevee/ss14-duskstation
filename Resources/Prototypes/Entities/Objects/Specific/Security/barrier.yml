@@ -41,7 +41,7 @@
   - type: Lock
     locked: false
     lockOnClick: true # toggle lock just by clicking on barrier
-    lockTime: 5
+    lockTime: 2.5 # Dusk Change: 5 -> 2.5 | Deploy/undeploy faster (fun fact: unlockTime does nothing...)
     unlockTime: 5
   - type: Damageable
     damageContainer: StructuralInorganic

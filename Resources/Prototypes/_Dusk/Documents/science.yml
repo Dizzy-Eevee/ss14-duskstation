@@ -1,0 +1,24 @@
+- type: document
+  id: DocScienceTest
+  name: doc-Science-test-name
+  description: doc-Scienc-test-desc
+  category: DocCatScience
+  paperPrototype: Paper
+  contentFileName: test.txt
+
+# Memos
+- type: document
+  id: DocMemoScientist
+  name: doc-memo-scientist-name
+  description: doc-memo-scientist-desc
+  category: DocCatScience
+  paperPrototype: Paper
+  contentFileName: Memo_Scientist.txt
+
+- type: document
+  id: DocMemoResearchAssistant
+  name: doc-memo-research-assistant-name
+  description: doc-memo-research-assistant-desc
+  category: DocCatScience
+  paperPrototype: Paper
+  contentFileName: Memo_ResearchAssistant.txt

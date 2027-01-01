@@ -10,6 +10,7 @@
   - TargetHuman
   - TargetSyndicate
   - Zipties
+  - DeployableBarrier # Dusk Change: Deployable barriers can be printed
 
 # Practice ammo/mags and practice weapons
 - type: latheRecipePack

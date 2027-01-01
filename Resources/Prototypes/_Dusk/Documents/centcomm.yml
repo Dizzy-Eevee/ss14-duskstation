@@ -1,0 +1,89 @@
+# Admin Only Documents - ERT, DS, CC, and also Non-Syndicate Antag factions.
+- type: document
+  id: DocCCTest
+  name: doc-cc-test-name
+  description: doc-cc-test-desc
+  category: DocCatCentComm
+  paperPrototype: Paper
+  contentFileName: test.txt
+
+# Memos
+- type: document
+  id: DocMemoCentCommAdmiral
+  name: doc-memo-cc-admiral-name
+  description: doc-memo-cc-admiral-desc
+  category: DocCatCentComm
+  paperPrototype: Paper
+  contentFileName: Memo_CCAdmiral.txt
+
+- type: document
+  id: DocMemoCentCommIntern
+  name: doc-memo-cc-intern-name
+  description: doc-memo-cc-intern-desc
+  category: DocCatCentComm
+  paperPrototype: Paper
+  contentFileName: Memo_CCIntern.txt
+
+- type: document
+  id: DocMemoERTLeadership
+  name: doc-memo-ert-leader-name
+  description: doc-memo-ert-leader-desc
+  category: DocCatCentComm
+  paperPrototype: Paper
+  contentFileName: Memo_ERT_Leadership.txt
+
+- type: document
+  id: DocMemoERTSecurity
+  name: doc-memo-ert-security-name
+  description: doc-memo-ert-security-desc
+  category: DocCatCentComm
+  paperPrototype: Paper
+  contentFileName: Memo_ERT_Security.txt
+
+- type: document
+  id: DocMemoERTMedical
+  name: doc-memo-ert-medical-name
+  description: doc-memo-ert-medical-desc
+  category: DocCatCentComm
+  paperPrototype: Paper
+  contentFileName: Memo_ERT_Medical.txt
+
+- type: document
+  id: DocMemoERTEngineering
+  name: doc-memo-ert-engineering-name
+  description: doc-memo-ert-engineering-desc
+  category: DocCatCentComm
+  paperPrototype: Paper
+  contentFileName: Memo_ERT_Engineering.txt
+
+- type: document
+  id: DocMemoERTChaplain
+  name: doc-memo-ert-chaplain-name
+  description: doc-memo-ert-chaplain-desc
+  category: DocCatCentComm
+  paperPrototype: Paper
+  contentFileName: Memo_ERT_Chaplain.txt
+
+- type: document
+  id: DocMemoERTJanitorial
+  name: doc-memo-ert-janitorial-name
+  description: doc-memo-ert-janitorial-desc
+  category: DocCatCentComm
+  paperPrototype: Paper
+  contentFileName: Memo_ERT_Janitorial.txt
+
+- type: document
+  id: DocMemoERTRose # ERT Science. Think SCP.
+  name: doc-memo-ert-rose-name
+  description: doc-memo-ert-rose-desc
+  category: DocCatCentComm
+  paperPrototype: Paper
+  contentFileName: Memo_ERT_ROSE.txt
+
+- type: document
+  id: DocMemoERTDeathSquad
+  name: doc-memo-ert-deathsquad-name
+  description: doc-memo-ert-deathsquad-desc
+  category: DocCatCentComm
+  paperPrototype: Paper
+  contentFileName: Memo_ERT_DeathSquad.txt

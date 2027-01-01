@@ -1,0 +1,32 @@
+- type: document
+  id: DocSupplyTest
+  name: doc-supply-test-name
+  description: doc-supply-test-desc
+  category: DocCatSupply
+  paperPrototype: Paper
+  contentFileName: test.txt
+
+# Memos
+- type: document
+  id: DocMemoCargoTech
+  name: doc-memo-cargo-tech-name
+  description: doc-memo-cargo-tech-desc
+  category: DocCatSupply
+  paperPrototype: Paper
+  contentFileName: Memo_CargoTech.txt
+
+- type: document
+  id: DocMemoSalvager
+  name: doc-memo-salvager-name
+  description: doc-memo-salvager-desc
+  category: DocCatSupply
+  paperPrototype: Paper
+  contentFileName: Memo_Salvager.txt
+
+- type: document
+  id: DocMemoSupplyAssistant
+  name: doc-memo-supply-assistant-name
+  description: doc-memo-supply-assistant-desc
+  category: DocCatSupply
+  paperPrototype: Paper
+  contentFileName: Memo_SupplyAssistant.txt

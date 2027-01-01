@@ -2969,4 +2969,131 @@
   id: 313
   time: '2026-12-21T22:30:56.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/490
+- author: Dizzy-Eevee, TrixxedHeart
+  changes:
+  - message: IPCs and most machines now have a chance to give off sparks when taking
+      damage (with higher single-hit damage having a higher chance of producing sparks).
+      Sparks act as an ignition source for flammable materials.
+    type: Add
+  - message: Light fixtures will now emit a shower of sparks when their bulb is broken.
+      Sparks act as an ignition source for flammable materials.
+    type: Add
+  id: 314
+  time: '2026-12-24T02:40:49.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/403
+- author: CollectionOfBones128, Zergologist, Ven, AraiMaia, pirakaplant, taydeo
+  changes:
+  - message: Added a new Document Printer, allowing players to print out forms without
+      needing to source them outside of the game.
+    type: Add
+  id: 315
+  time: '2026-12-26T02:26:03.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/495
+- author: CollectionOfBones128, yagwog, AraiMaia
+  changes:
+  - message: Fillable form fields have been added to paperwork. Use [form], [check]
+      and [signature] to make your paperwork significantly more convenient to fill
+      out.
+    type: Add
+  id: 316
+  time: '2026-12-26T02:32:00.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/497
+- author: Dizzy-Eevee, mqole
+  changes:
+  - message: Pointing with a ranged weapon in your active hands will now show a crosshair
+      instead of an arrow.
+    type: Add
+  id: 317
+  time: '2026-12-26T03:12:01.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/500
+- author: Dinoguy12349
+  changes:
+  - message: Fixed cognizine not working on IPCs
+    type: Fix
+  id: 318
+  time: '2026-12-26T20:45:08.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/503
+- author: Dizzy-Eevee
+  changes:
+  - message: Holobarrier projectors have been reworked into holotape projectors. Holotape
+      does not block movement, and serves only to indicate a restricted area.
+    type: Tweak
+  - message: Deployable barriers can now be printed at the security techfab for 5
+      steel each.
+    type: Add
+  - message: Deployable barriers are faster to deploy and undeploy (5s -> 2.5s)
+    type: Tweak
+  id: 319
+  time: '2026-12-28T04:06:16.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/507
+- author: Dizzy-Eevee
+  changes:
+  - message: Santa has gone back to sleep. There won't be a changelog for addition/removal
+      of the Santa anomaly next year, as the system is automated now!
+    type: Remove
+  id: 320
+  time: '2026-12-29T04:47:26.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/498
+- author: SomegnihT, Dizzy-Eevee
+  changes:
+  - message: All holiday mapping has been reverted.
+    type: Remove
+  - message: (SomegnihT) Removed a leftover security checkpoint beacon from the laundromat
+      on Elkridge
+    type: Fix
+  - message: (SomegnihT) Reporters now have a room on Packed and can also now spawn.
+    type: Add
+  - message: (Dizzy-Eevee) Removed a leftover security checkpoint beacon from the
+      laundromat on Omega
+    type: Fix
+  id: 321
+  time: '2026-12-29T04:46:16.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/478
+- author: Dizzy-Eevee
+  changes:
+  - message: The lobby screen will no longer tell you to touch grass.
+    type: Remove
+  id: 322
+  time: '2026-12-30T01:31:52.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/515
+- author: BlueMoon059
+  changes:
+  - message: Added the ability to set a custom examine text, ported from Umbra.
+    type: Add
+  id: 323
+  time: '2027-01-01T00:46:11.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/523
+- author: Dizzy-Eevee
+  changes:
+  - message: 'Amber, Aspid, Atlas: Added document printers for each department, and
+      one for public use inside the library (in the hallway outside on Atlas, due
+      to the library''s size.)'
+    type: Add
+  id: 324
+  time: '2027-01-01T12:19:27.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/517
+- author: Dizzy-Eevee
+  changes:
+  - message: 'Barratry, Dove, Elkridge: Added document printers for each department,
+      and one for public use in the library.'
+    type: Tweak
+  id: 325
+  time: '2027-01-01T12:38:26.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/518
+- author: Dizzy-Eevee
+  changes:
+  - message: 'Jellyfish, Prime: Added document printers for each department, and one
+      for public use in the library.'
+    type: Add
+  id: 326
+  time: '2027-01-01T12:38:36.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/527
+- author: SomegnihT
+  changes:
+  - message: 'Mira, Omega, Packed: Added document printers for each department, and
+      one for public use in the library.'
+    type: Add
+  id: 327
+  time: '2027-01-01T19:13:35.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/522
 Order: -1

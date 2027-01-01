@@ -1,0 +1,91 @@
+# General Command
+- type: document
+  id: DocCommandTest
+  name: doc-command-test-name
+  description: doc-command-test-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: test.txt
+
+
+# HoP Only
+- type: document
+  id: DocHoPTest
+  name: doc-hop-test-name
+  description: doc-hop-test-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: test.txt
+
+# Memos
+- type: document
+  id: DocMemoCaptain
+  name: doc-memo-captain-name
+  description: doc-memo-captain-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: Memo_Captain.txt
+
+- type: document
+  id: DocMemoCO
+  name: doc-memo-co-name
+  description: doc-memo-co-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: Memo_CO.txt
+
+- type: document
+  id: DocMemoXO
+  name: doc-memo-xo-name
+  description: doc-memo-xo-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: Memo_XO.txt
+
+- type: document
+  id: DocMemoHoS
+  name: doc-memo-hos-name
+  description: doc-memo-hos-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: Memo_HoS.txt
+
+- type: document
+  id: DocMemoCE
+  name: doc-memo-ce-name
+  description: doc-memo-ce-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: Memo_CE.txt
+
+- type: document
+  id: DocMemoCMO
+  name: doc-memo-cmo-name
+  description: doc-memo-cmo-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: Memo_CMO.txt
+
+- type: document
+  id: DocMemoQM
+  name: doc-memo-qm-name
+  description: doc-memo-qm-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: Memo_QM.txt
+
+- type: document
+  id: DocMemoRD
+  name: doc-memo-rd-name
+  description: doc-memo-rd-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: Memo_RD.txt
+
+- type: document
+  id: DocMemoHoP
+  name: doc-memo-hop-name
+  description: doc-memo-hop-desc
+  category: DocCatCommand
+  paperPrototype: Paper
+  contentFileName: Memo_HoP.txt

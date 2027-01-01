@@ -1,0 +1,7 @@
+- type: document
+  id: DocSyndicateTest
+  name: doc-syndicate-test-name
+  description: doc-syndicate-test-desc
+  category: DocCatSyndicate
+  paperPrototype: Paper
+  contentFileName: test.txt

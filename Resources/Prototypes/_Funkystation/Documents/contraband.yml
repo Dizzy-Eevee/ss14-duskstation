@@ -1,0 +1,9 @@
+﻿# Revealed only when emagged
+
+- type: document
+  id: FunkyDocMemoSyndicate
+  name: funky-doc-memo-syndicate-name
+  description: funky-doc-memo-syndicate-desc
+  category: DocCatSyndicate # Dusk - Contraband > Syndicate
+  paperPrototype: Paper
+  contentFileName: syndicate_memo.txt

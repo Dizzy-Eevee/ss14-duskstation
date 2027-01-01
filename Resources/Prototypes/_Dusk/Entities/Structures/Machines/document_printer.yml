@@ -1,0 +1,312 @@
+# Dusk Comment: DocumentPrinterPublic, DocumentPrinterBridge, and DocumentPrinterCC are migrated from _Funkystation, because we will give them different documents.
+
+# Documents will show up in the order listed. They do not sort by alphabetical.
+
+# CentComm, should have All documents.
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterCC
+  categories: [ DoNotMap ]
+  suffix: CentComm
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    # Security
+    - DocDepartmentalEquipment
+    - DocWardenArrest
+    - DocWardenSentenceReport
+    - DocWardenParole
+    - DocSecCommunityService
+    - DocSecPermit
+    - DocSecPersonnelSearch
+    - DocSecDepartmentSearch
+    # Memos
+    - DocMemoCentCommAdmiral
+    - DocMemoCentCommIntern
+    - DocMemoERTLeadership
+    - DocMemoERTSecurity
+    - DocMemoERTMedical
+    - DocMemoERTEngineering
+    - DocMemoERTChaplain
+    - DocMemoERTJanitorial
+    - DocMemoERTRose
+    - DocMemoERTDeathSquad
+    - DocMemoCaptain
+    - DocMemoCO
+    - DocMemoXO
+    - DocMemoHoS
+    - DocMemoWarden
+    - DocMemoDetective
+    - DocMemoGuard
+    - DocMemoCadet
+    - DocMemoCE
+    - DocMemoEngineer
+    - DocMemoTechAssistant
+    - DocMemoCMO
+    - DocMemoDoctor
+    - DocMemoChemist
+    - DocMemoMedIntern
+    - DocMemoPsychologist
+    - DocMemoQM
+    - DocMemoCargoTech
+    - DocMemoSalvager
+    - DocMemoSupplyAssistant
+    - DocMemoRD
+    - DocMemoScientist
+    - DocMemoResearchAssistant
+    - DocMemoHoP
+    - DocMemoBartender
+    - DocMemoChef
+    - DocMemoBotanist
+    - DocMemoServiceWorker
+    - DocMemoJanitor
+    - DocMemoMusician
+    - DocMemoClown
+    - DocMemoMime
+    - DocMemoLawyer
+    - DocMemoLibrarian
+    - DocMemoChaplain
+    - DocMemoReporter
+    - DocMemoPassenger
+    # Unregulated
+    - DocMemoError
+    - DocLizardScare
+    - DocMemoBorg
+    # E-Mag
+    - FunkyDocMemoSyndicate
+
+# Command, mapped in Bridge
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterBridge
+  suffix: Bridge
+  components:
+  - type: Machine
+    board: DocumentPrinterBridgeCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    # Memos
+    - DocMemoCaptain
+    - DocMemoCO
+    - DocMemoXO
+    - DocMemoHoS
+    - DocMemoCE
+    - DocMemoCMO
+    - DocMemoQM
+    - DocMemoRD
+    - DocMemoHoP
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - DocMemoError
+    - DocLizardScare
+    - DocMemoBorg
+
+# HoP
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterHoP
+  suffix: HoP
+  components:
+  - type: Machine
+    board: DocumentPrinterHoPCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocMemoHoP
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - DocLizardScare
+
+# Supply
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterSupply
+  suffix: Supply
+  components:
+  - type: Machine
+    board: DocumentPrinterSupplyCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocDepartmentalEquipment
+    # Memos
+    - DocMemoQM
+    - DocMemoCargoTech
+    - DocMemoSalvager
+    - DocMemoSupplyAssistant
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - DocLizardScare
+
+# Science
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterScience
+  suffix: Science
+  components:
+  - type: Machine
+    board: DocumentPrinterScienceCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocDepartmentalEquipment
+    # Memos
+    - DocMemoRD
+    - DocMemoScientist
+    - DocMemoResearchAssistant
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - DocLizardScare
+
+# Engineering
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterEngi
+  suffix: Engineering
+  components:
+  - type: Machine
+    board: DocumentPrinterEngiCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocDepartmentalEquipment
+    # Memos
+    - DocMemoCE
+    - DocMemoEngineer
+    - DocMemoTechAssistant
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - DocLizardScare
+
+# Medbay
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterMedical
+  suffix: Medical
+  components:
+  - type: Machine
+    board: DocumentPrinterMedicalCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocDepartmentalEquipment
+    # Memos
+    - DocMemoCMO
+    - DocMemoDoctor
+    - DocMemoChemist
+    - DocMemoMedIntern
+    - DocMemoPsychologist
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - DocLizardScare
+
+# Warden
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterWarden
+  suffix: Warden
+  components:
+  - type: Machine
+    board: DocumentPrinterWardenCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocWardenArrest
+    - DocWardenSentenceReport
+    - DocWardenParole
+    - DocSecCommunityService
+    - DocSecPermit
+    - DocSecPersonnelSearch
+    - DocSecDepartmentSearch
+    - DocDepartmentalEquipment
+    - DocMemoWarden
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - DocLizardScare
+
+# Lawyer
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterLawyer
+  suffix: Lawyer
+  components:
+  - type: Machine
+    board: DocumentPrinterLawyerCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    # Memos
+    - DocMemoLawyer
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - DocLizardScare
+
+# Psychologist
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterPsych
+  suffix: Psychologist
+  components:
+  - type: Machine
+    board: DocumentPrinterPsychCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - DocMemoPsychologist
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - DocLizardScare
+
+# Non-departmental Non-job documents; Public documents; Civ/Service documents; Memos
+- type: entity
+  parent: BaseDocumentPrinter
+  id: DocumentPrinterPublic
+  suffix: Public Use
+  components:
+  - type: DocumentPrinter
+    availableDocuments:
+    # Memos
+    - DocMemoCaptain
+    - DocMemoCO
+    - DocMemoXO
+    - DocMemoHoS
+    - DocMemoWarden
+    - DocMemoDetective
+    - DocMemoGuard
+    - DocMemoCadet
+    - DocMemoCE
+    - DocMemoEngineer
+    - DocMemoTechAssistant
+    - DocMemoCMO
+    - DocMemoDoctor
+    - DocMemoChemist
+    - DocMemoMedIntern
+    - DocMemoPsychologist
+    - DocMemoQM
+    - DocMemoCargoTech
+    - DocMemoSalvager
+    - DocMemoSupplyAssistant
+    - DocMemoRD
+    - DocMemoScientist
+    - DocMemoResearchAssistant
+    - DocMemoHoP
+    - DocMemoBartender
+    - DocMemoChef
+    - DocMemoBotanist
+    - DocMemoServiceWorker
+    - DocMemoJanitor
+    - DocMemoMusician
+    - DocMemoClown
+    - DocMemoMime
+    - DocMemoLawyer
+    - DocMemoLibrarian
+    - DocMemoChaplain
+    - DocMemoReporter
+    - DocMemoPassenger
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - DocMemoError
+    - DocLizardScare
+    - DocMemoBorg

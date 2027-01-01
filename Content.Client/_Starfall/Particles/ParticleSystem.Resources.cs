@@ -77,7 +77,7 @@ public sealed partial class ParticleSystem
             if (!modified.Contains(emitter.Proto.ID))
                 continue;
 
-            if (!_protoManager.TryIndex<ParticleEffectPrototype>(emitter.Proto.ID, out var prototype))
+            if (!ProtoMan.TryIndex<ParticleEffectPrototype>(emitter.Proto.ID, out var prototype))
             {
                 // Let already-spawned particles finish, but do not keep emitting from a prototype
                 // that vanished underneath us. Hot reload is spooky enough without ghost emitters. =^..^=

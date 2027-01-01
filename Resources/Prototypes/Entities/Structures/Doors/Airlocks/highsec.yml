@@ -131,3 +131,10 @@
     tags:
       - HighSecDoor
       # This tag is used to nagivate the Airlock construction graph. It's needed because this construction graph is shared between Airlock, AirlockGlass, and HighSecDoor
+  # Start Dusk Change: Machine hit sparks
+  - type: SparkOnHit
+    effect: DuskSparks
+    minDamage: 4
+    sound:
+      collection: sparks
+  # End Dusk Change

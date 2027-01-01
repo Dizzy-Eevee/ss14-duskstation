@@ -1,0 +1,64 @@
+# Memos
+- type: document
+  id: DocMemoBartender
+  name: doc-memo-bartender-name
+  description: doc-memo-bartender-desc
+  category: DocCatMisc
+  paperPrototype: Paper
+  contentFileName: Memo_Bartender.txt
+
+- type: document
+  id: DocMemoChef
+  name: doc-memo-chef-name
+  description: doc-memo-chef-desc
+  category: DocCatMisc
+  paperPrototype: Paper
+  contentFileName: Memo_Chef.txt
+
+- type: document
+  id: DocMemoBotanist
+  name: doc-memo-botanist-name
+  description: doc-memo-botanist-desc
+  category: DocCatMisc
+  paperPrototype: Paper
+  contentFileName: Memo_Botanist.txt
+
+- type: document
+  id: DocMemoServiceWorker
+  name: doc-memo-service-worker-name
+  description: doc-memo-service-worker-desc
+  category: DocCatMisc
+  paperPrototype: Paper
+  contentFileName: Memo_ServiceWorker.txt
+
+- type: document
+  id: DocMemoJanitor
+  name: doc-memo-janitor-name
+  description: doc-memo-janitor-desc
+  category: DocCatMisc
+  paperPrototype: Paper
+  contentFileName: Memo_Janitor.txt
+
+- type: document
+  id: DocMemoMusician
+  name: doc-memo-musician-name
+  description: doc-memo-musician-desc
+  category: DocCatMisc
+  paperPrototype: Paper
+  contentFileName: Memo_Musician.txt
+
+- type: document
+  id: DocMemoClown
+  name: doc-memo-clown-name
+  description: doc-memo-clown-desc
+  category: DocCatMisc
+  paperPrototype: Paper
+  contentFileName: Memo_Clown.txt
+
+- type: document
+  id: DocMemoMime
+  name: doc-memo-mime-name
+  description: doc-memo-mime-desc
+  category: DocCatMisc
+  paperPrototype: Paper
+  contentFileName: Memo_Mime.txt

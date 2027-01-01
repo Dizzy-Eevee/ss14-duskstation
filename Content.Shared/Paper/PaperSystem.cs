@@ -12,6 +12,14 @@ using Robust.Shared.Audio.Systems;
 using static Content.Shared.Paper.PaperComponent;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
+// Dusk Change Start - RMC/Forky - Fillable Paperwork
+using Content.Shared.IdentityManagement;
+using Content.Shared.IdentityManagement.Components;
+using Content.Shared.Mind.Components;
+using Content.Shared.Roles;
+using Content.Shared.Access.Systems;
+using Content.Shared.Mind;
+// Dusk Change End
 
 namespace Content.Shared.Paper;
 
@@ -27,6 +35,10 @@ public sealed class PaperSystem : EntitySystem
     [Dependency] private readonly SharedUserInterfaceSystem _uiSystem = default!;
     [Dependency] private readonly MetaDataSystem _metaSystem = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;
+    [Dependency] private IdentitySystem _identitySystem = default!; // Dusk Change - RMC/Forky - Fillable Paperwork
+    [Dependency] private SharedIdCardSystem _idCard = default!; // Dusk Change - RMC/Forky - Fillable Paperwork
+    [Dependency] private SharedMindSystem _mind = default!; // Dusk Change - RMC/Forky - Fillable Paperwork
+    [Dependency] private SharedRoleSystem _role = default!; // Dusk Change - RMC/Forky - Fillable Paperwork
 
     private static readonly ProtoId<TagPrototype> WriteIgnoreStampsTag = "WriteIgnoreStamps";
     private static readonly ProtoId<TagPrototype> WriteTag = "Write";
@@ -47,6 +59,7 @@ public sealed class PaperSystem : EntitySystem
         SubscribeLocalEvent<RandomPaperContentComponent, MapInitEvent>(OnRandomPaperContentMapInit);
 
         SubscribeLocalEvent<ActivateOnPaperOpenedComponent, PaperWriteEvent>(OnPaperWrite);
+        SubscribeLocalEvent<PaperComponent, PaperSignatureRequestMessage>(OnSignatureRequest); // Dusk Change - RMC/Forky - Fillable Paperwork
 
         _paperQuery = GetEntityQuery<PaperComponent>();
     }
@@ -250,6 +263,16 @@ public sealed class PaperSystem : EntitySystem
         if (!entity.Comp.StampedBy.Contains(stampInfo))
         {
             entity.Comp.StampedBy.Add(stampInfo);
+
+        // Dusk Change Start - RMC/Forky - Fillable Paperwork
+            // Clean unfilled form and signature tags when stamping to finalize the document
+            var cleanedContent = CleanUnfilledTags(entity.Comp.Content);
+            if (cleanedContent != entity.Comp.Content)
+            {
+                SetContent(entity, cleanedContent);
+            }
+        // Dusk Change End
+
             Dirty(entity);
             if (entity.Comp.StampState == null && TryComp<AppearanceComponent>(entity, out var appearance))
             {
@@ -308,6 +331,105 @@ public sealed class PaperSystem : EntitySystem
     {
         _uiSystem.SetUiState(entity.Owner, PaperUiKey.Key, new PaperBoundUserInterfaceState(entity.Comp.Content, entity.Comp.StampedBy, entity.Comp.Mode));
     }
+
+// Dusk Change Start - RMC/Forky - Fillable Paperwork
+    private void OnSignatureRequest(Entity<PaperComponent> entity, ref PaperSignatureRequestMessage args)
+    {
+        var signature = GetPlayerSignature(args.Actor);
+        var newText = ReplaceNthSignatureTag(entity.Comp.Content, args.SignatureIndex, signature);
+        SetContent(entity, newText);
+
+        _adminLogger.Add(LogType.Chat, LogImpact.Low,
+            $"{ToPrettyString(args.Actor):player} signed {ToPrettyString(entity):entity} with signature: {signature}");
+    }
+
+    /// <summary>
+    /// Gets the player's signature using the identity system, including rank, name, and role.
+    /// </summary>
+    private string GetPlayerSignature(EntityUid player)
+    {
+        var name = string.Empty;
+        var role = string.Empty;
+
+        // Find ID card and use name/role from it
+        if (_idCard.TryFindIdCard(player, out var idCard))
+        {
+            name = idCard.Comp.FullName;
+            role = idCard.Comp.LocalizedJobTitle;
+        }
+
+        // Fall back mind name if ID card name is null
+        if (string.IsNullOrEmpty(name))
+        {
+            if (_mind.TryGetMind(player, out _, out var mind))
+                name = mind.CharacterName;
+        }
+
+        // Fall back to mind role if ID card role is null
+        if (string.IsNullOrEmpty(role))
+        {
+            if (_mind.TryGetMind(player, out var mind, out _))
+            {
+                var roleInfo = _role.MindGetAllRoleInfo((mind, null));
+                if (roleInfo.Count > 0)
+                {
+                    role = Loc.GetString(roleInfo[0].Name);
+                }
+            }
+        }
+
+        var signature = "";
+        if (!string.IsNullOrEmpty(role))
+        {
+            signature = $"{name}, {role}";
+        }
+        else
+        {
+            signature = $"{name}"; // This being blank requires you to be signing a paper without a mind component. If you do that, congratulations...??
+        }
+
+        return signature;
+    }
+
+    /// <summary>
+    /// Replaces the nth occurrence of [signature] tag with replacement text.
+    /// </summary>
+    private static string ReplaceNthSignatureTag(string text, int index, string replacement)
+    {
+        const string signatureTag = "[signature]";
+        var currentIndex = 0;
+        var pos = 0;
+
+        while (pos < text.Length)
+        {
+            var foundPos = text.IndexOf(signatureTag, pos);
+            if (foundPos == -1) break;
+
+            if (currentIndex == index)
+            {
+                return text.Substring(0, foundPos) + replacement + text.Substring(foundPos + signatureTag.Length);
+            }
+
+            currentIndex++;
+            pos = foundPos + signatureTag.Length;
+        }
+
+        return text;
+    }
+
+    /// <summary>
+    /// Removes any unfilled [form] and [signature] tags, and converts [check] tags to ☐.
+    /// Called when the paper is stamped to finalize the document.
+    /// </summary>
+    /// <param name="text">The paper text to clean</param>
+    /// <returns>Text with unfilled tags cleaned</returns>
+    private static string CleanUnfilledTags(string text)
+    {
+        return text.Replace("[form]", string.Empty)
+                  .Replace("[signature]", string.Empty)
+                  .Replace("[check]", "☐");
+    }
+// Dusk Change End
 }
 
 /// <summary>

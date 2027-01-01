@@ -1,0 +1,25 @@
+# Departmental Equipment Permit
+[color=#1b67a5]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+   [color=#0000]░[/color][color=#b5294e]█▄▄█[/color][color=#0000]░[/color]   [head=2]NANOTRASEN[/head]
+   [color=#b5294e]██▄▄██[/color]   [color=#b5294e][head=3]SECURITY DEPARTMENT[/head][/color]
+   [color=#b5294e]▀█▄▄█▀[/color]   [head=3]Departmental Equipment Permit[/head]
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄[/color]
+
+[bold]Permit Holder:[/bold] [signature]
+[bold]Issuing Personnel:[/bold] [form]
+[bold]Item:[/bold] [form]
+
+[bold]Permissions Granted:[/bold]
+[bullet/]Produce [check]
+[bullet/]Store [check]
+[bullet/]Utilize [check]
+[bullet/]Supply [check]
+
+[bold]Further Terms:[/bold]
+[bullet/][form]
+[bullet/][form]
+[bullet/][form]
+
+[italic]I, [signature], understand that if I violate the terms of this permit, my contraband will be seized and I may be charged with [bolditalic]Failure to Comply[/bolditalic].[/italic]
+
+[italic]This permit is only valid when stamped by the Relevant Authority.[/italic]

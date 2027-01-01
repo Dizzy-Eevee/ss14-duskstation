@@ -241,3 +241,4 @@
   - type: StunVisuals
   - type: FootprintOwner # Dusk Change: starcup footprints
   - type: Internals # Dusk Change: Moved from BaseSpeciesMob
+  - type: SetExamine # Dusk - Umbra Change, all species can set additional examine text.
