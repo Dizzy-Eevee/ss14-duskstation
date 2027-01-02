@@ -96,11 +96,11 @@
     layers:
     - state: default
     - state: stripe_top
-      color: *color-supply-top
+      color: &color-supply-top "#b18644"
     - state: stripe_bottom
-      color: *color-supply-bottom
+      color: &color-supply-bottom "#5b4523"
     - sprite: &imp-icon-rsi _Impstation/Interface/Misc/job_icons.rsi
-      offset: *icon-offset
+      offset: &icon-offset -0.09375, 0.0625
       state: Courier
   - type: IdCard
     jobTitle: job-name-alt-courier
