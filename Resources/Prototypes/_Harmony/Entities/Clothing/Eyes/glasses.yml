@@ -16,6 +16,10 @@
     - WhitelistChameleon
   - type: IdentityBlocker
     coverage: EYES
+  # Start Dusk Change: Re-add these from ShowSecurityIcons
+  - type: ShowCriminalRecordIcons
+  - type: ShowContrabandDetails
+  # End Dusk Change
 
 - type: entity
   parent: [ClothingEyesBase, BaseCargoContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp

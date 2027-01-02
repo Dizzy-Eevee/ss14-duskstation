@@ -252,6 +252,10 @@
     - Antagonists
   - type: IdentityBlocker
     coverage: EYES
+  # Start Dusk Change: Re-add these from ShowSecurityIcons
+  - type: ShowCriminalRecordIcons
+  - type: ShowContrabandDetails
+  # End Dusk Change
 
 - type: entity
   parent: [ClothingEyesBase, BaseCommandContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
@@ -369,3 +373,7 @@
     tags:
     - HamsterWearable
     - WhitelistChameleon
+  # Start Dusk Change: Re-add these from ShowSecurityIcons
+  - type: ShowCriminalRecordIcons
+  - type: ShowContrabandDetails
+  # End Dusk Change
