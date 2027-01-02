@@ -91,6 +91,7 @@ job-name-alt-professor = Professor
 job-name-alt-researcher = Researcher
 job-name-alt-xenoarcheologist = Xenoarcheologist
 job-name-alt-lab-technician = Lab Technician
+job-name-alt-anomalist = Anomalist
 job-name-alt-roboticist = Roboticist
 job-name-alt-senior-researcher = Senior Researcher
 

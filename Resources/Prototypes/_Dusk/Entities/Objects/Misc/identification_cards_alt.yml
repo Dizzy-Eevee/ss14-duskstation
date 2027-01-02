@@ -431,6 +431,14 @@
 
 - type: entity
   parent: ResearchIDCard
+  id: ResearchIDCardAnomalist
+  name: anomalist ID card
+  components:
+  - type: IdCard
+    jobTitle: job-name-alt-anomalist
+
+- type: entity
+  parent: ResearchIDCard
   id: ResearchIDCardRoboticist
   name: roboticist ID card
   components:

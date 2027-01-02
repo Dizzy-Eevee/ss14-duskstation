@@ -519,6 +519,14 @@
 
 - type: entity
   parent: SciencePDA 
+  id: SciencePDAAnomalist
+  name: anomalist PDA
+  components:
+  - type: Pda
+    id: ResearchIDCardAnomalist
+
+- type: entity
+  parent: SciencePDA 
   id: SciencePDARoboticist
   name: roboticist PDA
   components:

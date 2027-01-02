@@ -254,6 +254,11 @@
     id: SciencePDALabTech
 
 - type: loadout
+  id: SciencePDAAnomalist
+  equipment:
+    id: SciencePDAAnomalist
+
+- type: loadout
   id: SciencePDARoboticist
   equipment:
     id: SciencePDARoboticist
