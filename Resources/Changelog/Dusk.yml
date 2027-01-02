@@ -3174,4 +3174,15 @@
   id: 335
   time: '2027-01-02T04:22:54.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/520
+- author: Dizzy-Eevee, princesspengy, deltanedas
+  changes:
+  - message: All jobs now have alternate PDAs available in their loadouts which give
+      alternative titles. Except Mime and Zookeeper. I didn't have any ideas for those
+      two I'm so sorry
+    type: Add
+  - message: Senior PDAs now give an appropriate title.
+    type: Tweak
+  id: 336
+  time: '2027-01-02T05:45:34.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/521
 Order: -1
