@@ -944,7 +944,6 @@
   name: loadout-group-cargo-technician-id
   loadouts:
   - CargoTechnicianPDA
-  - SeniorCourierPDA
   # Start Dusk Change: More PDAs
   - CargoPDADeckWorker
   - CargoPDAInventoryAssociate
@@ -952,6 +951,7 @@
   - CargoPDAMailCarrier
   - CargoPDAPilot
   # End Dusk Change
+  - SeniorCourierPDA
 
 - type: loadoutGroup
   id: CargoTechnicianJobTrinkets
@@ -1108,12 +1108,12 @@
   name: loadout-group-station-engineer-id
   loadouts:
   - StationEngineerPDA
-  - SeniorEngineerPDA
   # Start Dusk Change: More PDAs
   - EngineerPDAElectrician
   - EngineerPDAMechanic
   - EngineerPDAArchitect
   # End Dusk Change
+  - SeniorEngineerPDA
 
 - type: loadoutGroup
   id: StationEngineerJobTrinkets
@@ -1295,13 +1295,13 @@
   name: loadout-group-scientist-id
   loadouts:
   - ScientistPDA
-  - SeniorResearcherPDA
   # Start Dusk Change: More PDAs
   - SciencePDAResearcher
   - SciencePDAXenoarcheologist
   - SciencePDALabTech
   - SciencePDARoboticist
   # End Dusk Change
+  - SeniorResearcherPDA
 
 - type: loadoutGroup
   id: ScientistJobTrinkets
@@ -1478,6 +1478,9 @@
   name: loadout-group-security-id
   loadouts:
   - SecurityPDA
+  # Start Dusk Change: More PDAs
+  - SecurityPDAPeacekeeper
+  # End Dusk Change
   - SeniorOfficerPDA
 
 - type: loadoutGroup

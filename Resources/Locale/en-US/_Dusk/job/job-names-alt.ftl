@@ -145,11 +145,14 @@ job-name-alt-busker = Busker
 
 job-name-alt-waiter = Waiter
 job-name-alt-stagehand = Stagehand
+
+# Zookeeper
+
+# Boxer
+
 job-name-alt-martial-artist = Martial Artist
 job-name-alt-wrestler = Wrestler
 job-name-alt-physical-trainer = Physical Trainer
-
-# Zookeeper
 
 # Chaplain
 

@@ -260,13 +260,6 @@
   - DetectivePDAInspector
 
 - type: loadoutGroup
-  id: SecurityGuardPDA
-  name: loadout-group-security-guard-id
-  loadouts:
-  - SecurityPDA
-  - SecurityPDAPeacekeeper
-
-- type: loadoutGroup
   id: QMPDA
   name: loadout-group-qm-id
   loadouts:
