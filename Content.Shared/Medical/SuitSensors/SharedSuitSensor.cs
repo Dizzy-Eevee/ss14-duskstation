@@ -29,7 +29,7 @@ public sealed class SuitSensorStatus
     public int? TotalDamageThreshold;
     public float? DamagePercentage => TotalDamageThreshold == null || TotalDamage == null ? null : TotalDamage / (float) TotalDamageThreshold;
     public NetCoordinates? Coordinates;
-    public string? SpritePath;
+    public string? SpritePath; // Dusk Change: Allow overriding crew monitor status icon
 }
 
 [Serializable, NetSerializable]
@@ -71,7 +71,7 @@ public static class SuitSensorConstants
 
     ///Used by the CrewMonitoringServerSystem to send the status of all connected suit sensors to each crew monitor
     public const string NET_STATUS_COLLECTION = "suit-status-collection";
-    public const string NET_SPRITE_PATH = "spritePath";
+    public const string NET_SPRITE_PATH = "spritePath"; // Dusk Change: Allow overriding crew monitor status icon
 }
 
 [Serializable, NetSerializable]

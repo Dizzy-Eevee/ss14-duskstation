@@ -231,30 +231,15 @@ public sealed partial class CrewMonitoringWindow : FancyWindow
             // Start Dusk Change: Allow entities to set a custom sprite path for crew monitoring status
             // Specify texture for the user status icon
             //var specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Alerts/human_crew_monitoring.rsi"), "alive");
-
-            //if (!sensor.IsAlive)
-            //{
-            //    specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Alerts/human_crew_monitoring.rsi"), "dead");
-            //}
-
-            //else if (sensor.DamagePercentage != null)
-            //{
-            //    var index = MathF.Round(4f * sensor.DamagePercentage.Value);
-
-            //    if (index >= 5)
-            //        specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Alerts/human_crew_monitoring.rsi"), "critical");
-
-            //    else
-            //        specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Alerts/human_crew_monitoring.rsi"), "health" + index);
-            //}
             ResPath spritePath = new ResPath("Interface/Alerts/human_crew_monitoring.rsi");
             if (sensor.SpritePath != null)
                 spritePath = new ResPath(sensor.SpritePath);
             var specifier = new SpriteSpecifier.Rsi(spritePath, "alive");
+            // End Dusk Change
 
             if (!sensor.IsAlive)
             {
-                specifier = new SpriteSpecifier.Rsi(spritePath, "dead");
+                specifier = new SpriteSpecifier.Rsi(spritePath, "dead"); // Dusk Change: new ResPath("Interface/Alerts/human_crew_monitoring.rsi")  -> spritePath
             }
 
             else if (sensor.DamagePercentage != null)
@@ -262,10 +247,10 @@ public sealed partial class CrewMonitoringWindow : FancyWindow
                 var index = MathF.Round(4f * sensor.DamagePercentage.Value);
 
                 if (index >= 5)
-                    specifier = new SpriteSpecifier.Rsi(spritePath, "critical");
+                    specifier = new SpriteSpecifier.Rsi(spritePath, "critical"); // Dusk Change: new ResPath("Interface/Alerts/human_crew_monitoring.rsi")  -> spritePath
 
                 else
-                    specifier = new SpriteSpecifier.Rsi(spritePath, "health" + index);
+                    specifier = new SpriteSpecifier.Rsi(spritePath, "health" + index); // Dusk Change: new ResPath("Interface/Alerts/human_crew_monitoring.rsi")  -> spritePath
             }
 
             // Status icon
