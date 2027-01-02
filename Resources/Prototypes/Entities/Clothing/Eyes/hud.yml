@@ -32,6 +32,7 @@
   parent: ClothingEyesHudBase
   id: ClothingEyesHudDiagnostic
   name: diagnostic hud
+  suffix: DO NOT MAP # Dusk Change: Kill health huds
   description: A heads-up display capable of analyzing the integrity and status of robotics and exosuits. Made out of see-borg-ium.
   components:
   - type: Sprite

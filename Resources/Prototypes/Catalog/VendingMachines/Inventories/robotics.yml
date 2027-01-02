@@ -4,8 +4,10 @@
     CableApcStack: 4
     SciFlash: 4
     ProximitySensor: 3
-    ClothingEyesHudDiagnostic: 2
-    ClothingEyesEyepatchHudDiag: 2
+    # Start Dusk Change: Kill health huds
+    #ClothingEyesHudDiagnostic: 2
+    #ClothingEyesEyepatchHudDiag: 2
+    # End Dusk Change
     RemoteSignaller: 3
     Igniter: 3 # its more ordnance but yeah
     HandheldHealthAnalyzer: 3
