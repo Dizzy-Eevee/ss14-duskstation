@@ -12,7 +12,7 @@
   supervisors: job-supervisors-rd
   access:
   - Research
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
 
 - type: startingGear
   id: ScientistGear

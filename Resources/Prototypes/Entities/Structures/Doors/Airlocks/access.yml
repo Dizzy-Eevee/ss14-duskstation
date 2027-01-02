@@ -871,32 +871,34 @@
       board: [ DoorElectronicsNukeop ]
 
 # Maintenance Hatches
-- type: entity
-  parent: AirlockMaint
-  id: AirlockMaintLocked
-  suffix: Locked
-  components:
-  - type: ContainerFill
-    containers:
-      board: [ DoorElectronicsMaintenance ]
-
-- type: entity
-  parent: AirlockXeno
-  id: AirlockXenoMaintLocked
-  suffix: Maintenance, Locked
-  components:
-  - type: ContainerFill
-    containers:
-      board: [ DoorElectronicsMaintenance ]
-
-- type: entity
-  parent: AirlockMaintGlass
-  id: AirlockMaintGlassLocked
-  suffix: Locked
-  components:
-  - type: ContainerFill
-    containers:
-      board: [ DoorElectronicsMaintenance ]
+# Start Dusk Change: Kill maints access level
+#- type: entity
+#  parent: AirlockMaint
+#  id: AirlockMaintLocked
+#  suffix: Locked
+#  components:
+#  - type: ContainerFill
+#    containers:
+#      board: [ DoorElectronicsMaintenance ]
+#
+#- type: entity
+#  parent: AirlockXeno
+#  id: AirlockXenoMaintLocked
+#  suffix: Maintenance, Locked
+#  components:
+#  - type: ContainerFill
+#    containers:
+#      board: [ DoorElectronicsMaintenance ]
+#
+#- type: entity
+#  parent: AirlockMaintGlass
+#  id: AirlockMaintGlassLocked
+#  suffix: Locked
+#  components:
+#  - type: ContainerFill
+#    containers:
+#      board: [ DoorElectronicsMaintenance ]
+# End Dusk Change
 
 - type: entity
   parent: AirlockSalvageLocked
@@ -1294,11 +1296,13 @@
     containers:
       board: [ DoorElectronicsSyndicateAgent ]
 
-- type: entity
-  parent: AirlockHatchMaintenance
-  id: AirlockHatchMaintenanceLocked
-  suffix: Locked
-  components:
-  - type: ContainerFill
-    containers:
-      board: [ DoorElectronicsMaintenance ]
+# Start Dusk Change: Kill maints access level
+#- type: entity
+#  parent: AirlockHatchMaintenance
+#  id: AirlockHatchMaintenanceLocked
+#  suffix: Locked
+#  components:
+#  - type: ContainerFill
+#    containers:
+#      board: [ DoorElectronicsMaintenance ]
+# End Dusk Change

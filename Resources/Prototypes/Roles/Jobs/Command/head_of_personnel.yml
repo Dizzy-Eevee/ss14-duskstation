@@ -46,7 +46,7 @@
   - HeadOfPersonnel
   - Bar
   - Service
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - Janitor
   - Theatre
   - Kitchen

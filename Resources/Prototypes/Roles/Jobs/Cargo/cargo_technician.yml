@@ -14,7 +14,7 @@
   supervisors: job-supervisors-qm
   access:
   - Cargo
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   extendedAccess:
   - Salvage
   special:
