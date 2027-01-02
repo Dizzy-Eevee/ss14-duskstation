@@ -33,7 +33,7 @@
   - Brig
   - Security
   - Armory
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - External
   - Detective
   - Cryogenics

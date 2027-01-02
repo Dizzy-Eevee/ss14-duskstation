@@ -159,7 +159,7 @@
 - entity: RailingRound
   assignments:
   - 5: 9
-- entity: AirlockMaintLocked
+- entity: AirlockMaint # Dusk Change: AirlockMaintLocked -> AirlockMaint | Kill maints access
   assignments:
   - 6: 0
 - entity: AirlockGlass

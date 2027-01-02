@@ -978,7 +978,7 @@
   components:
   - type: Access
     tags:
-    - Maintenance
+    #- Maintenance # Dusk Change: Kill maints access level
     - SyndicateAgent
   - type: AgentIDCard
   - type: UIRequiresLock
@@ -1006,7 +1006,7 @@
   components:
   - type: Access
     tags:
-    - Maintenance
+    #- Maintenance # Dusk Change: Kill maints access level
     - SyndicateAgent
     - NuclearOperative
 
@@ -1108,9 +1108,11 @@
   - type: AgentIDCard
   - type: IdCard
     jobIcon: JobIconNinja
-  - type: Access
-    tags:
-    - Maintenance
+  # Start Dusk Change: Kill maints access level
+  #- type: Access
+  #  tags:
+  #  - Maintenance
+  # End Dusk Change
 
 - type: entity
   parent: [ IDCardStandard, BaseMajorContraband ]
@@ -1157,7 +1159,7 @@
     tags:
     - Wizard
     - External
-    - Maintenance
+    #- Maintenance # Dusk Change: Kill maints access level
   - type: IdCard
     jobIcon: JobIconWizard
 

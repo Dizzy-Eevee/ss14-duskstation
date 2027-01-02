@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.6
+  engineVersion: 276.0.10
   forkId: ""
   forkVersion: ""
-  time: 11/30/2026 00:09:21
-  entityCount: 24979
+  time: 12/30/2026 04:31:35
+  entityCount: 24977
 maps:
 - 1
 grids:
@@ -71088,7 +71088,7 @@ entities:
       parent: 2
 - proto: CrateNPCHamlet
   entities:
-  - uid: 20764
+  - uid: 10226
     components:
     - type: Transform
       pos: -16.5,-50.5
@@ -77936,6 +77936,76 @@ entities:
       rot: 1.5707963267948966 rad
       pos: -31.5,-3.5
       parent: 2
+- proto: DocumentPrinterBridge
+  entities:
+  - uid: 8664
+    components:
+    - type: Transform
+      pos: -20.5,-51.5
+      parent: 2
+- proto: DocumentPrinterEngi
+  entities:
+  - uid: 6883
+    components:
+    - type: Transform
+      pos: -12.5,-15.5
+      parent: 2
+- proto: DocumentPrinterHoP
+  entities:
+  - uid: 6940
+    components:
+    - type: Transform
+      pos: -16.5,-46.5
+      parent: 2
+- proto: DocumentPrinterLawyer
+  entities:
+  - uid: 7097
+    components:
+    - type: Transform
+      pos: 28.5,13.5
+      parent: 2
+- proto: DocumentPrinterMedical
+  entities:
+  - uid: 6355
+    components:
+    - type: Transform
+      pos: -31.5,-25.5
+      parent: 2
+- proto: DocumentPrinterPsych
+  entities:
+  - uid: 6362
+    components:
+    - type: Transform
+      pos: -40.5,-55.5
+      parent: 2
+- proto: DocumentPrinterPublic
+  entities:
+  - uid: 6575
+    components:
+    - type: Transform
+      pos: 20.5,-37.5
+      parent: 2
+- proto: DocumentPrinterScience
+  entities:
+  - uid: 6137
+    components:
+    - type: Transform
+      pos: 21.5,-27.5
+      parent: 2
+- proto: DocumentPrinterSupply
+  entities:
+  - uid: 6290
+    components:
+    - type: Transform
+      pos: 1.5,16.5
+      parent: 2
+- proto: DocumentPrinterWarden
+  entities:
+  - uid: 6368
+    components:
+    - type: Transform
+      pos: -29.5,-5.5
+      parent: 2
 - proto: DogBed
   entities:
   - uid: 7547
@@ -79791,35 +79861,10 @@ entities:
     - type: Transform
       pos: 37.5,-40.5
       parent: 2
-  - uid: 6883
-    components:
-    - type: Transform
-      pos: 1.5,16.5
-      parent: 2
-  - uid: 10226
-    components:
-    - type: Transform
-      pos: -31.5,-25.5
-      parent: 2
-  - uid: 10401
-    components:
-    - type: Transform
-      pos: -40.5,-55.5
-      parent: 2
-  - uid: 12067
-    components:
-    - type: Transform
-      pos: -29.5,-5.5
-      parent: 2
   - uid: 14148
     components:
     - type: Transform
       pos: -47.5,-43.5
-      parent: 2
-  - uid: 15563
-    components:
-    - type: Transform
-      pos: 20.5,-37.5
       parent: 2
   - uid: 23380
     components:
@@ -79833,44 +79878,11 @@ entities:
       parent: 2
 - proto: filingCabinetRandom
   entities:
-  - uid: 6355
-    components:
-    - type: Transform
-      pos: -16.72891,-46.37863
-      parent: 2
-  - uid: 6362
-    components:
-    - type: Transform
-      pos: -16.21824,-46.39948
-      parent: 2
   - uid: 12328
     components:
     - type: Transform
       pos: -44.5,-0.5
       parent: 2
-- proto: filingCabinetTallRandom
-  entities:
-  - uid: 8664
-    components:
-    - type: Transform
-      pos: 28.608572,13.505003
-      parent: 2
-    - type: Pullable
-      prevFixedRotation: True
-  - uid: 13259
-    components:
-    - type: Transform
-      pos: 28.18472,13.505003
-      parent: 2
-    - type: Pullable
-      prevFixedRotation: True
-  - uid: 23697
-    components:
-    - type: Transform
-      pos: 19.504175,-27.286606
-      parent: 2
-    - type: Pullable
-      prevFixedRotation: True
 - proto: FireAlarm
   entities:
   - uid: 1667
@@ -121542,11 +121554,6 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -21.5,-37.5
       parent: 2
-  - uid: 23696
-    components:
-    - type: Transform
-      pos: 21.5,-27.5
-      parent: 2
 - proto: PaperCNCSheet
   entities:
   - uid: 5996
@@ -143073,11 +143080,6 @@ entities:
     components:
     - type: Transform
       pos: 17.5,15.5
-      parent: 2
-  - uid: 23695
-    components:
-    - type: Transform
-      pos: 21.5,-27.5
       parent: 2
   - uid: 24074
     components:

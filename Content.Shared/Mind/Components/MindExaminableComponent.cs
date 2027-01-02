@@ -14,8 +14,16 @@ public sealed partial class MindExaminableComponent : Component
     /// <summary>
     /// The state the mind is currently in.
     /// </summary>
-    [DataField, AutoNetworkedField]
+    [ViewVariables, AutoNetworkedField] // Dusk Change: DataField -> ViewVariables | This field has no reasosn to be exposed to YAML, and it causes test failures if it is.
     public MindState State = MindState.None;
+
+    // Start Dusk Change: Prefix field for customizing SSD text
+    /// <summary>
+    /// The prefix for examine LocIds. See <see cref="MindExamineSystem"/> for specific strings.
+    /// </summary>
+    [DataField]
+    public string Prefix = "";
+    // End Dusk Change
 }
 
 /// <summary>

@@ -19,7 +19,7 @@
   access:
   - Security
   - Brig
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - Detective
   - Cryogenics
   - External

@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.6
+  engineVersion: 276.0.14
   forkId: ""
   forkVersion: ""
-  time: 11/30/2026 00:14:50
-  entityCount: 29525
+  time: 01/01/2027 09:49:06
+  entityCount: 29524
 maps:
 - 1
 grids:
@@ -23686,7 +23686,7 @@ entities:
   - uid: 1587
     components:
     - type: Transform
-      pos: 40.315964,25.408827
+      pos: 41.277424,25.723507
       parent: 2
 - proto: BoxFolderGrey
   entities:
@@ -23761,7 +23761,7 @@ entities:
   - uid: 1601
     components:
     - type: Transform
-      pos: 40.295128,25.700695
+      pos: 41.464924,25.629692
       parent: 2
   - uid: 1602
     components:
@@ -23866,7 +23866,7 @@ entities:
   - uid: 1621
     components:
     - type: Transform
-      pos: 40.326378,25.57561
+      pos: 41.25659,25.483757
       parent: 2
   - uid: 1622
     components:
@@ -23950,7 +23950,7 @@ entities:
   - uid: 1635
     components:
     - type: Transform
-      pos: 37.48523,-3.3799808
+      pos: 33.952663,-15.548931
       parent: 2
   - uid: 1636
     components:
@@ -65270,7 +65270,7 @@ entities:
   - uid: 9640
     components:
     - type: Transform
-      pos: 33.710293,-15.570732
+      pos: 33.671413,-15.444692
       parent: 2
   - uid: 9641
     components:
@@ -65411,7 +65411,7 @@ entities:
   - uid: 9663
     components:
     - type: Transform
-      pos: 39.30488,21.515804
+      pos: 38.26484,23.56103
       parent: 2
 - proto: ClothingHeadHatCardborg
   entities:
@@ -70264,7 +70264,7 @@ entities:
   - uid: 10446
     components:
     - type: Transform
-      pos: -12.437257,5.6942577
+      pos: -12.492231,6.104467
       parent: 2
   - uid: 10447
     components:
@@ -76953,13 +76953,78 @@ entities:
       rot: 3.141592653589793 rad
       pos: -49.5,-22.5
       parent: 2
-- proto: DogBed
+- proto: DocumentPrinterBridge
+  entities:
+  - uid: 24441
+    components:
+    - type: Transform
+      pos: -10.5,31.5
+      parent: 2
+- proto: DocumentPrinterEngi
+  entities:
+  - uid: 23803
+    components:
+    - type: Transform
+      pos: 37.5,-3.5
+      parent: 2
+- proto: DocumentPrinterHoP
+  entities:
+  - uid: 12048
+    components:
+    - type: Transform
+      pos: 16.5,-5.5
+      parent: 2
+- proto: DocumentPrinterLawyer
+  entities:
+  - uid: 22986
+    components:
+    - type: Transform
+      pos: 40.5,25.5
+      parent: 2
+- proto: DocumentPrinterMedical
+  entities:
+  - uid: 23856
+    components:
+    - type: Transform
+      pos: -8.5,5.5
+      parent: 2
+- proto: DocumentPrinterPsych
+  entities:
+  - uid: 24509
+    components:
+    - type: Transform
+      pos: 53.5,-5.5
+      parent: 2
+- proto: DocumentPrinterPublic
+  entities:
+  - uid: 17796
+    components:
+    - type: Transform
+      pos: -37.5,-5.5
+      parent: 2
+- proto: DocumentPrinterScience
+  entities:
+  - uid: 22985
+    components:
+    - type: Transform
+      pos: -77.5,-12.5
+      parent: 2
+- proto: DocumentPrinterSupply
+  entities:
+  - uid: 20500
+    components:
+    - type: Transform
+      pos: 14.5,-25.5
+      parent: 2
+- proto: DocumentPrinterWarden
   entities:
   - uid: 11606
     components:
     - type: Transform
       pos: 39.5,21.5
       parent: 2
+- proto: DogBed
+  entities:
   - uid: 11607
     components:
     - type: Transform
@@ -76999,6 +77064,11 @@ entities:
     components:
     - type: Transform
       pos: 3.5,32.5
+      parent: 2
+  - uid: 20492
+    components:
+    - type: Transform
+      pos: 38.5,23.5
       parent: 2
 - proto: DonkpocketBoxSpawner
   entities:
@@ -79558,13 +79628,6 @@ entities:
       parent: 2
     - type: FaxMachine
       name: Library
-  - uid: 12038
-    components:
-    - type: Transform
-      pos: -10.5,31.5
-      parent: 2
-    - type: FaxMachine
-      name: Bridge
   - uid: 12039
     components:
     - type: Transform
@@ -79614,6 +79677,13 @@ entities:
       parent: 2
     - type: FaxMachine
       name: Psychologist Office
+  - uid: 20487
+    components:
+    - type: Transform
+      pos: -11.5,31.5
+      parent: 2
+    - type: FaxMachine
+      name: Bridge
 - proto: FaxMachineCaptain
   entities:
   - uid: 12046
@@ -79623,11 +79693,6 @@ entities:
       parent: 2
 - proto: filingCabinetDrawerRandom
   entities:
-  - uid: 12048
-    components:
-    - type: Transform
-      pos: 16.5,-5.5
-      parent: 2
   - uid: 12049
     components:
     - type: Transform
@@ -120525,7 +120590,7 @@ entities:
   - uid: 17703
     components:
     - type: Transform
-      pos: -8.469379,6.1811876
+      pos: -11.503777,10.78065
       parent: 2
   - uid: 17704
     components:
@@ -121195,10 +121260,10 @@ entities:
       parent: 2
 - proto: HolopadServiceLibrary
   entities:
-  - uid: 17796
+  - uid: 20501
     components:
     - type: Transform
-      pos: -37.5,-5.5
+      pos: -36.5,-4.5
       parent: 2
 - proto: HolopadServiceNewsroom
   entities:
@@ -134616,7 +134681,7 @@ entities:
   - uid: 20233
     components:
     - type: Transform
-      pos: -20.508583,20.638847
+      pos: -20.514942,20.609867
       parent: 2
   - uid: 20234
     components:
@@ -136004,12 +136069,12 @@ entities:
   - uid: 20461
     components:
     - type: Transform
-      pos: 41.430546,25.617304
+      pos: 41.673256,26.088345
       parent: 2
   - uid: 20462
     components:
     - type: Transform
-      pos: 41.503464,25.731968
+      pos: 41.735756,25.8069
       parent: 2
   - uid: 20463
     components:
@@ -136134,11 +136199,6 @@ entities:
     - type: Transform
       pos: 13.5,-2.5
       parent: 2
-  - uid: 20487
-    components:
-    - type: Transform
-      pos: -11.5,31.5
-      parent: 2
   - uid: 20488
     components:
     - type: Transform
@@ -136160,11 +136220,6 @@ entities:
     components:
     - type: Transform
       pos: 28.5,32.5
-      parent: 2
-  - uid: 20492
-    components:
-    - type: Transform
-      pos: 40.5,25.5
       parent: 2
   - uid: 20493
     components:
@@ -136201,16 +136256,6 @@ entities:
     components:
     - type: Transform
       pos: 68.5,-4.5
-      parent: 2
-  - uid: 20500
-    components:
-    - type: Transform
-      pos: -77.5,-12.5
-      parent: 2
-  - uid: 20501
-    components:
-    - type: Transform
-      pos: 53.5,-5.5
       parent: 2
 - proto: PaperBin5
   entities:
@@ -136815,7 +136860,7 @@ entities:
   - uid: 20608
     components:
     - type: Transform
-      pos: -11.347679,10.228141
+      pos: -11.316277,10.123944
       parent: 2
   - uid: 20609
     components:
@@ -136915,12 +136960,12 @@ entities:
   - uid: 20625
     components:
     - type: Transform
-      pos: 53.68944,-4.7848997
+      pos: 53.745277,-4.423932
       parent: 2
   - uid: 20626
     components:
     - type: Transform
-      pos: 53.330067,-4.8161497
+      pos: 53.536945,-4.549019
       parent: 2
 - proto: PillCanisterBicaridine
   entities:
@@ -138246,11 +138291,6 @@ entities:
     - type: Transform
       pos: -78.5,-2.5
       parent: 2
-  - uid: 20838
-    components:
-    - type: Transform
-      pos: 38.5,23.5
-      parent: 2
   - uid: 20839
     components:
     - type: Transform
@@ -138591,6 +138631,11 @@ entities:
     - type: Transform
       pos: 11.5,-19.5
       parent: 2
+  - uid: 20918
+    components:
+    - type: Transform
+      pos: 36.5,23.5
+      parent: 2
 - proto: PottedPlantRandomPlastic
   entities:
   - uid: 20907
@@ -138646,6 +138691,11 @@ entities:
       parent: 2
 - proto: PowerCellRecharger
   entities:
+  - uid: 12038
+    components:
+    - type: Transform
+      pos: -12.5,5.5
+      parent: 2
   - uid: 20916
     components:
     - type: Transform
@@ -138657,11 +138707,6 @@ entities:
     - type: Transform
       rot: 1.5707963267948966 rad
       pos: -69.5,-7.5
-      parent: 2
-  - uid: 20918
-    components:
-    - type: Transform
-      pos: -8.5,5.5
       parent: 2
   - uid: 20919
     components:
@@ -138859,7 +138904,7 @@ entities:
   - uid: 20956
     components:
     - type: Transform
-      pos: 34.07853,-15.396623
+      pos: 34.55115,-15.47297
       parent: 2
 - proto: PowerDrill
   entities:
@@ -155443,10 +155488,10 @@ entities:
       parent: 2
 - proto: SpawnMobMcGriff
   entities:
-  - uid: 23856
+  - uid: 20838
     components:
     - type: Transform
-      pos: 39.5,21.5
+      pos: 38.5,23.5
       parent: 2
 - proto: SpawnMobMedibot
   entities:
@@ -159985,11 +160030,6 @@ entities:
     - type: Transform
       pos: -76.5,-12.5
       parent: 2
-  - uid: 24441
-    components:
-    - type: Transform
-      pos: -77.5,-12.5
-      parent: 2
   - uid: 24442
     components:
     - type: Transform
@@ -160324,11 +160364,6 @@ entities:
     components:
     - type: Transform
       pos: -75.5,-14.5
-      parent: 2
-  - uid: 24509
-    components:
-    - type: Transform
-      pos: 40.5,25.5
       parent: 2
   - uid: 24510
     components:
@@ -162620,11 +162655,6 @@ entities:
     - type: Transform
       pos: 36.5,16.5
       parent: 2
-  - uid: 24966
-    components:
-    - type: Transform
-      pos: 37.5,-3.5
-      parent: 2
   - uid: 24967
     components:
     - type: Transform
@@ -162676,11 +162706,6 @@ entities:
     components:
     - type: Transform
       pos: -8.5,6.5
-      parent: 2
-  - uid: 24977
-    components:
-    - type: Transform
-      pos: -8.5,5.5
       parent: 2
   - uid: 24978
     components:
@@ -162799,6 +162824,11 @@ entities:
       parent: 2
 - proto: TableWood
   entities:
+  - uid: 24098
+    components:
+    - type: Transform
+      pos: -11.5,31.5
+      parent: 2
   - uid: 25001
     components:
     - type: Transform
@@ -162919,11 +162949,6 @@ entities:
       rot: 3.141592653589793 rad
       pos: -3.5,-7.5
       parent: 2
-  - uid: 25022
-    components:
-    - type: Transform
-      pos: -11.5,31.5
-      parent: 2
   - uid: 25023
     components:
     - type: Transform
@@ -162941,11 +162966,6 @@ entities:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: 26.5,8.5
-      parent: 2
-  - uid: 25026
-    components:
-    - type: Transform
-      pos: -10.5,31.5
       parent: 2
   - uid: 25027
     components:
@@ -163413,12 +163433,6 @@ entities:
     - type: Transform
       rot: 1.5707963267948966 rad
       pos: 53.5,-4.5
-      parent: 2
-  - uid: 25110
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 53.5,-5.5
       parent: 2
   - uid: 25111
     components:
@@ -164727,7 +164741,7 @@ entities:
   - uid: 25297
     components:
     - type: Transform
-      pos: -8.319085,6.1215286
+      pos: -10.534849,6.000228
       parent: 2
 - proto: ToyFigurineQuartermaster
   entities:

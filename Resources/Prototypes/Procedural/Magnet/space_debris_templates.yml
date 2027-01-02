@@ -17,7 +17,7 @@
     - FloorSteel
     entities:
     - WallSolid
-    - AirlockMaintLocked
+    - AirlockMaint # Dusk Change: AirlockMaintLocked -> AirlockMaint | Kill maints access level
     - Girder
     - Girder
     - WallReinforced

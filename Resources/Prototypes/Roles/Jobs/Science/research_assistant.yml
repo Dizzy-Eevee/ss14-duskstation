@@ -14,7 +14,7 @@
   canBeAntag: false
   access:
   - Research
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   # Dusk Change Start - Learner Role Tweaks
   special:
   - !type:AddComponentSpecial

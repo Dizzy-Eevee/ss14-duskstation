@@ -18,7 +18,7 @@
   - Service
   - Lawyer
   - Brig
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
 
 - type: startingGear
   id: LawyerGear

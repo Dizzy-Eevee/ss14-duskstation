@@ -3056,4 +3056,72 @@
   id: 322
   time: '2026-12-30T01:31:52.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/515
+- author: BlueMoon059
+  changes:
+  - message: Added the ability to set a custom examine text, ported from Umbra.
+    type: Add
+  id: 323
+  time: '2027-01-01T00:46:11.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/523
+- author: Dizzy-Eevee
+  changes:
+  - message: 'Amber, Aspid, Atlas: Added document printers for each department, and
+      one for public use inside the library (in the hallway outside on Atlas, due
+      to the library''s size.)'
+    type: Add
+  id: 324
+  time: '2027-01-01T12:19:27.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/517
+- author: Dizzy-Eevee
+  changes:
+  - message: 'Barratry, Dove, Elkridge: Added document printers for each department,
+      and one for public use in the library.'
+    type: Tweak
+  id: 325
+  time: '2027-01-01T12:38:26.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/518
+- author: Dizzy-Eevee
+  changes:
+  - message: 'Jellyfish, Prime: Added document printers for each department, and one
+      for public use in the library.'
+    type: Add
+  id: 326
+  time: '2027-01-01T12:38:36.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/527
+- author: SomegnihT
+  changes:
+  - message: 'Mira, Omega, Packed: Added document printers for each department, and
+      one for public use in the library.'
+    type: Add
+  id: 327
+  time: '2027-01-01T19:13:35.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/522
+- author: SomegnihT
+  changes:
+  - message: The TEG's hot and cold loops in Elkridge now have a pump to pump gas
+      into them.
+    type: Add
+  - message: The south atmos APC in Elkridge is now connected with an LV wire.
+    type: Fix
+  id: 328
+  time: '2027-01-02T00:26:27.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/528
+- author: Dizzy-Eevee
+  changes:
+  - message: The maintenance access level has been removed. All maintenance access
+      doors are now fully unlocked.
+    type: Remove
+  id: 329
+  time: '2027-01-02T01:51:18.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/504
+- author: Dizzy-Eevee
+  changes:
+  - message: Examining brains will now indicate if the owner is SSD or catatonic.
+    type: Add
+  - message: IPCs and their brains now have unique examine text for being dead, SSD,
+      or catatonic.
+    type: Add
+  id: 330
+  time: '2027-01-02T01:57:26.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/508
 Order: -1

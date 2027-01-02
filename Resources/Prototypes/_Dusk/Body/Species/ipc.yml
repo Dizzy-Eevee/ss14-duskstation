@@ -339,6 +339,9 @@
       - Heat
       - Cold
       - Shock
+  - type: MindExaminable
+    prefix: ipc-
+  - type: SetExamine # Dusk - Umbra Change, all species can set additional examine text.
 
 - type: entity
   parent: OrganBase
@@ -461,6 +464,8 @@
          reagents:
          - ReagentId: GreyMatter
            Quantity: 5
+   - type: MindExaminable
+     prefix: ipc-brain-
 
 - type: entity
   parent: [OrganIPCVisual, OrganBaseEyes, OrganIPCInternal]

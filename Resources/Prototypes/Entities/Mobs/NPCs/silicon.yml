@@ -421,7 +421,7 @@
   - type: Access
     tags:
     - Cargo
-    - Maintenance
+    #- Maintenance # Dusk Change: Kill maints access level
     - Salvage
   - type: Dumpable
   - type: Storage

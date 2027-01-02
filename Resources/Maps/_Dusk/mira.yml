@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.6
+  engineVersion: 276.0.10
   forkId: ""
   forkVersion: ""
-  time: 11/30/2026 00:07:24
-  entityCount: 14337
+  time: 12/30/2026 22:00:25
+  entityCount: 14342
 maps:
 - 1
 grids:
@@ -5893,7 +5893,7 @@ entities:
   - uid: 4175
     components:
     - type: Transform
-      pos: 6.4980154,-27.413538
+      pos: 9.483567,-27.533957
       parent: 3
 - proto: AirAlarm
   entities:
@@ -6999,7 +6999,7 @@ entities:
       pos: 12.5,-9.5
       parent: 3
     - type: Door
-      secondsUntilStateChange: -801399.7
+      secondsUntilStateChange: -802550.44
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -41320,6 +41320,69 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 52.5,-44.5
       parent: 3
+- proto: DocumentPrinterBridge
+  entities:
+  - uid: 2812
+    components:
+    - type: Transform
+      pos: 3.5,-1.5
+      parent: 3
+- proto: DocumentPrinterEngi
+  entities:
+  - uid: 11875
+    components:
+    - type: Transform
+      pos: 30.5,-42.5
+      parent: 3
+- proto: DocumentPrinterHoP
+  entities:
+  - uid: 628
+    components:
+    - type: Transform
+      pos: 3.5,-77.5
+      parent: 3
+- proto: DocumentPrinterLawyer
+  entities:
+  - uid: 3218
+    components:
+    - type: Transform
+      pos: 33.5,-87.5
+      parent: 3
+- proto: DocumentPrinterMedical
+  entities:
+  - uid: 11874
+    components:
+    - type: Transform
+      pos: 16.5,-58.5
+      parent: 3
+- proto: DocumentPrinterPublic
+  entities:
+  - uid: 11876
+    components:
+    - type: Transform
+      pos: 36.5,-83.5
+      parent: 3
+- proto: DocumentPrinterScience
+  entities:
+  - uid: 9470
+    components:
+    - type: Transform
+      pos: -4.5,-29.5
+      parent: 3
+- proto: DocumentPrinterSupply
+  entities:
+  - uid: 11872
+    components:
+    - type: Transform
+      pos: -7.5,-55.5
+      parent: 3
+- proto: DocumentPrinterWarden
+  entities:
+  - uid: 9706
+    components:
+    - type: Transform
+      pos: 6.5,-27.5
+      parent: 3
 - proto: DogBed
   entities:
   - uid: 4114
@@ -42292,15 +42355,15 @@ entities:
       parent: 3
 - proto: filingCabinetDrawerRandom
   entities:
-  - uid: 628
-    components:
-    - type: Transform
-      pos: 3.5,-77.5
-      parent: 3
   - uid: 8191
     components:
     - type: Transform
       pos: 6.5,-1.5
+      parent: 3
+  - uid: 11869
+    components:
+    - type: Transform
+      pos: 6.5,-77.5
       parent: 3
   - uid: 12585
     components:
@@ -42309,20 +42372,10 @@ entities:
       parent: 3
 - proto: filingCabinetRandom
   entities:
-  - uid: 2812
-    components:
-    - type: Transform
-      pos: 3.5,-1.5
-      parent: 3
   - uid: 3795
     components:
     - type: Transform
       pos: 32.5,-87.5
-      parent: 3
-  - uid: 9470
-    components:
-    - type: Transform
-      pos: 33.5,-87.5
       parent: 3
   - uid: 14250
     components:
@@ -44013,7 +44066,7 @@ entities:
   - uid: 9825
     components:
     - type: Transform
-      pos: 7.018853,-27.592787
+      pos: 9.72315,-27.659042
       parent: 3
 - proto: FoodBoxPizzaFilled
   entities:
@@ -44053,13 +44106,6 @@ entities:
       parent: 3
 - proto: FoodBurgerMcrib
   entities:
-  - uid: 9706
-    components:
-    - type: MetaData
-      desc: "\"GENTLEMEN, PACK YOUR STUFF! We're going to WcRonalds! The WcRib is back, boys...\""
-    - type: Transform
-      pos: 6.753228,-27.374037
-      parent: 3
   - uid: 13232
     components:
     - type: Transform
@@ -80116,12 +80162,6 @@ entities:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: 0.5,-69.5
-      parent: 3
-  - uid: 3218
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 6.5,-27.5
       parent: 3
   - uid: 3340
     components:

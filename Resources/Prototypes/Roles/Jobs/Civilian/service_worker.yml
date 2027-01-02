@@ -12,7 +12,7 @@
   supervisors: job-supervisors-service
   access:
   - Service
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - Bar
   - Kitchen
   - Hydroponics # Harmony-specific access tweak
