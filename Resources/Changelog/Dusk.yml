@@ -3158,8 +3158,7 @@
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/468
 - author: Dizzy-Eevee
   changes:
-  - message: Harpies are now able to select all chest/head markings available to humans,
-      as well as gauze leg markings.
+  - message: Harpies are now able to select all chest/head markings available to humans.
     type: Add
   - message: Harpies are no longer allowed to select the felinid furred limb markings.
     type: Remove
