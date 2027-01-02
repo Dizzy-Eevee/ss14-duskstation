@@ -96,8 +96,10 @@ public sealed class SharedExecutionSystem : EntitySystem
 
     public bool CanBeExecuted(EntityUid victim, EntityUid attacker)
     {
-        if (victim == attacker) // Dusk Change: Disable self-execution
+        // Start Dusk Change: Disable self-execution
+        if (victim == attacker)
             return false;
+        // End Dusk Change
 
         // No point executing someone if they can't take damage
         if (!HasComp<DamageableComponent>(victim))
