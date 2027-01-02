@@ -3106,4 +3106,12 @@
   id: 328
   time: '2027-01-02T00:26:27.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/528
+- author: Dizzy-Eevee
+  changes:
+  - message: The maintenance access level has been removed. All maintenance access
+      doors are now fully unlocked.
+    type: Remove
+  id: 329
+  time: '2027-01-02T01:51:18.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/504
 Order: -1
