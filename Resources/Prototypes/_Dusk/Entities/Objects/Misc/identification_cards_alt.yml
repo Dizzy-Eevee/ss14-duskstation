@@ -779,7 +779,7 @@
   - type: Sprite
     layers:
     - state: default
-    - sprite: &dusk-icon-rsi /Textures/_Dusk/Interface/Misc/job_icons.rsi
+    - sprite: *dusk-icon-rsi
       offset: *icon-offset
       state: OffDuty
   - type: IdCard
