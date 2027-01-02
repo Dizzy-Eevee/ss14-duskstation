@@ -39,7 +39,6 @@
 
 - type: startingGear
   id: ResearchDirectorGear
-  
   #equipment: # Dusk Change: No more gear :)
     #id: RnDPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetRD # Dusk Change: Headset moved to loadout option

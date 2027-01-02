@@ -129,7 +129,6 @@ job-name-alt-entertainer = Entertainer
 
 job-name-alt-custodian = Custodian
 job-name-alt-maid = Maid
-job-name-alt-butler = Butler
 
 # Mime
 
