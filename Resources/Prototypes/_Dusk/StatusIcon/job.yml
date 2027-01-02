@@ -5,7 +5,15 @@
     sprite: /Textures/_Dusk/Interface/Misc/job_icons.rsi
     state: SupplyAssistant
   jobName: job-name-supply-assistant
-
+  
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconSalvageTeamLeader
+  icon:
+    sprite: /Textures/_Dusk/Interface/Misc/job_icons.rsi
+    state: SalvageTeamLeader
+  jobName: job-name-alt-salvage-team-leader
+  
 - type: jobIcon
   parent: JobIcon
   id: JobIconCourier
@@ -13,7 +21,15 @@
     sprite: /Textures/_Impstation/Interface/Misc/job_icons.rsi
     state: Courier
   jobName: job-name-alt-courier
-
+  
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconHospitalityDirector
+  icon:
+    sprite: /Textures/_Dusk/Interface/Misc/job_icons.rsi
+    state: HospitalityDirector
+  jobName: job-name-alt-hospitality-director
+  
 - type: jobIcon
   parent: JobIcon
   id: JobIconAssistant

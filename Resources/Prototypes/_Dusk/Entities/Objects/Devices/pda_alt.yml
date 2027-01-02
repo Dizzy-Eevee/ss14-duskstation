@@ -43,6 +43,14 @@
 
 # Security Guard
 
+- type: entity
+  parent: SecurityPDA
+  id: SecurityPDAPeacekeeper
+  name: peacekeeper PDA
+  components:
+  - type: Pda
+    id: SecurityIDCardPeacekeeper
+
 # Quartermasterr
 
 - type: entity
@@ -52,6 +60,41 @@
   components:
   - type: Pda
     id: QuartermasterIDCardLogisticsOfficer
+
+- type: entity
+  parent: QuartermasterPDA
+  id: QuartermasterPDASalvageTeamLeader
+  name: salvage team leader PDA
+  description: Smells like ash and plasma.
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-stl
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-stl
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-stl
+  - type: PdaBorderColor
+    borderColor: "#e39751"
+    accentVColor: "#8900c9"
+  - type: Pda
+    id: QuartermasterIDCardSalvageTeamLeader
 
 # Cargo Technician
 
