@@ -847,3 +847,17 @@ ComplexXenoArtifact: ReticulatedXenoArtifactStructure
 ComplexXenoArtifactItem: ReticulatedXenoArtifactItem
 RandomXAEArtifactSpawner: RandomArtifactSpawner
 RandomXAEArtifactSpawner20: RandomArtifactSpawner20
+
+# 2027-01-02 DuskStation: Kill Med/Sec/JobIcon huds
+BoxSechud: null
+ClothingEyesHudSecurity: null
+ClothingEyesEyepatchHudSecurity: null
+ClothingEyesEyepatchHudSecurityFlipped: null
+ClothingEyesHudCommand: null
+ClothingEyesHudMedical: null
+ClothingEyesEyepatchHudMedical: null
+ClothingEyesEyepatchHudMedicalFlipped: null
+ClothingEyesHudDiagnostic: null
+ClothingEyesEyepatchHudDiag: null
+ClothingEyesEyepatchHudDiagFlipped: null
+ClothingEyesHudMedSec: null
