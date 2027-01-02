@@ -218,10 +218,7 @@
   parent: [ClothingEyesBase, ShowSecurityIcons, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
   id: ClothingEyesGlassesSecurity
   name: security glasses
-  # Start Dusk Change: Rewrite description | Kill SecHud
-  #description: Upgraded sunglasses that provide flash immunity and a security HUD.
-  description: Fancy red sunglasses for the discerning security guard.
-  # End Dusk Change
+  description: Upgraded sunglasses that provide flash immunity and a security HUD.
   components:
   - type: Sprite
 # Harmony Change - Changed sprite path
@@ -237,8 +234,8 @@
   - type: EyeProtection
     protectionTime: 5
   - type: Construction
-   graph: GlassesSecHUD
-   node: glassesSec
+    graph: GlassesSecHUD
+    node: glassesSec
   - type: Tag
     tags:
     - HamsterWearable
