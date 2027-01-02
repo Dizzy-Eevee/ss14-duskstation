@@ -3156,4 +3156,23 @@
   id: 333
   time: '2027-01-02T03:55:36.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/468
+- author: Dizzy-Eevee
+  changes:
+  - message: Harpies are now able to select all chest/head markings available to humans,
+      as well as gauze leg markings.
+    type: Add
+  - message: Harpies are no longer allowed to select the felinid furred limb markings.
+    type: Remove
+  - message: Harpies are no longer forced to wear underwear.
+    type: Remove
+  id: 334
+  time: '2027-01-02T04:22:44.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/519
+- author: Dizzy-Eevee
+  changes:
+  - message: You can no longer execute yourself.
+    type: Remove
+  id: 335
+  time: '2027-01-02T04:22:54.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/520
 Order: -1
