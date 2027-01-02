@@ -385,7 +385,6 @@
   - JanitorPDA
   - JanitorPDACustodian
   - JanitorPDAMaid
-  - JanitorPDAButler
 
 - type: loadoutGroup
   id: MimePDA

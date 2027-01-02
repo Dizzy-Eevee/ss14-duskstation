@@ -593,14 +593,6 @@
   - type: IdCard
     jobTitle: job-name-alt-maid
 
-- type: entity
-  parent: JanitorIDCard
-  id: JanitorIDCardButler
-  name: butler ID card
-  components:
-  - type: IdCard
-    jobTitle: job-name-alt-butler
-
 # Mime
 
 # Musician

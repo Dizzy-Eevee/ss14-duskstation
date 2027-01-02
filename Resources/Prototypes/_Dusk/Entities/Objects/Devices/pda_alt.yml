@@ -776,40 +776,6 @@
   - type: Pda
     id: JanitorIDCardMaid
 
-- type: entity
-  parent: JanitorPDA 
-  id: JanitorPDAButler
-  name: butler PDA
-  components:
-  - type: Sprite
-    layers:
-    - map: [ "enum.PdaVisualLayers.Base" ]
-      sprite: _Dusk/Objects/Devices/pda.rsi
-      state: pda-maid
-    - sprite: Objects/Devices/pda.rsi
-      state: "light_overlay"
-      map: [ "enum.PdaVisualLayers.Flashlight" ]
-      shader: "unshaded"
-      visible: false
-    - sprite: Objects/Devices/pda.rsi
-      state: "id_overlay"
-      map: [ "enum.PdaVisualLayers.IdLight" ]
-      shader: "unshaded"
-      visible: false
-  - type: Icon
-    sprite: _Dusk/Objects/Devices/pda.rsi
-    state: pda-maid
-  - type: Appearance
-    appearanceDataInit:
-     enum.PdaVisuals.PdaType:
-       !type:String
-       pda-maid
-  - type: PdaBorderColor
-    borderColor: "#252525"
-    accentVColor: "#FFFFFF"
-  - type: Pda
-    id: JanitorIDCardButler
-
 # Mime
 
 # Musician
