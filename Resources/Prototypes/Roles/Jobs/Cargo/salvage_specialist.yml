@@ -20,7 +20,7 @@
   access:
   - Cargo
   - Salvage
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - External
 
 - type: startingGear

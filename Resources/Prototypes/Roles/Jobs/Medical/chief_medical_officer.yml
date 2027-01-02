@@ -36,7 +36,7 @@
   access:
   - Medical
   - Command
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - Chemistry
   - ChiefMedicalOfficer
   - Brig
@@ -53,7 +53,7 @@
 - type: startingGear
   id: CMOGear
   equipment:
-    id: CMOPDA
+    #id: CMOPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetCMO # Dusk Change: Headset moved to loadout option
     belt: ClothingBeltMedicalFilled
   storage:

@@ -46,7 +46,7 @@
   - HeadOfPersonnel
   - Bar
   - Service
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - Janitor
   - Theatre
   - Kitchen
@@ -81,7 +81,7 @@
   id: HoPGear
   equipment:
   # shoes: ClothingShoesColorBrown # Harmony uses a custom loadout group
-    id: HoPPDA
+    #id: HoPPDA # Dusk Change: PDA in loadout
     gloves: ClothingHandsGlovesHop
     # ears: ClothingHeadsetAltCommand # Dusk Change: Headset moved to loadout option
     belt: BoxFolderClipboardThreePapers

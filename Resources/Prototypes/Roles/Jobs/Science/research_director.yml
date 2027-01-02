@@ -24,7 +24,7 @@
   access:
   - Research
   - Command
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - ResearchDirector
   - Brig
   - Cryogenics
@@ -39,8 +39,8 @@
 
 - type: startingGear
   id: ResearchDirectorGear
-  equipment:
-    id: RnDPDA
+  #equipment: # Dusk Change: No more gear :)
+    #id: RnDPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetRD # Dusk Change: Headset moved to loadout option
   storage:
     back:

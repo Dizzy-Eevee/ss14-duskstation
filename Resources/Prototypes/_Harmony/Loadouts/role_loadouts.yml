@@ -7,6 +7,7 @@
   - HeadsetsService # Dusk Change - Headsets
   - CommonBackpack
   - Glasses
+  - ZookeeperPDA # Dusk Change: PDA
   - Survival
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -22,6 +23,7 @@
   - BoxerGloves
   - CommonBackpack
   - Glasses
+  - BoxerPDA # Dusk Change: PDA
   - Survival
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab

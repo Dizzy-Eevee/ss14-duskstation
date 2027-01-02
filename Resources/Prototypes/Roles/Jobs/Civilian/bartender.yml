@@ -12,7 +12,7 @@
   supervisors: job-supervisors-hop
   access:
   - Service
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - Bar
   extendedAccess:
   - Kitchen
@@ -22,7 +22,7 @@
   id: BartenderGear
   equipment:
     shoes: ClothingShoesColorBlack
-    id: BartenderPDA
+    #id: BartenderPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetService # Dusk Change: Headset moved to loadout option
   #storage:
     #back:

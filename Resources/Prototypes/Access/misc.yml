@@ -22,7 +22,7 @@
   - Cargo
   - Research
   - Service
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - External
   - Janitor
   - Theatre
@@ -35,7 +35,9 @@
   - GenpopEnter
   - GenpopLeave
 
-- type: accessGroup
-  id: General
-  tags:
-  - Maintenance
+# Start Dusk Change: Kill maints access level
+#- type: accessGroup
+#  id: General
+#  tags:
+#  - Maintenance
+# End Dusk Change

@@ -18,12 +18,12 @@
   access:
   - Medical
   - Chemistry
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
 
 - type: startingGear
   id: ChemistGear
   equipment:
-    id: ChemistryPDA
+    #id: ChemistryPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetMedical # Dusk Change: Headset moved to loadout option
     belt: ChemBag
     pocket1: HandLabeler

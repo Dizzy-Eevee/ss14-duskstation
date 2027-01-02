@@ -27,7 +27,7 @@
   supervisors: job-supervisors-captain
   canBeAntag: false
   access:
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - Engineering
   - Command
   - External
@@ -47,7 +47,7 @@
 - type: startingGear
   id: ChiefEngineerGear
   equipment:
-    id: CEPDA
+    #id: CEPDA # Dusk Change: PDA in loadout
     eyes: ClothingEyesGlassesMeson
     # ears: ClothingHeadsetCE # Dusk Change: Headset moved to loadout option
     belt: ClothingBeltUtilityEngineering

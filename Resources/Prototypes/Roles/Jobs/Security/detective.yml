@@ -19,7 +19,7 @@
   access:
   - Security
   - Brig
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - Detective
   - Cryogenics
   - External
@@ -36,7 +36,7 @@
   id: DetectiveGear
   equipment:
     eyes: ClothingEyesGlassesSecurity
-    id: DetectivePDA
+    #id: DetectivePDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetSecurity # Dusk Change: Headset moved to loadout option
     belt: ClothingBeltHolsterFilled
   storage:

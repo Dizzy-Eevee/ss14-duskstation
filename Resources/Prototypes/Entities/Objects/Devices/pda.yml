@@ -264,6 +264,7 @@
   parent: BasePDA
   id: ServiceWorkerPDA
   name: service worker PDA
+  suffix: Service Worker # Dusk Change
   description: Why isn't it gray?
   components:
   - type: Pda
@@ -283,6 +284,7 @@
   parent: BasePDA
   id: ChefPDA
   name: chef PDA
+  suffix: Chef # Dusk Change
   description: Covered in grease and flour.
   components:
   - type: Pda
@@ -303,6 +305,7 @@
   parent: BasePDA
   id: BotanistPDA
   name: botanist PDA
+  suffix: Botanist # Dusk Change
   description: Has an earthy scent.
   components:
   - type: Pda
@@ -322,6 +325,7 @@
   parent: BasePDA
   id: ClownPDA
   name: clown PDA
+  suffix: Clown # Dusk Change
   description: Looks can be deceiving.
   components:
   - type: Pda
@@ -382,6 +386,7 @@
   parent: BasePDA
   id: MimePDA
   name: mime PDA
+  suffix: Mime # Dusk Change
   description: Suprisingly not on mute.
   components:
   - type: Pda
@@ -431,6 +436,7 @@
   name: chaplain PDA
   parent: BasePDA
   id: ChaplainPDA
+  suffix: Chaplain # Dusk Change
   description: God's chosen PDA.
   components:
   - type: Pda
@@ -460,6 +466,7 @@
   name: quartermaster PDA
   parent: BasePDA
   id: QuartermasterPDA
+  suffix: Quartermaster # Dusk Change
   description: PDA for the guy that orders the guns.
   components:
   - type: Pda
@@ -486,6 +493,7 @@
   parent: BasePDA
   id: CargoPDA
   name: cargo PDA
+  suffix: Cargo Technician # Dusk Change
   description: PDA for the guys that order the pizzas.
   components:
   - type: Pda
@@ -504,6 +512,7 @@
   parent: BasePDA
   id: SalvagePDA
   name: salvage PDA
+  suffix: Salvage Specialist # Dusk Change
   description: Smells like ash.
   components:
   - type: Pda
@@ -531,6 +540,7 @@
   parent: BasePDA
   id: BartenderPDA
   name: bartender PDA
+  suffix: Bartender # Dusk Change
   description: Smells like beer.
   components:
   - type: Pda
@@ -549,6 +559,7 @@
   parent: BaseWidePDA
   id: LibrarianPDA
   name: librarian PDA
+  suffix: Librarian # Dusk Change
   description: Smells like books.
   components:
   - type: Pda
@@ -584,6 +595,7 @@
   parent: BaseSecurityPDA
   id: LawyerPDA
   name: lawyer PDA
+  suffix: Lawyer # Dusk Change
   description: For lawyers to poach dubious clients.
   components:
   - type: Pda
@@ -619,6 +631,7 @@
   parent: BasePDA
   id: JanitorPDA
   name: janitor PDA
+  suffix: Janitor # Dusk Change
   description: Smells like bleach.
   components:
   - type: Pda
@@ -637,6 +650,7 @@
   parent: BasePDA
   id: CaptainPDA
   name: captain PDA
+  suffix: Captain # Dusk Change
   description: Surprisingly no different from your PDA.
   components:
   - type: Pda
@@ -661,6 +675,7 @@
   parent: BasePDA
   id: HoPPDA
   name: head of personnel PDA
+  suffix: Head of Personnel # Dusk Change
   description: Looks like it's been chewed on.
   components:
   - type: Pda
@@ -686,6 +701,7 @@
   parent: BasePDA
   id: CEPDA
   name: chief engineer PDA
+  suffix: Chief Engineer # Dusk Change
   description: Looks like it's barely been used.
   components:
   - type: Pda
@@ -705,6 +721,7 @@
   parent: BasePDA
   id: EngineerPDA
   name: engineer PDA
+  suffix: Station Engineer # Dusk Change
   description: Rugged and well-worn.
   components:
   - type: Pda
@@ -724,6 +741,7 @@
   parent: BaseMedicalPDA
   id: CMOPDA
   name: chief medical officer PDA
+  suffix: Chief Medical Officer # Dusk Change
   description: Extraordinarily shiny and sterile.
   components:
   - type: Pda
@@ -744,6 +762,7 @@
   parent: BaseMedicalPDA
   id: MedicalPDA
   name: medical PDA
+  suffix: Medical Doctor # Dusk Change
   description: Shiny and sterile.
   components:
   - type: Pda
@@ -777,6 +796,7 @@
   parent: BaseMedicalPDA
   id: ParamedicPDA
   name: paramedic PDA
+  suffix: Paramedic # Dusk Change
   description: Shiny and sterile.
   components:
   - type: Pda
@@ -796,6 +816,7 @@
   parent: BaseMedicalPDA
   id: ChemistryPDA
   name: chemistry PDA
+  suffix: Chemist # Dusk Change
   description: It has a few discolored blotches here and there.
   components:
   - type: Pda
@@ -815,6 +836,7 @@
   parent: BasePDA
   id: RnDPDA
   name: research director PDA
+  suffix: Research Director # Dusk Change
   description: It appears surprisingly ordinary.
   components:
   - type: Pda
@@ -835,6 +857,7 @@
   parent: BasePDA
   id: SciencePDA
   name: science PDA
+  suffix: Scientist # Dusk Change
   description: It's covered with an unknown gooey substance.
   components:
   - type: Pda
@@ -854,6 +877,7 @@
   parent: BaseSecurityPDA
   id: HoSPDA
   name: head of security PDA
+  suffix: Head of Security # Dusk Change
   description: Whosoever bears this PDA is the law.
   components:
   - type: Pda
@@ -881,6 +905,7 @@
   parent: BaseSecurityPDA
   id: WardenPDA
   name: warden PDA
+  suffix: Warden # Dusk Change
   description: The OS appears to have been jailbroken.
   components:
   - type: Pda
@@ -900,6 +925,7 @@
   parent: BaseSecurityPDA
   id: SecurityPDA
   name: security PDA
+  suffix: Security Guard # Dusk Change
   description: Red to hide the stains of passenger blood.
   components:
   - type: Pda
@@ -993,6 +1019,7 @@
   parent: BasePDA
   id: MusicianPDA
   name: musician PDA
+  suffix: Musician # Dusk Change
   description: It fills you with inspiration.
   components:
   - type: Pda
@@ -1027,6 +1054,7 @@
   parent: BasePDA
   id: AtmosPDA
   name: atmos PDA
+  suffix: Atmospheric Technician # Dusk Change
   description: Still smells like plasma.
   components:
   - type: Pda
@@ -1248,6 +1276,7 @@
   parent: BasePDA
   id: PsychologistPDA
   name: psychologist PDA
+  suffix: Psychologist # Dusk Change
   description: Looks immaculately cleaned.
   components:
   - type: Pda
@@ -1267,6 +1296,7 @@
   parent: BasePDA
   id: ReporterPDA
   name: reporter PDA
+  suffix: Reporter # Dusk Change
   description: Smells like freshly printed press.
   components:
   - type: Pda
@@ -1291,6 +1321,7 @@
   parent: BasePDA
   id: ZookeeperPDA
   name: zookeeper PDA
+  suffix: Zookeeper # Dusk Change
   description: Made with genuine synthetic leather. Crikey!
   components:
   - type: Pda
@@ -1309,6 +1340,7 @@
   parent: BasePDA
   id: BoxerPDA
   name: boxer PDA
+  suffix: Boxer # Dusk Change
   description: Float like a butterfly, ringtone like a bee.
   components:
   - type: Pda
@@ -1328,6 +1360,7 @@
   parent: BaseSecurityPDA
   id: DetectivePDA
   name: detective PDA
+  suffix: Detective # Dusk Change
   description: Smells like rain... pouring down the rooftops...
   components:
   - type: Pda
@@ -1409,10 +1442,11 @@
   parent: BasePDA
   id: SeniorEngineerPDA
   name: senior engineer PDA
+  suffix: Station Engineer # Dusk Change
   description: Seems to have been taken apart and put back together several times.
   components:
   - type: Pda
-    id: SeniorEngineerIDCard
+    id: EngineeringIDCardSenior # Dusk Change: SeniorEngineerIDCard -> EngineeringIDCardSenior
   - type: Appearance
     appearanceDataInit:
      enum.PdaVisuals.PdaType:
@@ -1428,10 +1462,11 @@
   parent: BasePDA
   id: SeniorResearcherPDA
   name: senior researcher PDA
+  suffix: Scientist # Dusk Change
   description: Looks like it's been through years of chemical burns and explosions.
   components:
   - type: Pda
-    id: SeniorResearcherIDCard
+    id: ResearchIDCardSenior # Dusk Change: SeniorResearcherIDCard -> ResearchIDCardSenior
   - type: Appearance
     appearanceDataInit:
      enum.PdaVisuals.PdaType:
@@ -1448,10 +1483,11 @@
   parent: BaseMedicalPDA
   id: SeniorPhysicianPDA
   name: senior physician PDA
+  suffix: Medical Doctor # Dusk Change
   description: Smells faintly like iron and chemicals.
   components:
   - type: Pda
-    id: SeniorPhysicianIDCard
+    id: MedicalIDCardSenior # Dusk Change: SeniorPhysicianIDCard -> MedicalIDCardSenior
   - type: Appearance
     appearanceDataInit:
      enum.PdaVisuals.PdaType:
@@ -1468,10 +1504,11 @@
   parent: BaseSecurityPDA
   id: SeniorOfficerPDA
   name: senior guard PDA # Dusk Change - SecOff > SecGuard
+  suffix: Security Guard # Dusk Change
   description: Beaten, battered and broken, but just barely useable.
   components:
   - type: Pda
-    id: SeniorOfficerIDCard
+    id: SecurityIDCardSenior # Dusk Change: SeniorOfficerIDCard -> SecurityIDCardSenior
   - type: Appearance
     appearanceDataInit:
      enum.PdaVisuals.PdaType:
@@ -1487,10 +1524,11 @@
   parent: BasePDA
   id: SeniorCourierPDA
   name: senior courier PDA
+  suffix: Cargo Technician # Dusk Change
   description: Smells like postage stamps and shuttle fuel.
   components:
   - type: Pda
-    id: CargoIDCard
+    id: CargoIDCardSenior # Dusk Change: CargoIDCard -> CargoIDCardSenior
   - type: Appearance
     appearanceDataInit:
      enum.PdaVisuals.PdaType:

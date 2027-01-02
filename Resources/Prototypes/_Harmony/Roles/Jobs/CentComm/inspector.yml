@@ -16,7 +16,7 @@
   canBeAntag: false
   access:
   - Command
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - External
   special:
   - !type:AddImplantSpecial

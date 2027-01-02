@@ -11,7 +11,7 @@
   supervisors: job-supervisors-hop
   access:
   - Theatre
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   special:
   - !type:AddComponentSpecial
     components:
@@ -24,7 +24,7 @@
   equipment:
     gloves: ClothingHandsGlovesColorWhite
     shoes: ClothingShoesColorWhite
-    id: MimePDA
+    #id: MimePDA # Dusk Change: PDA in loadout
     pocket1: CrayonMime
     # ears: ClothingHeadsetService # Dusk Change: Headset moved to loadout option
   storage:

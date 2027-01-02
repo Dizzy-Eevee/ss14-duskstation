@@ -614,8 +614,10 @@ MailParentsNeedMoneySpam: MailSpamLetter
 
 # 2025-04-19
 ClothingOuterHardsuitSyndicate: ClothingOuterEVASuitSyndicate
-AirlockMaintCommonLocked: AirlockMaintLocked
-AirlockMaintIntLocked: AirlockMaintLocked
+# Start Dusk Change: AirlockMaintLocked -> AirlockMaint | Kill maints access level
+AirlockMaintCommonLocked: AirlockMaint
+AirlockMaintIntLocked: AirlockMaint
+# End Dusk Change
 
 # 2025-04-26
 ComputerCargoShuttle: ComputerShuttleCargo
@@ -847,6 +849,14 @@ ComplexXenoArtifact: ReticulatedXenoArtifactStructure
 ComplexXenoArtifactItem: ReticulatedXenoArtifactItem
 RandomXAEArtifactSpawner: RandomArtifactSpawner
 RandomXAEArtifactSpawner20: RandomArtifactSpawner20
+
+# 2026-12-26 Dusk: Kill maints access level
+DoorElectronicsMaintenance: DoorElectronics
+AirlockMaintLocked: AirlockMaint
+AirlockXenoMaintLocked: AirlockXeno
+AirlockMaintGlassLocked: AirlockMaintGlass
+AirlockHatchMaintenanceLocked: AirlockHatchMaintenance
+LockableButtonMaintenance: LockableButton
 
 # 2027-01-02 DuskStation: Kill Med/Sec/JobIcon huds
 BoxSechud: null

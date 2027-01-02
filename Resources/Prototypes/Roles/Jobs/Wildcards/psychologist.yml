@@ -14,7 +14,7 @@
   supervisors: job-supervisors-cmo
   access:
   - Medical
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   extendedAccess:
   - Chemistry
 
@@ -22,7 +22,7 @@
   id: PsychologistGear
   equipment:
     shoes: ClothingShoesLeather
-    id: PsychologistPDA
+    #id: PsychologistPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetMedical # Dusk Change: Headset moved to loadout option
   storage:
     back:

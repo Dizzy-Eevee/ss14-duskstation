@@ -55,7 +55,7 @@
     shoes: ClothingShoesBootsLaceup
     eyes: ClothingEyesGlassesCommand
     gloves: ClothingHandsGlovesCaptain
-    id: CaptainPDA
+    #id: CaptainPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetAltCommand # Dusk Change: Headset moved to loadout option
   storage:
     back:

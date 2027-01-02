@@ -291,9 +291,11 @@
   - type: MovementSpeedModifier
     baseWalkSpeed: 2.25
     baseSprintSpeed: 3.6
-  - type: Access
-    tags:
-    - Maintenance
+  # Start Dusk Change: Kill maints access level
+  #- type: Access
+  #  tags:
+  #  - Maintenance
+  # End Dusk Change
   # TOOD: buzz / chime actions
   # TODO: builtin flashlight
 

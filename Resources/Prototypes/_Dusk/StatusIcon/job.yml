@@ -5,3 +5,28 @@
     sprite: /Textures/_Dusk/Interface/Misc/job_icons.rsi
     state: SupplyAssistant
   jobName: job-name-supply-assistant
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCourier
+  icon:
+    sprite: /Textures/_Impstation/Interface/Misc/job_icons.rsi
+    state: Courier
+  jobName: job-name-alt-courier
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconAssistant
+  icon:
+    sprite: /Textures/_Impstation/Interface/Misc/job_icons.rsi
+    state: Assistant
+  jobName: job-name-alt-assistant
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconOffDuty
+  icon:
+    sprite: /Textures/_Dusk/Interface/Misc/job_icons.rsi
+    state: OffDuty
+  jobName: job-name-alt-off-duty-crew
+

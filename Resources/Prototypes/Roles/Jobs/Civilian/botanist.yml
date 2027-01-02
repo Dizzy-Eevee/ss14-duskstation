@@ -8,7 +8,7 @@
   supervisors: job-supervisors-hop
   access:
   - Service
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - Hydroponics
   extendedAccess:
   - Kitchen
@@ -22,7 +22,7 @@
   id: BotanistGear
   equipment:
     shoes: ClothingShoesColorBrown
-    id: BotanistPDA
+    #id: BotanistPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetService # Dusk Change: Headset moved to loadout option
     belt: ClothingBeltPlantFilled
   #storage:

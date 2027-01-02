@@ -14,7 +14,7 @@
   supervisors: job-supervisors-cmo
   access:
   - Medical
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - External # Harmony
   extendedAccess:
   - Chemistry
@@ -22,7 +22,7 @@
 - type: startingGear
   id: ParamedicGear
   equipment:
-    id: ParamedicPDA
+    #id: ParamedicPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetMedical # Dusk Change: Headset moved to loadout option
     belt: ClothingBeltMedicalEMTFilled
   storage:

@@ -1,0 +1,1005 @@
+## PDAs for existing jobs that give alternate titles
+## TODO: Add unique descriptions to most of these
+
+# Captain
+
+- type: entity
+  parent: CaptainPDA
+  id: CaptainPDACommander
+  name: commander PDA
+  components:
+  - type: Pda
+    id: CaptainIDCardCommander
+
+# Head of Security
+
+- type: entity
+  parent: HoSPDA
+  id: HoSPDASheriff
+  name: sheriff PDA
+  components:
+  - type: Pda
+    id: HoSIDCardSheriff
+
+# Warden
+
+- type: entity
+  parent: WardenPDA
+  id: WardenPDAMarshal
+  name: marshal PDA
+  components:
+  - type: Pda
+    id: WardenIDCardMarshal
+
+# Detective
+
+- type: entity
+  parent: DetectivePDA
+  id: DetectivePDAInspector
+  name: inspector PDA
+  components:
+  - type: Pda
+    id: DetectiveIDCardInspector
+
+# Security Guard
+
+# Quartermasterr
+
+- type: entity
+  parent: QuartermasterPDA
+  id: QuartermasterPDALogisticsOfficer
+  name: logistics officer PDA
+  components:
+  - type: Pda
+    id: QuartermasterIDCardLogisticsOfficer
+
+# Cargo Technician
+
+- type: entity
+  parent: CargoPDA
+  id: CargoPDADeckWorker
+  name: deck worker PDA
+  components:
+  - type: Pda
+    id: CargoIDCardDeckWorker
+
+- type: entity
+  parent: CargoPDA
+  id: CargoPDAInventoryAssociate
+  name: inventory associate PDA
+  components:
+  - type: Pda
+    id: CargoIDCardInventoryAssociate
+
+- type: entity
+  parent: CargoPDA
+  id: CargoPDACourier
+  name: courier PDA
+  description: PDA for the guys that deliver the mail.
+  components:
+  - type: Pda
+    id: CargoIDCardCourier
+
+- type: entity
+  parent: CargoPDA
+  id: CargoPDAMailCarrier
+  name: mail carrier PDA
+  description: PDA for the guys that deliver the mail.
+  components:
+  - type: Pda
+    id: CargoIDCardMailCarrier
+
+- type: entity
+  parent: CargoPDA
+  id: CargoPDAPilot
+  name: pilot PDA
+  description: PDA for the guys that deliver the pizzas.
+  components:
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-clear
+  - type: PdaBorderColor
+    borderColor: "#288e4d"
+  - type: Pda
+    id: CargoIDCardPilot
+
+# Salvage Specialist
+
+- type: entity
+  parent: SalvagePDA
+  id: SalvagePDAMiner
+  name: miner PDA
+  description: Smells like coal.
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-miner
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-miner
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-miner
+  - type: PdaBorderColor
+    borderColor: "#8900c9"
+    accentVColor: "#af9366"
+  - type: Pda
+    id: SalvageIDCardMiner
+
+- type: entity
+  parent: SalvagePDA
+  id: SalvagePDAExcavator
+  name: excavator PDA
+  description: Smells like coal.
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-miner
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-miner
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-miner
+  - type: PdaBorderColor
+    borderColor: "#8900c9"
+    accentVColor: "#af9366"
+  - type: Pda
+    id: SalvageIDCardExcavator
+
+- type: entity
+  parent: SalvagePDA
+  id: SalvagePDAShipbreaker
+  name: shipbreaker PDA
+  description: Smells like molten steel.
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-shipbreaker
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-shipbreaker
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-shipbreaker
+  - type: PdaBorderColor
+    borderColor: "#405769"
+    accentVColor: "#8900c9"
+  - type: Pda
+    id: SalvageIDCardShipbreaker
+
+- type: entity
+  parent: SalvagePDA
+  id: SalvagePDAReclaimer
+  name: reclaimer PDA
+  description: Smells like molten steel.
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-shipbreaker
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-shipbreaker
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-shipbreaker
+  - type: PdaBorderColor
+    borderColor: "#405769"
+    accentVColor: "#8900c9"
+  - type: Pda
+    id: SalvageIDCardReclaimer
+
+- type: entity
+  parent: SalvagePDA
+  id: SalvagePDAMercenary
+  name: mercenary PDA
+  description: Smells like gunpowder.
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-mercenary
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-mercenary
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-mercenary
+  - type: PdaBorderColor
+    borderColor: "#5A6230"
+    accentVColor: "#5A6230"
+  - type: Pda
+    id: SalvageIDCardMercenary
+
+# Chief Engineer
+
+- type: entity
+  parent: CEPDA
+  id: CEPDADoI
+  name: director of infrastructure PDA
+  components:
+  - type: Pda
+    id: CEIDCardDoi
+
+- type: entity
+  parent: CEPDA
+  id: CEPDAChiefArchitect
+  name: chief architect PDA
+  components:
+  - type: Pda
+    id: CEIDCardChiefArchitect
+
+# Station Engineer
+
+- type: entity
+  parent: EngineerPDA
+  id: EngineerPDAElectrician
+  name: electrician PDA
+  components:
+  - type: Pda
+    id: EngineeringIDCardElectrician
+
+- type: entity
+  parent: EngineerPDA
+  id: EngineerPDAMechanic
+  name: mechanic PDA
+  components:
+  - type: Pda
+    id: EngineeringIDCardMechanic
+
+- type: entity
+  parent: EngineerPDA
+  id: EngineerPDAArchitect
+  name: architect PDA
+  components:
+  - type: Pda
+    id: EngineeringIDCardArchitect
+
+- type: entity
+  parent: AtmosPDA
+  id: AtmosPDALifeSupportTech
+  name: life support technician PDA
+  components:
+  - type: Pda
+    id: AtmosIDCardLifeSupportTech
+
+# Chief Medical Officer
+
+- type: entity
+  parent: CMOPDA
+  id: CMOPDADoC
+  name: director of care PDA
+  components:
+  - type: Pda
+    id: CMOIDCardDoC
+
+- type: entity
+  parent: CMOPDA
+  id: CMOPDAHeadPhysician
+  name: head physician PDA
+  components:
+  - type: Pda
+    id: CMOIDCardHeadPhysician
+
+# Chemist
+
+- type: entity
+  parent: ChemistryPDA
+  id: ChemistryPDAPharmacist
+  name: pharmacist PDA
+  components:
+  - type: Pda
+    id: ChemistIDCardPharmacist
+
+- type: entity
+  parent: ChemistryPDA
+  id: ChemistryPDAApothacery
+  name: apothacery PDA
+  components:
+  - type: Pda
+    id: ChemistIDCardApothacery
+
+# Medical Doctor
+
+- type: entity
+  parent: MedicalPDA
+  id: MedicalPDANurse
+  name: nurse PDA
+  components:
+  - type: Pda
+    id: MedicalIDCardNurse
+
+- type: entity
+  parent: MedicalPDA
+  id: MedicalPDAClinician
+  name: clinician PDA
+  components:
+  - type: Pda
+    id: MedicalIDCardClinician
+
+- type: entity
+  parent: ParamedicPDA
+  id: ParamedicPDAFirstResponder
+  name: first responder PDA
+  components:
+  - type: Pda
+    id: ParamedicIDCardFirstResponder
+
+- type: entity
+  parent: ParamedicPDA
+  id: ParamedicPDAEMT
+  name: emergency medical technician PDA
+  components:
+  - type: Pda
+    id: ParamedicIDCardEMT
+
+# Psychologist
+
+- type: entity
+  parent: PsychologistPDA
+  id: PsychologistPDATherapist
+  name: therapist PDA
+  components:
+  - type: Pda
+    id: PsychologistIDCardTherapist
+
+- type: entity
+  parent: PsychologistPDA
+  id: PsychologistPDAPsychiatrist
+  name: psychiatrist PDA
+  components:
+  - type: Pda
+    id: PsychologistIDCardPsychiatrist
+
+- type: entity
+  parent: PsychologistPDA
+  id: PsychologistPDACounselor
+  name: counselor PDA
+  components:
+  - type: Pda
+    id: PsychologistIDCardCounselor
+
+- type: entity
+  parent: PsychologistPDA
+  id: PsychologistPDASocialWorker
+  name: social worker PDA
+  components:
+  - type: Pda
+    id: PsychologistIDCardSocialWorker
+
+# Research director
+
+- type: entity
+  parent: RnDPDA # Why 'RnD'?
+  id: RnDPDAProfessor
+  name: professor PDA
+  components:
+  - type: Pda
+    id: RDIDCardProfessor
+
+# Scientist
+
+- type: entity
+  parent: SciencePDA 
+  id: SciencePDAResearcher
+  name: researcher PDA
+  components:
+  - type: Pda
+    id: ResearchIDCardResearcher
+
+- type: entity
+  parent: SciencePDA 
+  id: SciencePDAXenoarcheologist
+  name: xenoarcheologist PDA
+  components:
+  - type: Pda
+    id: ResearchIDCardXenoarcheologist
+
+- type: entity
+  parent: SciencePDA 
+  id: SciencePDALabTech
+  name: lab technician PDA
+  components:
+  - type: Pda
+    id: ResearchIDCardLabTech
+
+- type: entity
+  parent: SciencePDA 
+  id: SciencePDAAnomalist
+  name: anomalist PDA
+  components:
+  - type: Pda
+    id: ResearchIDCardAnomalist
+
+- type: entity
+  parent: SciencePDA 
+  id: SciencePDARoboticist
+  name: roboticist PDA
+  components:
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-roboticist
+  - type: PdaBorderColor
+    borderColor: "#484848"
+    accentVColor: "#D33725"
+  - type: Pda
+    id: ResearchIDCardRoboticist
+
+# Head of Personnel
+
+- type: entity
+  parent: HoPPDA 
+  id: HoPPDAHD
+  name: hospitality director PDA # Maybe you'll be real some day...
+  description: Looks recently cleaned.
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Impstation/Objects/Devices/pda.rsi
+      state: pda-hd
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Impstation/Objects/Devices/pda.rsi
+    state: pda-hd
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-hd
+  - type: PdaBorderColor
+    borderColor: "#77b861"
+    accentHColor: "#447987"
+  - type: Pda
+    id: HoPIDCardHD
+
+# Bartender
+
+- type: entity
+  parent: BartenderPDA 
+  id: BartenderPDAMixologist
+  name: mixologist PDA
+  description: Smells like too many drinks to count.
+  components:
+  - type: Pda
+    id: BartenderIDCardMixologist
+
+- type: entity
+  parent: BartenderPDA 
+  id: BartenderPDABarista
+  name: barista PDA
+  description: Smells like coffee.
+  components: # TODO: Sprite?
+  - type: Pda
+    id: BartenderIDCardBarista
+
+# Botanist
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDAGardener
+  name: gardener PDA
+  components:
+  - type: Pda
+    id: BotanistIDCardGardener
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDAHydroponicsTech
+  name: hydroponics technician PDA
+  description: Surprisingly clean.
+  components:
+  - type: Pda
+    id: BotanistIDCardHydroponicsTech
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDAFarmer
+  name: farmer PDA
+  components:
+  - type: Pda
+    id: BotanistIDCardFarmer
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDAFlorist
+  name: florist PDA
+  description: Smells like flowers.
+  components:
+  - type: Pda
+    id: BotanistIDCardFlorist
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDAHerbalist
+  name: herbalist PDA
+  description: Smells like leaves.
+  components:
+  - type: Pda
+    id: BotanistIDCardHerbalist
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDAPhytogeneticist
+  name: phytogeneticist PDA
+  description: Surprisingly clean.
+  components:
+  - type: Pda
+    id: BotanistIDCardPhytogeneticist
+
+- type: entity
+  parent: BotanistPDA 
+  id: BotanistPDARancher
+  name: rancher PDA
+  description: Smells like... Well.
+  components: # TODO: Sprite?
+  - type: Pda
+    id: BotanistIDCardRancher
+
+# Chef
+
+- type: entity
+  parent: ChefPDA 
+  id: ChefPDABaker
+  name: baker PDA
+  components:
+  - type: Pda
+    id: ChefIDCardBaker
+
+- type: entity
+  parent: ChefPDA 
+  id: ChefPDACook
+  name: cook PDA
+  components:
+  - type: Pda
+    id: ChefIDCardCook
+
+- type: entity
+  parent: ChefPDA 
+  id: ChefPDAMessTech
+  name: mess technician PDA
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-messtech
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-messtech
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-messtech
+  - type: PdaBorderColor
+    borderColor: "#5A6230"
+    accentHColor: "#FFFFFF"
+  - type: Pda
+    id: ChefIDCardMessTech
+
+# Clown
+
+- type: entity
+  parent: ClownPDA 
+  id: ClownPDAJester
+  name: jester PDA
+  components:
+  - type: Pda
+    id: ClownIDCardJester
+    penSlot:
+      startingItem: CrayonGreen
+      ejectSound: /Audio/Items/bikehorn.ogg
+      priority: -1
+      whitelist:
+        tags:
+        - Write
+
+- type: entity
+  parent: ClownPDA 
+  id: ClownPDAFool
+  name: fool PDA
+  components:
+  - type: Pda
+    id: ClownIDCardFool
+    penSlot:
+      startingItem: CrayonRed
+      ejectSound: /Audio/Items/bikehorn.ogg
+      priority: -1
+      whitelist:
+        tags:
+        - Write
+
+- type: entity
+  parent: ClownPDA 
+  id: ClownPDAHarlequin
+  name: harlequin PDA
+  components:
+  - type: Pda
+    id: ClownIDCardHarlequin
+    penSlot:
+      startingItem: CrayonBlack
+      ejectSound: /Audio/Items/bikehorn.ogg
+      priority: -1
+      whitelist:
+        tags:
+        - Write
+
+- type: entity
+  parent: ClownPDA 
+  id: ClownPDAEntertainer
+  name: entertainer PDA
+  components:
+  - type: Pda
+    id: ClownIDCardEntertainer
+    penSlot:
+      startingItem: CrayonBlue
+      ejectSound: /Audio/Items/bikehorn.ogg
+      priority: -1
+      whitelist:
+        tags:
+        - Write
+
+# Janitor
+
+- type: entity
+  parent: JanitorPDA 
+  id: JanitorPDACustodian
+  name: custodian PDA
+  components:
+  - type: Pda
+    id: JanitorIDCardCustodian
+
+- type: entity
+  parent: JanitorPDA 
+  id: JanitorPDAMaid
+  name: maid PDA
+  components:
+  - type: Sprite
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      sprite: _Dusk/Objects/Devices/pda.rsi
+      state: pda-maid
+    - sprite: Objects/Devices/pda.rsi
+      state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Dusk/Objects/Devices/pda.rsi
+    state: pda-maid
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-maid
+  - type: PdaBorderColor
+    borderColor: "#252525"
+    accentVColor: "#FFFFFF"
+  - type: Pda
+    id: JanitorIDCardMaid
+
+# Mime
+
+# Musician
+
+- type: entity
+  parent: MusicianPDA 
+  id: MusicianPDAPerformer
+  name: performer PDA
+  components:
+  - type: Pda
+    id: MusicianIDCardPerformer
+
+- type: entity
+  parent: MusicianPDA 
+  id: MusicianPDADJ
+  name: DJ PDA
+  components: # TODO: Sprite?
+  - type: Pda
+    id: MusicianIDCardDJ
+
+- type: entity
+  parent: MusicianPDA 
+  id: MusicianPDASinger
+  name: singer PDA
+  components:
+  - type: Pda
+    id: MusicianIDCardSinger
+
+- type: entity
+  parent: MusicianPDA 
+  id: MusicianPDABusker
+  name: busker PDA
+  components: # TODO: Sprite? Something more worn-down, because busker.
+  - type: Pda
+    id: MusicianIDCardBusker
+
+# Service Worker
+
+- type: entity
+  parent: ServiceWorkerPDA 
+  id: ServiceWorkerPDAWaiter
+  name: waiter PDA
+  components: 
+  - type: Pda
+    id: ServiceWorkerIDCardWaiter
+
+- type: entity
+  parent: ServiceWorkerPDA 
+  id: ServiceWorkerPDAStagehand
+  name: stagehand PDA
+  components: 
+  - type: Pda
+    id: ServiceWorkerIDCardStagehand
+
+# Zookeeper
+
+# Boxer
+
+- type: entity
+  parent: BoxerPDA 
+  id: BoxerPDAMartialArtist
+  name: martial artist PDA
+  components:
+  - type: Pda
+    id: BoxerIDCardMartialArtist
+
+- type: entity
+  parent: BoxerPDA 
+  id: BoxerPDAWrestler
+  name: wrestler PDA
+  components:
+  - type: Pda
+    id: BoxerIDCardWrestler
+
+- type: entity
+  parent: BoxerPDA 
+  id: BoxerPDAPhysicalTrainer
+  name: physical trainer PDA
+  components:
+  - type: Pda
+    id: BoxerIDCardPhysicalTrainer
+
+# Chaplain
+
+- type: entity
+  parent: ChaplainPDA 
+  id: ChaplainPDAPriest
+  name: priest PDA
+  components:
+  - type: Pda
+    id: ChaplainIDCardPriest
+
+- type: entity
+  parent: ChaplainPDA 
+  id: ChaplainPDAPriestess
+  name: priestess PDA
+  components:
+  - type: Pda
+    id: ChaplainIDCardPriestess
+
+- type: entity
+  parent: ChaplainPDA 
+  id: ChaplainPDACleric
+  name: cleric PDA
+  components:
+  - type: Pda
+    id: ChaplainIDCardCleric
+
+- type: entity
+  parent: ChaplainPDA 
+  id: ChaplainPDAReverend
+  name: reverend PDA
+  components:
+  - type: Pda
+    id: ChaplainIDCardReverend
+
+- type: entity
+  parent: ChaplainPDA 
+  id: ChaplainPDAShaman
+  name: shaman PDA
+  components:
+  - type: Pda
+    id: ChaplainIDCardShaman
+
+# Lawyer
+
+- type: entity
+  parent: LawyerPDA 
+  id: LawyerPDAAdvocate
+  name: advocate PDA
+  components: 
+  - type: Pda
+    id: LawyerIDCardAdvocate
+
+- type: entity
+  parent: LawyerPDA 
+  id: LawyerPDACaseworker
+  name: case worker PDA
+  components: 
+  - type: Pda
+    id: LawyerIDCardCaseWorker
+
+# Librarian
+
+- type: entity
+  parent: LibrarianPDA 
+  id: LibrarianPDACurator
+  name: curator PDA
+  components: 
+  - type: Pda
+    id: LibrarianIDCardCurator
+
+- type: entity
+  parent: LibrarianPDA 
+  id: LibrarianPDAArchivist
+  name: archivist PDA
+  components: 
+  - type: Pda
+    id: LibrarianIDCardArchivist
+
+# Passenger
+
+- type: entity
+  parent: PassengerPDA 
+  id: PassengerPDAAssistant
+  name: assistant PDA
+  components:
+  - type: Pda
+    id: PassengerIDCardAssistant
+
+- type: entity
+  parent: PassengerPDA 
+  id: PassengerPDAOffDutyCrew
+  name: off-duty crew PDA
+  description: 99 and 44/100ths percent pure plastic.
+  components:
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-clear
+  - type: PdaBorderColor
+    borderColor: "#288e4d"
+  - type: Pda
+    id: PassengerIDCardOffDutyCrew
+
+- type: entity
+  parent: PassengerPDA 
+  id: PassengerPDATourist
+  name: tourist PDA
+  description: 99 and 44/100ths percent pure plastic.
+  components:
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-clear
+  - type: PdaBorderColor
+    borderColor: "#288e4d"
+  - type: Pda
+    id: PassengerIDCardTourist
+
+# Reporter
+
+- type: entity
+  parent: ReporterPDA 
+  id: ReporterPDAJournalist
+  name: journalist PDA
+  components: 
+  - type: Pda
+    id: ReporterIDCardJournalist
+
+- type: entity
+  parent: ReporterPDA 
+  id: ReporterPDADocumentarian
+  name: documentarian PDA
+  components: 
+  - type: Pda
+    id: ReporterIDCardDocumentarian
+
+- type: entity
+  parent: ReporterPDA 
+  id: ReporterPDAInterviewer
+  name: interviewer PDA
+  components: 
+  - type: Pda
+    id: ReporterIDCardInterviewer

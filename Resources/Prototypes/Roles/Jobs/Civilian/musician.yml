@@ -7,7 +7,7 @@
   icon: "JobIconMusician"
   supervisors: job-supervisors-hire
   access:
-  - Maintenance # TODO Remove maint access for all gimmick jobs once access work is completed
+  #- Maintenance # TODO Remove maint access for all gimmick jobs once access work is completed # Dusk Change: Kill maints access level 
   - Theatre
   special:
   - !type:GiveItemOnHolidaySpecial
@@ -19,7 +19,7 @@
   equipment:
     eyes: ClothingEyesGlassesSunglasses
     shoes: ClothingShoesBootsLaceup
-    id: MusicianPDA
+    #id: MusicianPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetService # Dusk Change: Headset moved to loadout option
   #storage:
     #back:

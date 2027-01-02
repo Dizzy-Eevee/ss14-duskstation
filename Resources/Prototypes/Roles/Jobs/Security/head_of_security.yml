@@ -33,7 +33,7 @@
   - Brig
   - Security
   - Armory
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - External
   - Detective
   - Cryogenics
@@ -55,7 +55,7 @@
   id: HoSGear
   equipment:
     eyes: ClothingEyesGlassesSecurity
-    id: HoSPDA
+    #id: HoSPDA # Dusk Change: PDA in loadout
     gloves: ClothingHandsGlovesCombat
     # ears: ClothingHeadsetAltSecurity # Dusk Change: Headset moved to loadout option
     pocket1: WeaponDisabler

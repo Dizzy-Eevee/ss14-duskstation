@@ -944,6 +944,13 @@
   name: loadout-group-cargo-technician-id
   loadouts:
   - CargoTechnicianPDA
+  # Start Dusk Change: More PDAs
+  - CargoPDADeckWorker
+  - CargoPDAInventoryAssociate
+  - CargoPDACourier
+  - CargoPDAMailCarrier
+  - CargoPDAPilot
+  # End Dusk Change
   - SeniorCourierPDA
 
 - type: loadoutGroup
@@ -1101,6 +1108,11 @@
   name: loadout-group-station-engineer-id
   loadouts:
   - StationEngineerPDA
+  # Start Dusk Change: More PDAs
+  - EngineerPDAElectrician
+  - EngineerPDAMechanic
+  - EngineerPDAArchitect
+  # End Dusk Change
   - SeniorEngineerPDA
 
 - type: loadoutGroup
@@ -1283,6 +1295,13 @@
   name: loadout-group-scientist-id
   loadouts:
   - ScientistPDA
+  # Start Dusk Change: More PDAs
+  - SciencePDAResearcher
+  - SciencePDAXenoarcheologist
+  - SciencePDALabTech
+  - SciencePDAAnomalist
+  - SciencePDARoboticist
+  # End Dusk Change
   - SeniorResearcherPDA
 
 - type: loadoutGroup
@@ -1653,6 +1672,10 @@
   loadouts:
   - MedicalDoctorPDA
   - SeniorPhysicianPDA
+  # Start Dusk Change: More PDAs
+  - MedicalPDANurse
+  - MedicalPDAClinician
+  # End Dusk Change
 
 - type: loadoutGroup
   id: MedicalGloves

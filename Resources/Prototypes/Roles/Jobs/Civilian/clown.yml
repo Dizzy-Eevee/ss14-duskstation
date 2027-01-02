@@ -8,7 +8,7 @@
   supervisors: job-supervisors-hop
   access:
   - Theatre
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   special:
   - !type:AddComponentSpecial
     components:
@@ -33,7 +33,7 @@
     mask: ClothingMaskClown
     pocket1: BikeHorn
     pocket2: ClownRecorder
-    id: ClownPDA
+    #id: ClownPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetService # Dusk Change: Headset moved to loadout option
   inhand:
   - FoolboxFilled
