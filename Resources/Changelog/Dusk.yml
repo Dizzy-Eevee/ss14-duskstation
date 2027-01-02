@@ -3124,4 +3124,36 @@
   id: 330
   time: '2027-01-02T01:57:26.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/508
+- author: Dizzy-Eevee
+  changes:
+  - message: IPCs will now use a separate set of crew monitor status icons, with more
+      appropriately robotic terms.
+    type: Add
+  id: 331
+  time: '2027-01-02T03:55:23.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/509
+- author: Dizzy-Eevee, AraiMaia
+  changes:
+  - message: Added a new event where a utility pipe bursts, causing a large puddle
+      fire.
+    type: Add
+  id: 332
+  time: '2027-01-02T03:55:08.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/524
+- author: Dizzy-Eevee, deltanedas, DinnerCalzone
+  changes:
+  - message: All clown shoes, as well as ducky slippers, lizard plushie slippers,
+      and ducky galoshes, will now cause you to waddle when moving. This can be toggled
+      with an action.
+    type: Add
+  - message: Ducky slippers and lizard plushie slippers will now replace your footsteps
+      with quacks and wehs, respectively (the volume of these sounds has been significantly
+      lowered)
+    type: Tweak
+  - message: Reduced the volume of the ducky galoshes' footsteps to match the above
+      change.
+    type: Tweak
+  id: 333
+  time: '2027-01-02T03:55:36.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/468
 Order: -1
