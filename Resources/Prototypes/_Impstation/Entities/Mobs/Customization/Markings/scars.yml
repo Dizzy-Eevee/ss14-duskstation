@@ -17,7 +17,7 @@
 - type: marking
   id: ChestBackstabbed
   bodyPart: Chest
-  groupWhitelist: [Human, Reptilian, Slime, Arachnid, Moth, Vulpkanin]
+  groupWhitelist: [Human, Reptilian, Slime, Arachnid, Moth, Vulpkanin, Harpy] # Dusk Change: Add Harpy
   sprites:
   - sprite: _Impstation/Mobs/Customization/scars.rsi
     state: chest_backstabbed
@@ -25,7 +25,7 @@
 - type: marking
   id: ChestTwistingLeft
   bodyPart: Chest
-  groupWhitelist: [Human, Reptilian, Slime, Arachnid, Vulpkanin]
+  groupWhitelist: [Human, Reptilian, Slime, Arachnid, Vulpkanin, Harpy] # Dusk Change: Add Harpy
   sprites:
   - sprite: _Impstation/Mobs/Customization/scars.rsi
     state: chest_l_twisting
@@ -33,7 +33,7 @@
 - type: marking
   id: ChestTwistingRight
   bodyPart: Chest
-  groupWhitelist: [Human, Reptilian, Slime, Arachnid, Vulpkanin]
+  groupWhitelist: [Human, Reptilian, Slime, Arachnid, Vulpkanin, Harpy] # Dusk Change: Add Harpy
   sprites:
   - sprite: _Impstation/Mobs/Customization/scars.rsi
     state: chest_r_twisting
@@ -41,7 +41,7 @@
 - type: marking
   id: ChestStar
   bodyPart: Chest
-  groupWhitelist: [Human, Reptilian, Slime, Arachnid, Vulpkanin]
+  groupWhitelist: [Human, Reptilian, Slime, Arachnid, Vulpkanin, Harpy] # Dusk Change: Add Harpy
   sprites:
   - sprite: _Impstation/Mobs/Customization/scars.rsi
     state: chest_star
@@ -65,7 +65,7 @@
 - type: marking
   id: SmileScars
   bodyPart: Head
-  groupWhitelist: [Human, Slime]
+  groupWhitelist: [Human, Slime, Harpy] # Dusk Change: Add Harpy
   sprites:
   - sprite: _Impstation/Mobs/Customization/scars.rsi
     state: head_smile
@@ -73,7 +73,7 @@
 - type: marking
   id: HeadTwisting
   bodyPart: Head
-  groupWhitelist: [Human, Slime]
+  groupWhitelist: [Human, Slime, Harpy] # Dusk Change: Add Harpy
   sprites:
   - sprite: _Impstation/Mobs/Customization/scars.rsi
     state: head_twisting
@@ -81,7 +81,7 @@
 - type: marking
   id: HeadTwistingFlipped
   bodyPart: Head
-  groupWhitelist: [Human, Slime]
+  groupWhitelist: [Human, Slime, Harpy] # Dusk Change: Add Harpy
   sprites:
   - sprite: _Impstation/Mobs/Customization/scars.rsi
     state: head_twisting_flipped
@@ -105,7 +105,7 @@
 - type: marking
   id: TorsoIncision
   bodyPart: Chest
-  groupWhitelist: [Human, Reptilian, Slime, Arachnid, Vulpkanin]
+  groupWhitelist: [Human, Reptilian, Slime, Arachnid, Vulpkanin, Harpy] # Dusk Change: Add Harpy
   sprites:
   - sprite: _Impstation/Mobs/Customization/scars.rsi
     state: torso_incision

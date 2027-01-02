@@ -1,7 +1,7 @@
 - type: marking
   id: ChestCutHere
   bodyPart: Chest
-  groupWhitelist: [Human, Reptilian, Slime, Arachnid, Moth, Vulpkanin]
+  groupWhitelist: [Human, Reptilian, Slime, Arachnid, Moth, Vulpkanin, Harpy] # Dusk Change: Add Harpy
   coloring:
     default:
       type:

@@ -1,4 +1,5 @@
 using System.Numerics;
+using Content.Shared._Dusk.Medical.SuitSensors; // Dusk Change: Crew monitor sprite override
 using Content.Shared.Access.Systems;
 using Content.Shared.ActionBlocker;
 using Content.Shared.Clothing;
@@ -42,6 +43,7 @@ public abstract class SharedSuitSensorSystem : EntitySystem
     [Dependency] private readonly IGameTiming _timing = default!;
 
     private EntityQuery<SuitSensorComponent> _sensorQuery;
+    private EntityQuery<CrewMonitorSpriteOverrideComponent> _spriteQuery; // Dusk Change: Custom crewmon indicator sprites
     public override void Initialize()
     {
         base.Initialize();
@@ -59,6 +61,7 @@ public abstract class SharedSuitSensorSystem : EntitySystem
         SubscribeLocalEvent<SuitSensorComponent, SuitSensorChangeDoAfterEvent>(OnSuitSensorDoAfter);
 
         _sensorQuery = GetEntityQuery<SuitSensorComponent>();
+        _spriteQuery = GetEntityQuery<CrewMonitorSpriteOverrideComponent>(); // Dusk Change: Custom crewmon indicator sprites
     }
 
     /// <summary>
@@ -384,6 +387,12 @@ public abstract class SharedSuitSensorSystem : EntitySystem
         if (_mobThresholdSystem.TryGetThresholdForState(sensor.User.Value, MobState.Critical, out var critThreshold))
             totalDamageThreshold = critThreshold.Value.Int();
 
+        // Start Dusk Change: Get crew monitor icon override
+        string spritePath = "Interface/Alerts/human_crew_monitoring.rsi";
+        if (_spriteQuery.TryComp(sensor.User.Value, out var spriteOverride))
+            spritePath = spriteOverride.Sprite.ToString();
+        // End Dusk Change
+
         // finally, form suit sensor status
         var status = new SuitSensorStatus(GetNetEntity(sensor.User.Value), GetNetEntity(ent.Owner), userName, userJob, userJobIcon, userJobDepartments);
         switch (sensor.Mode)
@@ -422,6 +431,7 @@ public abstract class SharedSuitSensorSystem : EntitySystem
                 status.Coordinates = GetNetCoordinates(coordinates);
                 break;
         }
+        status.SpritePath = spritePath; // Dusk Change: Crew monitor sprite override
 
         return status;
     }
@@ -441,6 +451,7 @@ public abstract class SharedSuitSensorSystem : EntitySystem
             [SuitSensorConstants.NET_IS_ALIVE] = status.IsAlive,
             [SuitSensorConstants.NET_SUIT_SENSOR_UID] = status.SuitSensorUid,
             [SuitSensorConstants.NET_OWNER_UID] = status.OwnerUid,
+            [SuitSensorConstants.NET_SPRITE_PATH] = status.SpritePath, // Dusk Change: Crew monitor sprite override
         };
 
         if (status.TotalDamage != null)
@@ -477,6 +488,7 @@ public abstract class SharedSuitSensorSystem : EntitySystem
         payload.TryGetValue(SuitSensorConstants.NET_TOTAL_DAMAGE, out int? totalDamage);
         payload.TryGetValue(SuitSensorConstants.NET_TOTAL_DAMAGE_THRESHOLD, out int? totalDamageThreshold);
         payload.TryGetValue(SuitSensorConstants.NET_COORDINATES, out NetCoordinates? coords);
+        payload.TryGetValue(SuitSensorConstants.NET_SPRITE_PATH, out string? spritePath); // Dusk Change: Crew monitor sprite override
 
         var status = new SuitSensorStatus(ownerUid, suitSensorUid, name, job, jobIcon, jobDepartments)
         {
@@ -484,6 +496,7 @@ public abstract class SharedSuitSensorSystem : EntitySystem
             TotalDamage = totalDamage,
             TotalDamageThreshold = totalDamageThreshold,
             Coordinates = coords,
+            SpritePath = spritePath // Dusk Change: Crew monitor sprite override
         };
         return status;
     }

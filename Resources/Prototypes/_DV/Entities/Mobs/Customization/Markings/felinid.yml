@@ -39,7 +39,7 @@
 - type: marking
   id: FurredLeftArm
   bodyPart: LArm
-  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Dusk Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Vulpkanin] # Dusk Change: Match our species list 
   sprites:
   - sprite: _DV/Mobs/Customization/Felinid/felinid_limbs.rsi
     state: furred_l_arm
@@ -47,7 +47,7 @@
 - type: marking
   id: FurredRightArm
   bodyPart: RArm
-  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Dusk Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Vulpkanin] # Dusk Change: Match our species list 
   sprites:
   - sprite: _DV/Mobs/Customization/Felinid/felinid_limbs.rsi
     state: furred_r_arm
@@ -55,7 +55,7 @@
 - type: marking
   id: FurredLeftLeg
   bodyPart: LLeg
-  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Dusk Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Vulpkanin] # Dusk Change: Match our species list 
   sprites:
   - sprite: _DV/Mobs/Customization/Felinid/felinid_limbs.rsi
     state: furred_l_leg
@@ -63,7 +63,7 @@
 - type: marking
   id: FurredRightLeg
   bodyPart: RLeg
-  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Dusk Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Vulpkanin] # Dusk Change: Match our species list 
   sprites:
   - sprite: _DV/Mobs/Customization/Felinid/felinid_limbs.rsi
     state: furred_r_leg
@@ -71,7 +71,7 @@
 - type: marking
   id: FurredLeftFoot
   bodyPart: LFoot
-  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Dusk Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Vulpkanin] # Dusk Change: Match our species list 
   sprites:
   - sprite: _DV/Mobs/Customization/Felinid/felinid_limbs.rsi
     state: furred_l_foot
@@ -79,7 +79,7 @@
 - type: marking
   id: FurredRightFoot
   bodyPart: RFoot
-  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Dusk Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Vulpkanin] # Dusk Change: Match our species list 
   sprites:
   - sprite: _DV/Mobs/Customization/Felinid/felinid_limbs.rsi
     state: furred_r_foot
@@ -87,7 +87,7 @@
 - type: marking
   id: FurredLeftHand
   bodyPart: LHand
-  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Dusk Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Vulpkanin] # Dusk Change: Match our species list 
   sprites:
   - sprite: _DV/Mobs/Customization/Felinid/felinid_limbs.rsi
     state: furred_l_hand
@@ -95,7 +95,7 @@
 - type: marking
   id: FurredRightHand
   bodyPart: RHand
-  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Dusk Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Vulpkanin] # Dusk Change: Match our species list 
   sprites:
   - sprite: _DV/Mobs/Customization/Felinid/felinid_limbs.rsi
     state: furred_r_hand

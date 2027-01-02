@@ -3124,4 +3124,65 @@
   id: 330
   time: '2027-01-02T01:57:26.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/508
+- author: Dizzy-Eevee
+  changes:
+  - message: IPCs will now use a separate set of crew monitor status icons, with more
+      appropriately robotic terms.
+    type: Add
+  id: 331
+  time: '2027-01-02T03:55:23.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/509
+- author: Dizzy-Eevee, AraiMaia
+  changes:
+  - message: Added a new event where a utility pipe bursts, causing a large puddle
+      fire.
+    type: Add
+  id: 332
+  time: '2027-01-02T03:55:08.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/524
+- author: Dizzy-Eevee, deltanedas, DinnerCalzone
+  changes:
+  - message: All clown shoes, as well as ducky slippers, lizard plushie slippers,
+      and ducky galoshes, will now cause you to waddle when moving. This can be toggled
+      with an action.
+    type: Add
+  - message: Ducky slippers and lizard plushie slippers will now replace your footsteps
+      with quacks and wehs, respectively (the volume of these sounds has been significantly
+      lowered)
+    type: Tweak
+  - message: Reduced the volume of the ducky galoshes' footsteps to match the above
+      change.
+    type: Tweak
+  id: 333
+  time: '2027-01-02T03:55:36.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/468
+- author: Dizzy-Eevee
+  changes:
+  - message: Harpies are now able to select all chest/head markings available to humans.
+    type: Add
+  - message: Harpies are no longer allowed to select the felinid furred limb markings.
+    type: Remove
+  - message: Harpies are no longer forced to wear underwear.
+    type: Remove
+  id: 334
+  time: '2027-01-02T04:22:44.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/519
+- author: Dizzy-Eevee
+  changes:
+  - message: You can no longer execute yourself.
+    type: Remove
+  id: 335
+  time: '2027-01-02T04:22:54.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/520
+- author: Dizzy-Eevee, princesspengy, deltanedas
+  changes:
+  - message: All jobs now have alternate PDAs available in their loadouts which give
+      alternative titles. Except Mime and Zookeeper. I didn't have any ideas for those
+      two I'm so sorry
+    type: Add
+  - message: Senior PDAs now give an appropriate title.
+    type: Tweak
+  id: 336
+  time: '2027-01-02T05:45:34.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/521
 Order: -1
