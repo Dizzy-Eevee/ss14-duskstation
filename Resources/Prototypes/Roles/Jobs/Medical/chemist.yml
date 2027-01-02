@@ -18,7 +18,7 @@
   access:
   - Medical
   - Chemistry
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
 
 - type: startingGear
   id: ChemistGear

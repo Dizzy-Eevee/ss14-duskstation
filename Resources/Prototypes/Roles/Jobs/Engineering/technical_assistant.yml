@@ -15,7 +15,7 @@
   supervisors: job-supervisors-engineering
   canBeAntag: false
   access:
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - Engineering
   - Atmospherics # Dusk Change - Add Atmos access to TA's - Engi is barely two departments, TA's should be able to learn it all.
   - External

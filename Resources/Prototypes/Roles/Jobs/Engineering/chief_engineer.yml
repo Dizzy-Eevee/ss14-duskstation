@@ -27,7 +27,7 @@
   supervisors: job-supervisors-captain
   canBeAntag: false
   access:
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   - Engineering
   - Command
   - External

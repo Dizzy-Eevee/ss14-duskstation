@@ -14,7 +14,7 @@
   canBeAntag: false
   access:
   - Medical
-  - Maintenance
+  #- Maintenance # Dusk Change: Kill maints access level
   # Dusk Change Start - Learner Role Tweaks
   extendedAccess:
   - Chemistry

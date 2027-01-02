@@ -303,13 +303,15 @@
   - type: AccessReader
     access: [["External"]]
 
-- type: entity
-  parent: DoorElectronics
-  id: DoorElectronicsMaintenance
-  suffix: Maintenance, Locked
-  components:
-  - type: AccessReader
-    access: [["Maintenance"]]
+# Start Dusk Change: Kill maints access level
+#- type: entity
+#  parent: DoorElectronics
+#  id: DoorElectronicsMaintenance
+#  suffix: Maintenance, Locked
+#  components:
+#  - type: AccessReader
+#    access: [["Maintenance"]]
+# End Dusk Change
 
 - type: entity
   parent: DoorElectronics

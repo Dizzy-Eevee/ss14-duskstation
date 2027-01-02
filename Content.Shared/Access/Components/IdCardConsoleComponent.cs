@@ -65,7 +65,7 @@ public sealed partial class IdCardConsoleComponent : Component
         "Janitor",
         "Kitchen",
         "Lawyer",
-        "Maintenance",
+        //"Maintenance", // Dusk Change: Kill maints access level
         "Medical",
         "Quartermaster",
         "Research",
