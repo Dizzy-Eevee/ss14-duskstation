@@ -3096,4 +3096,14 @@
   id: 327
   time: '2027-01-01T19:13:35.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/522
+- author: SomegnihT
+  changes:
+  - message: The TEG's hot and cold loops in Elkridge now have a pump to pump gas
+      into them.
+    type: Add
+  - message: The south atmos APC in Elkridge is now connected with an LV wire.
+    type: Fix
+  id: 328
+  time: '2027-01-02T00:26:27.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/528
 Order: -1
