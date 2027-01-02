@@ -1,7 +1,7 @@
 - type: marking
   id: EarringsStudLeft
   bodyPart: Head
-  groupWhitelist: [Arachnid, Diona, Human, Moth, Reptilian, Slime, Vox]
+  groupWhitelist: [Arachnid, Diona, Human, Moth, Reptilian, Slime, Vox, Harpy] # Dusk Change: Add Harpy
   coloring:
     default:
       type:
@@ -14,7 +14,7 @@
 - type: marking
   id: EarringsStudRight
   bodyPart: Head
-  groupWhitelist: [Arachnid, Diona, Human, Moth, Reptilian, Slime, Vox]
+  groupWhitelist: [Arachnid, Diona, Human, Moth, Reptilian, Slime, Vox, Harpy] # Dusk Change: Add Harpy
   coloring:
     default:
       type:
@@ -27,7 +27,7 @@
 - type: marking
   id: EarringsHeavyLeft
   bodyPart: Head
-  groupWhitelist: [Arachnid, Diona, Human, Moth, Reptilian, Slime, Vox]
+  groupWhitelist: [Arachnid, Diona, Human, Moth, Reptilian, Slime, Vox, Harpy] # Dusk Change: Add Harpy
   coloring:
     default:
       type:
@@ -40,7 +40,7 @@
 - type: marking
   id: EarringsHeavyRight
   bodyPart: Head
-  groupWhitelist: [Arachnid, Diona, Human, Moth, Reptilian, Slime, Vox]
+  groupWhitelist: [Arachnid, Diona, Human, Moth, Reptilian, Slime, Vox, Harpy] # Dusk Change: Add Harpy
   coloring:
     default:
       type:
@@ -53,7 +53,7 @@
 - type: marking
   id: EarringsDropBasicLeft
   bodyPart: Head
-  groupWhitelist: [Arachnid, Diona, Human, Moth, Reptilian, Slime, Vox]
+  groupWhitelist: [Arachnid, Diona, Human, Moth, Reptilian, Slime, Vox, Harpy] # Dusk Change: Add Harpy
   coloring:
     default:
       type:
@@ -66,7 +66,7 @@
 - type: marking
   id: EarringsDropBasicRight
   bodyPart: Head
-  groupWhitelist: [Arachnid, Diona, Human, Moth, Reptilian, Slime, Vox]
+  groupWhitelist: [Arachnid, Diona, Human, Moth, Reptilian, Slime, Vox, Harpy] # Dusk Change: Add Harpy
   coloring:
     default:
       type:

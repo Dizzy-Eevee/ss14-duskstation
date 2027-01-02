@@ -1,7 +1,7 @@
 - type: marking
   id: GauzeLefteyePatch
   bodyPart: Eyes
-  groupWhitelist: [Human, Arachnid, Vulpkanin, Rodentia] # Dusk Change - Add Vulps & Rodentia
+  groupWhitelist: [Human, Arachnid, Vulpkanin, Rodentia, Harpy] # Dusk Change - Add Vulps, Rodentia & Harpy
   coloring:
     default:
       type:
@@ -14,7 +14,7 @@
 - type: marking
   id: GauzeLefteyePad
   bodyPart: Eyes
-  groupWhitelist: [Human, Reptilian, Arachnid, Vulpkanin, Rodentia] # Dusk Change - Add Vulps & Rodentia
+  groupWhitelist: [Human, Reptilian, Arachnid, Vulpkanin, Rodentia, Harpy] # Dusk Change - Add Vulps, Rodentia & Harpy
   coloring:
     default:
       type:
@@ -27,7 +27,7 @@
 - type: marking
   id: GauzeRighteyePatch
   bodyPart: Eyes
-  groupWhitelist: [Human, Arachnid, Vulpkanin, Rodentia] # Dusk Change - Add Vulps & Rodentia
+  groupWhitelist: [Human, Arachnid, Vulpkanin, Rodentia, Harpy] # Dusk Change - Add Vulps, Rodentia & Harpy
   coloring:
     default:
       type:
@@ -40,7 +40,7 @@
 - type: marking
   id: GauzeRighteyePad
   bodyPart: Eyes
-  groupWhitelist: [Human, Reptilian, Arachnid, Vulpkanin, Rodentia] # Dusk Change - Add Vulps & Rodentia
+  groupWhitelist: [Human, Reptilian, Arachnid, Vulpkanin, Rodentia, Harpy] # Dusk Change - Add Vulps, Rodentia & Harpy
   coloring:
     default:
       type:
@@ -53,7 +53,7 @@
 - type: marking
   id: GauzeBlindfold
   bodyPart: Eyes
-  groupWhitelist: [Human, Arachnid, Vulpkanin, Rodentia] # Dusk Change - Add Vulps & Rodentia
+  groupWhitelist: [Human, Arachnid, Vulpkanin, Rodentia, Harpy] # Dusk Change - Add Vulps, Rodentia & Harpy
   coloring:
     default:
       type:
@@ -66,7 +66,7 @@
 - type: marking
   id: GauzeShoulder
   bodyPart: Chest
-  groupWhitelist: [Human, Reptilian, Arachnid, Vulpkanin, Rodentia] # Dusk Change - Add Vulps & Rodentia
+  groupWhitelist: [Human, Reptilian, Arachnid, Vulpkanin, Rodentia, Harpy] # Dusk Change - Add Vulps, Rodentia & Harpy
   coloring:
     default:
       type:
@@ -79,7 +79,7 @@
 - type: marking
   id: GauzeStomach
   bodyPart: Chest
-  groupWhitelist: [Human, Reptilian, Arachnid, Vulpkanin, Rodentia] # Dusk Change - Add Vulps & Rodentia
+  groupWhitelist: [Human, Reptilian, Arachnid, Vulpkanin, Rodentia, Harpy] # Dusk Change - Add Vulps, Rodentia & Harpy
   coloring:
     default:
       type:
@@ -209,7 +209,7 @@
 - type: marking
   id: GauzeHead
   bodyPart: Head
-  groupWhitelist: [Human, Reptilian, Arachnid, Moth]
+  groupWhitelist: [Human, Reptilian, Arachnid, Moth, Harpy] # Dusk Change - Add Harpy
   coloring:
     default:
       type:
