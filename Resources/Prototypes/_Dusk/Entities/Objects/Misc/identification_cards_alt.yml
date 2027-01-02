@@ -51,14 +51,6 @@
   - type: IdCard
     jobTitle: job-name-alt-senior-guard
 
-- type: entity
-  parent: SecurityIDCard
-  id: SecurityIDCardPeacekeeper
-  name: peacekeeper ID card
-  components:
-  - type: IdCard
-    jobTitle: job-name-alt-peacekeeper
-
 # Quartermaster
 
 - type: entity
@@ -68,25 +60,6 @@
   components:
   - type: IdCard
     jobTitle: job-name-alt-logistics-officer
-
-- type: entity
-  parent: QuartermasterIDCard
-  id: QuartermasterIDCardSalvageTeamLeader
-  name: salvage team leader ID card
-  components:
-  - type: Sprite
-    layers:
-    - state: silver
-    - state: stripe_top
-      color: &color-supply-top "#b18644"
-    - state: stripe_bottom
-      color: &color-supply-bottom "#5b4523"
-    - sprite: &dusk-icon-rsi /Textures/_Dusk/Interface/Misc/job_icons.rsi
-      offset: &icon-offset -0.09375, 0.0625
-      state: SalvageTeamLeader
-  - type: IdCard
-    jobTitle: job-name-alt-salvage-team-leader
-    jobIcon: JobIconSalvageTeamLeader
 
 # Cargo Technician
 
@@ -463,19 +436,8 @@
   id: HoPIDCardHD
   name: hospitality director ID card
   components:
-  - type: Sprite
-    layers:
-    - state: silver
-    - state: stripe_top
-      color: &color-service-top "#639137"
-    - state: stripe_bottom
-      color: &color-service-bottom "#446326"
-    - sprite: *dusk-icon-rsi
-      offset: *icon-offset
-      state: HospitalityDirector
   - type: IdCard
     jobTitle: job-name-alt-hospitality-director
-    jobIcon: JobIconHospitalityDirector
 
 # Bartender
 
