@@ -3114,4 +3114,14 @@
   id: 329
   time: '2027-01-02T01:51:18.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/504
+- author: Dizzy-Eevee
+  changes:
+  - message: Examining brains will now indicate if the owner is SSD or catatonic.
+    type: Add
+  - message: IPCs and their brains now have unique examine text for being dead, SSD,
+      or catatonic.
+    type: Add
+  id: 330
+  time: '2027-01-02T01:57:26.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/508
 Order: -1
