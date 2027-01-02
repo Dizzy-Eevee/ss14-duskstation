@@ -19,12 +19,10 @@ job-name-alt-inspector = Inspector
 # Security Guard
 
 job-name-alt-senior-guard = Senior Guard
-job-name-alt-peacekeeper = Peacekeeper
 
 # Quartermaster
 
 job-name-alt-logistics-officer = Logistics Officer
-job-name-alt-salvage-team-leader = Salvage Team Leader
 
 # Cargo Technician
 

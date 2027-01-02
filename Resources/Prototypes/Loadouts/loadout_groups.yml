@@ -1479,9 +1479,6 @@
   name: loadout-group-security-id
   loadouts:
   - SecurityPDA
-  # Start Dusk Change: More PDAs
-  - SecurityPDAPeacekeeper
-  # End Dusk Change
   - SeniorOfficerPDA
 
 - type: loadoutGroup
