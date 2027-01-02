@@ -9,12 +9,14 @@
 
 # Thief single items
 
-- type: stealTargetGroup
-  id: ClothingEyesGlassesMedical
-  name: steal-target-groups-cmogoggles
-  sprite:
-    sprite: _Harmony/Clothing/Eyes/Glasses/cmo.rsi
-    state: icon
+# Start Dusk Change: Kill MedHud
+# - type: stealTargetGroup
+  # id: ClothingEyesGlassesMedical
+  # name: steal-target-groups-cmogoggles
+  # sprite:
+    # sprite: _Harmony/Clothing/Eyes/Glasses/cmo.rsi
+    # state: icon
+# End Dusk Change
 
 # Traitor single items
 

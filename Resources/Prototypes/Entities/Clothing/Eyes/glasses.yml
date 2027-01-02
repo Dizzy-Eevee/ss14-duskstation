@@ -215,10 +215,13 @@
     - WhitelistChameleon
 
 - type: entity
-  parent: [ClothingEyesBase, ShowSecurityIcons, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
+  parent: [ClothingEyesBase, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp, remove ShowSecurityIcons
   id: ClothingEyesGlassesSecurity
   name: security glasses
-  description: Upgraded sunglasses that provide flash immunity and a security HUD.
+  # Start Dusk Change: Rewrite description | Kill SecHud
+  #description: Upgraded sunglasses that provide flash immunity and a security HUD.
+  description: Fancy red sunglasses for the discerning security guard.
+  # End Dusk Change
   components:
   - type: Sprite
 # Harmony Change - Changed sprite path
@@ -233,9 +236,11 @@
   - type: FlashImmunity
   - type: EyeProtection
     protectionTime: 5
-  - type: Construction
-    graph: GlassesSecHUD
-    node: glassesSec
+  # Start Dusk Change: Kill SecHud (make it uncraftable, just in case
+  #- type: Construction
+  #  graph: GlassesSecHUD
+  #  node: glassesSec
+  # End Dusk Change
   - type: Tag
     tags:
     - HamsterWearable
@@ -252,7 +257,10 @@
   parent: [ClothingEyesBase, BaseCommandContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
   id: ClothingEyesGlassesCommand
   name: administration glasses
-  description: Upgraded sunglasses that provide flash immunity and show ID card status.
+  # Start Dusk Change: Rewrite descriptions | Kill Crew huds
+  #description: Upgraded sunglasses that provide flash immunity and show ID card status.
+  description: Fancy blue sunglasses, to match the suit.
+  # End Dusk Change
   components:
   - type: Sprite
     # Harmony Change - Changed sprite path
@@ -274,7 +282,7 @@
     - WhitelistChameleon
   - type: IdentityBlocker
     coverage: EYES
-  - type: ShowJobIcons
+  #- type: ShowJobIcons # Dusk Change: Kill Crew huds
 
 - type: entity
   parent: [ClothingEyesBase, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
@@ -342,7 +350,7 @@
   - type: FlashImmunity
 
 - type: entity
-  parent: [ClothingEyesBase, ShowSecurityIcons, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
+  parent: [ClothingEyesBase, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp, remove ShowSecurityIcons
   id: ClothingEyesGlassesNoir
   name: noir-tech glasses
   description: A pair of glasses that simulate what the world looked like before the invention of color.

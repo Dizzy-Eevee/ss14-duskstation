@@ -34,7 +34,7 @@
   job: MedicalDoctor
   equipment:
     head: ClothingHeadNurseHat
-    eyes: ClothingEyesHudMedical
+    #eyes: ClothingEyesHudMedical # Dusk Change: Kill MedHud
     mask: ClothingMaskSterile
     neck: ClothingNeckStethoscope
     outerClothing: ClothingOuterCoatLab

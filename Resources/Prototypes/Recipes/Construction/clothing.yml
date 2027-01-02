@@ -70,13 +70,15 @@
   category: construction-category-clothing
   objectType: Item
 
-- type: construction
-  id: ClothingEyesHudMedSec
-  graph: HudMedSec
-  startNode: start
-  targetNode: medsecHud
-  category: construction-category-clothing
-  objectType: Item
+# Start Dusk Change: Kill Med/Sec Huds
+#- type: construction
+#  id: ClothingEyesHudMedSec
+#  graph: HudMedSec
+#  startNode: start
+#  targetNode: medsecHud
+#  category: construction-category-clothing
+#  objectType: Item
+# End Dusk Change
 
 - type: construction
   id: ClothingShoeSlippersDuck
@@ -94,13 +96,15 @@
   category: construction-category-clothing
   objectType: Item
 
-- type: construction
-  id: ClothingEyesGlassesSecurity
-  graph: GlassesSecHUD
-  startNode: start
-  targetNode: glassesSec
-  category: construction-category-clothing
-  objectType: Item
+# Start Dusk Change: Kill SecHud
+#- type: construction
+#  id: ClothingEyesGlassesSecurity
+#  graph: GlassesSecHUD
+#  startNode: start
+#  targetNode: glassesSec
+#  category: construction-category-clothing
+#  objectType: Item
+# End Dusk Change
 
 - type: construction
   id: ClothingBeltQuiver

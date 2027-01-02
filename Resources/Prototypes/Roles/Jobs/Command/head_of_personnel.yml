@@ -85,7 +85,7 @@
     gloves: ClothingHandsGlovesHop
     # ears: ClothingHeadsetAltCommand # Dusk Change: Headset moved to loadout option
     belt: BoxFolderClipboardThreePapers
-    eyes: ClothingEyesHudCommand
+    #eyes: ClothingEyesHudCommand # Dusk Change: Kill Crew huds
     pocket1: BookSOP #Harmony Change
   storage:
     back:
@@ -97,7 +97,7 @@
   hasMindShield: true
   equipment:
     head: ClothingHeadHatHopcap
-    eyes: ClothingEyesHudCommand
+    #eyes: ClothingEyesHudCommand # Dusk Change: Kill Crew huds
     mask: ClothingMaskNeckGaiterRed
     neck: ClothingNeckCloakHop
     outerClothing: ClothingOuterWinterHoP

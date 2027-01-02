@@ -144,7 +144,7 @@
     - id: DoorRemoteService
     - id: HoPIDCard
     # - id: WeaponDisabler # Dusk Change - Remove HoP Disabler
-    - id: ClothingEyesHudCommand
+    #- id: ClothingEyesHudCommand # Dusk Change: Kill Crew huds
     - id: BookSOP # Harmony Change
     - id: BoxTapeRecorder # Dusk Change - HoP can use these for recording interviews etc to cut down on paperwork
     - id: BriefcaseHoP # Dusk Change - Add HoP's briefcase to their locker
@@ -224,7 +224,7 @@
     children:
     - id: BoxEncryptionKeyMedical
     - id: ClothingBackpackDuffelSurgeryFilled
-    - id: ClothingEyesGlassesMedical # Harmony: hud -> glasses
+    #eyes: ClothingEyesHudMedical # Dusk Change: Kill MedHud
     - id: ClothingHandsGlovesNitrile
     - id: ClothingHeadsetAltMedical
     - id: ClothingMaskSterile

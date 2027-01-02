@@ -45,8 +45,10 @@
     - id: ClothingHeadMirror
       prob: 0.1
     - id: ClothingHandsGlovesLatex
-    - id: ClothingHeadsetMedical
-    - id: ClothingEyesHudMedical
+    # Start Dusk Change: Kill MedHud
+    #- id: ClothingHeadsetMedical
+    #- id: ClothingEyesHudMedical
+    # End Dusk Change
     - !type:GroupSelector
       children:
       - id: ClothingHeadHatSurgcapGreen
@@ -126,7 +128,7 @@
     - id: ClothingOuterWinterPara
     - id: ClothingUniformJumpsuitParamedic
     - id: ClothingUniformJumpskirtParamedic
-    - id: ClothingEyesHudMedical
+    #- id: ClothingEyesHudMedical # Dusk Change: Kill MedHud
     - id: ClothingHandsGlovesLatex
     - id: ClothingHeadsetMedical
     - id: ClothingMaskSterile

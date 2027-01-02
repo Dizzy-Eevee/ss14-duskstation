@@ -509,7 +509,7 @@
   - ChiefMedicalOfficerOuterClothing
   - ChiefMedicalOfficerNeck
   - ChiefMedicalOfficerShoes
-  - MedicalEyewear
+  - Glasses # Dusk Chage: MedicalEyewear -> Glasses | Kill MedHud
   - SurvivalMedical
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -530,7 +530,7 @@
   - MedicalDoctorOuterClothing
   - MedicalShoes
   - MedicalDoctorPDA
-  - MedicalEyewear
+  - Glasses # Dusk Chage: MedicalEyewear -> Glasses | Kill MedHud
   - SurvivalMedical
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -544,7 +544,7 @@
   - HeadsetsDoctor # Dusk Change - Headsets
   - MedicalInternJumpsuit
   - MedicalBackpack
-  - MedicalEyewear
+  - Glasses # Dusk Chage: MedicalEyewear -> Glasses | Kill MedHud
   - SurvivalMedical
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab
@@ -580,7 +580,7 @@
   - MedicalBackpack
   - ParamedicOuterClothing
   - ParamedicShoes
-  - MedicalEyewear
+  - Glasses # Dusk Chage: MedicalEyewear -> Glasses | Kill MedHud
   - SurvivalMedical
   - Trinkets
   - Accessibility # Dusk Change - Add accessibility tab

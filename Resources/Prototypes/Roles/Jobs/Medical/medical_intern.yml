@@ -44,7 +44,7 @@
   job: MedicalIntern
   equipment:
     head: ClothingHeadHatBeretMedic
-    eyes: ClothingEyesHudMedical
+    #eyes: ClothingEyesHudMedical # Dusk Change: Kill MedHud
     mask: ClothingMaskSterile
     neck: ClothingNeckStethoscope
     outerClothing: ClothingOuterCoatLabOpened

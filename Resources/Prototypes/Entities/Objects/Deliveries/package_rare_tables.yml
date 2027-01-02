@@ -90,10 +90,12 @@
       children:
       - id: ClothingShoesBootsWinterMed
       - id: ClothingOuterWinterMed
-    - !type:GroupSelector
-      children:
-      - id: ClothingEyesHudMedical
-      - id: ClothingEyesEyepatchHudMedical
+    # Start Dusk Change: Kill MedHud
+    #- !type:GroupSelector
+    #  children:
+    #  - id: ClothingEyesHudMedical
+    #  - id: ClothingEyesEyepatchHudMedical
+    # End Dusk Change
     - id: ClothingBeltMedical
     - id: ClothingShoesColorWhite
 

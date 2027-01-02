@@ -34,7 +34,7 @@
   job: Paramedic
   equipment:
     head: ClothingHeadHatParamedicsoft
-    eyes: ClothingEyesHudMedical
+    #eyes: ClothingEyesHudMedical # Dusk Change: Kill MedHud
     mask: ClothingMaskSterile
     neck: ClothingNeckStethoscope
     outerClothing: ClothingOuterCoatParamedicWB

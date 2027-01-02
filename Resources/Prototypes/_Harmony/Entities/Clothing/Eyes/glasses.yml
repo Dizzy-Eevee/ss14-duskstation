@@ -1,5 +1,5 @@
 - type: entity
-  parent: [ClothingEyesBase, ShowSecurityIcons, ShowMedicalIcons, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
+  parent: [ClothingEyesBase, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp, remove ShowSecurityIcons and ShowMedicalIcons
   id: ClothingEyesGlassesBrigmedicHarmony
   name: brigmedic visor
   description: A unique pair of visors made by the Cybersun branch of the Syndicate, then stolen and upgraded by Nanotrasen for their brigmedics.
@@ -16,22 +16,6 @@
     - WhitelistChameleon
   - type: IdentityBlocker
     coverage: EYES
-
-- type: entity
-  parent: [ClothingEyesBase, ShowMedicalIcons, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
-  id: ClothingEyesGlassesMedical
-  name: medical analysis goggles
-  description: Goggles that can scan the chemical composition of a solution and have the health scanning capabilities of a medical hud.
-  components:
-    - type: Sprite
-      sprite: _Harmony/Clothing/Eyes/Glasses/cmo.rsi
-    - type: Clothing
-      sprite: _Harmony/Clothing/Eyes/Glasses/cmo.rsi
-    - type: SolutionScanner
-    - type: IdentityBlocker
-      coverage: EYES
-    - type: StealTarget
-      stealGroup: ClothingEyesGlassesMedical
 
 - type: entity
   parent: [ClothingEyesBase, BaseCargoContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp

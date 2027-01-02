@@ -15,16 +15,18 @@
 
 ## Medical
 
-- type: entity
-  parent: BaseThiefStealObjective
-  id: CMOGogglesStealObjective
-  components:
-  - type: NotJobRequirement
-    jobs: [ ChiefMedicalOfficer ]
-  - type: StealCondition
-    stealGroup: ClothingEyesGlassesMedical
-  - type: Objective
-    difficulty: 1
+# Start Dusk Change: Kill MedHud
+# - type: entity
+  # parent: BaseThiefStealObjective
+  # id: CMOGogglesStealObjective
+  # components:
+  # - type: NotJobRequirement
+    # jobs: [ ChiefMedicalOfficer ]
+  # - type: StealCondition
+    # stealGroup: ClothingEyesGlassesMedical
+  # - type: Objective
+    # difficulty: 1
+# End Dusk Change
 
 ## Other
 

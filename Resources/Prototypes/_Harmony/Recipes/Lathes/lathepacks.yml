@@ -53,8 +53,10 @@
   # Surgery
   - CircularSaw
   # Other
-  - ClothingEyesEyepatchHudMedical
-  - ClothingEyesHudMedical
+  # Start Dusk Change: Kill MedHud
+  #- ClothingEyesEyepatchHudMedical
+  #- ClothingEyesHudMedical
+  # End Dusk Change
 
 ## Security
 - type: latheRecipePack

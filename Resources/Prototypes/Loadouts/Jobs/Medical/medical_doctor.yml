@@ -177,12 +177,14 @@
     mask: ClothingMaskSterile
 
 #Eyewear
-- type: loadout
-  id: MedicalHud
-  equipment:
-    eyes: ClothingEyesHudMedical
+# Start Dusk Change: Kill MedHud
+#- type: loadout
+#  id: MedicalHud
+#  equipment:
+#    eyes: ClothingEyesHudMedical
 
-- type: loadout
-  id: MedicalEyePatchHud
-  equipment:
-    eyes: ClothingEyesEyepatchHudMedical
+#- type: loadout
+#  id: MedicalEyePatchHud
+#  equipment:
+#    eyes: ClothingEyesEyepatchHudMedical
+#  End Dusk Change

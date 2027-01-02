@@ -137,7 +137,7 @@
     back: ClothingBackpackBrigmedic
     shoes: ClothingShoesColorRed
     gloves: ClothingHandsGlovesNitrile
-    eyes: ClothingEyesHudMedical
+    #eyes: ClothingEyesHudMedical # Dusk Change: Kill MedHud
     head: ClothingHeadHatBeretBrigmedic
     id: BrigmedicPDA
     ears: ClothingHeadsetBrigmedic

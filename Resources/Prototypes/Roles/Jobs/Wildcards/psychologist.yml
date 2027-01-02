@@ -33,7 +33,7 @@
   job: Psychologist
   equipment:
     head: ClothingHeadHatBeretMedic
-    eyes: ClothingEyesHudMedical
+    #eyes: ClothingEyesHudMedical # Dusk Change: Kill MedHud
     mask: ClothingMaskSterile
     outerClothing: ClothingOuterCoatLab
     neck: ClothingNeckStethoscope

@@ -49,6 +49,7 @@
   parent: [ClothingEyesBase, ShowMedicalIcons, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
   id: ClothingEyesHudMedical
   name: medical hud
+  suffix: DO NOT MAP # Dusk Change: Kill MedHud
   description: A heads-up display that scans the humanoids in view and provides accurate data about their health status.
   components:
   - type: Sprite
@@ -65,6 +66,7 @@
   parent: [ClothingEyesHudBase, ShowSecurityIcons, BaseSecurityContraband]
   id: ClothingEyesHudSecurity
   name: security hud
+  suffix: DO NOT MAP # Dusk Change: Kill SecHud
   description: A heads-up display that scans the humanoids in view and provides accurate data about their ID status and security records.
   components:
   - type: Sprite
@@ -176,15 +178,18 @@
   parent: [ClothingEyesHudBase, ShowSecurityIcons, ShowMedicalIcons, BaseSecurityCommandContraband]
   id: ClothingEyesHudMedSec
   name: medsec hud
+  suffix: DO NOT MAP # Dusk Change: Kill Med/SecHud
   description: An eye display that looks like a mixture of medical and security huds.
   components:
   - type: Sprite
     sprite: Clothing/Eyes/Hud/medsec.rsi
   - type: Clothing
     sprite: Clothing/Eyes/Hud/medsec.rsi
-  - type: Construction
-    graph: HudMedSec
-    node: medsecHud
+  # Start Dusk Change: Kill Med/Sec Huds (make it uncraftable just in case)
+  #- type: Construction
+  #  graph: HudMedSec
+  #  node: medsecHud
+  # End Dusk Change
 
 - type: entity
   parent: [ClothingEyesHudBase, ShowSecurityIcons, ShowMedicalIcons]

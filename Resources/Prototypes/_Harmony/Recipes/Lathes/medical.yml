@@ -11,20 +11,22 @@
   id: CircularSaw
   result: SawElectric
 
-- type: latheRecipe
-  id: ClothingEyesHudMedical
-  result: ClothingEyesHudMedical
-  completetime: 2
-  materials:
-    Steel: 200
-    Plastic: 300
-    Glass: 500
+# Start Dusk Change: Kill MedHud
+# - type: latheRecipe
+  # id: ClothingEyesHudMedical
+  # result: ClothingEyesHudMedical
+  # completetime: 2
+  # materials:
+    # Steel: 200
+    # Plastic: 300
+    # Glass: 500
 
-- type: latheRecipe
-  id: ClothingEyesEyepatchHudMedical
-  result: ClothingEyesEyepatchHudMedical
-  completetime: 2
-  materials:
-    Steel: 200
-    Plastic: 300
-    Glass: 500
+# - type: latheRecipe
+  # id: ClothingEyesEyepatchHudMedical
+  # result: ClothingEyesEyepatchHudMedical
+  # completetime: 2
+  # materials:
+    # Steel: 200
+    # Plastic: 300
+    # Glass: 500
+# End Dusk Change

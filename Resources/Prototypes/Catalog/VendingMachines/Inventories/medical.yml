@@ -60,8 +60,10 @@
     PillCanisterCopper: 1
     PillCanisterPotassiumIodide: 1
     SyringeIpecac: 1
-    ClothingEyesHudMedical: 2
-    ClothingEyesEyepatchHudMedical: 2
+    # Start Dusk Change: Kill MedHud
+    #ClothingEyesHudMedical: 2
+    #ClothingEyesEyepatchHudMedical: 2
+    # End Dusk Change
   contrabandInventory:
     PillCanisterRandom: 3
     PillSpaceDrugs: 3
