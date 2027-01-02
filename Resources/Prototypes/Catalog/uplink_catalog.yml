@@ -1650,18 +1650,20 @@
         components:
           - SurplusBundle
 
-- type: listing
-  id: UplinkFakeMindshield
-  name: uplink-fake-mindshield-name-box # Dusk Change - Kill Mindshields
-  description: uplink-fake-mindshield-desc-box # Dusk Change - Kill Mindshields
-  icon: { sprite: Interface/Actions/actions_fakemindshield.rsi, state: icon-on }
-  productEntity: FakeMindShieldImplanter
-  discountDownTo:
-    Telecrystal: 2
-  cost:
-    Telecrystal: 4
-  categories:
-  - UplinkImplants
+# Start Dusk Change: Kill SecHuds (fake mindshield is pointless now)
+#- type: listing
+#  id: UplinkFakeMindshield
+#  name: uplink-fake-mindshield-name
+#  description: uplink-fake-mindshield-desc
+#  icon: { sprite: Interface/Actions/actions_fakemindshield.rsi, state: icon-on }
+#  productEntity: FakeMindShieldImplanter
+#  discountDownTo:
+#    Telecrystal: 2
+#  cost:
+#    Telecrystal: 4
+#  categories:
+#  - UplinkImplants
+# End Dusk Change
 
 - type: listing
   id: UplinkVoiceMaskImplant

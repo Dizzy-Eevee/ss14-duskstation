@@ -41,9 +41,11 @@
     - id: RadioJammer
     - id: BorgModuleMartyr
     - id: ScramImplant
-    - id: FakeMindShieldImplanter
-      amount: !type:RangeNumberSelector
-        range: 1, 3
+    # Start Dusk Change: Kill SecHud (fake mindshield is pointless now)
+    #- id: FakeMindShieldImplanter
+    #  amount: !type:RangeNumberSelector
+    #    range: 1, 3
+    # End Dusk Change
     - id: EmpImplanter
     - id: MicroBombImplanter
     - id: SlipocalypseClusterSoap

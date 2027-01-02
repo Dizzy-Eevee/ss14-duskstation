@@ -8,7 +8,7 @@
   content:
   - ClothingBackpackChameleonFill
   - ChameleonProjector
-  - FakeMindShieldImplanter
+  #- FakeMindShieldImplanter # Dusk Change: Kill SecHuds (fake mindshield is pointless now)
   - AgentIDCard
 
 - type: thiefBackpackSet

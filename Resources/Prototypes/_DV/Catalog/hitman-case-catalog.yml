@@ -67,7 +67,7 @@
 - type: thiefBackpackSet
   id: HitmanDisguiseKit
   name: hitman-disguise-kit-name
-  description: hitman-disguise-kit-description
+  description: hitman-disguise-kit-description-dusk # Dusk Change: Remove mention of mindshield implanter from description
   sprite:
     sprite: Clothing/OuterClothing/Misc/black_hoodie.rsi
     state: icon
@@ -78,7 +78,7 @@
   - ClothingHandsChameleon
   - ClothingShoesChameleonNoSlips
   - VoiceMaskImplanter
-  - FakeMindShieldImplanter
+  #- FakeMindShieldImplanter # Dusk Change: Kill SecHud (fake mindshield is pointless now)
 
 - type: thiefBackpackSet
   id: HitmanEscapistKit
