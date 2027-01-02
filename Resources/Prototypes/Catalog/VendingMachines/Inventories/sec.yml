@@ -11,10 +11,8 @@
     Tourniquet: 5
     FlashlightSeclite: 5
     ClothingEyesGlassesSunglasses: 2
-    # Start Dusk Change: Kill SecHud
-    #ClothingEyesHudSecurity: 2
-    #ClothingEyesEyepatchHudSecurity: 2
-    # End Dusk Change
+    ClothingEyesHudSecurity: 2
+    ClothingEyesEyepatchHudSecurity: 2
     ClothingBeltSecurityWebbing: 5
     CombatKnife: 3
     Zipties: 12

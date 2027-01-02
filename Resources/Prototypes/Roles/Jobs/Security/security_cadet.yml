@@ -56,7 +56,7 @@
   hasMindShield: true
   equipment:
     head: ClothingHeadHelmetBasic
-    #eyes: ClothingEyesHudSecurity # Dusk Change: Kill SecHud
+    eyes: ClothingEyesHudSecurity
     mask: ClothingMaskGasSecurity
     neck: ClothingNeckScarfStripedRed
     belt: ClothingBeltSecurity

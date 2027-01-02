@@ -215,7 +215,7 @@
     - WhitelistChameleon
 
 - type: entity
-  parent: [ClothingEyesBase, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp, remove ShowSecurityIcons
+  parent: [ClothingEyesBase, ShowSecurityIcons, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
   id: ClothingEyesGlassesSecurity
   name: security glasses
   # Start Dusk Change: Rewrite description | Kill SecHud
@@ -236,11 +236,9 @@
   - type: FlashImmunity
   - type: EyeProtection
     protectionTime: 5
-  # Start Dusk Change: Kill SecHud (make it uncraftable, just in case
-  #- type: Construction
-  #  graph: GlassesSecHUD
-  #  node: glassesSec
-  # End Dusk Change
+  - type: Construction
+   graph: GlassesSecHUD
+   node: glassesSec
   - type: Tag
     tags:
     - HamsterWearable
@@ -252,10 +250,6 @@
     - Antagonists
   - type: IdentityBlocker
     coverage: EYES
-  # Start Dusk Change: Re-add these from ShowSecurityIcons
-  - type: ShowCriminalRecordIcons
-  - type: ShowContrabandDetails
-  # End Dusk Change
 
 - type: entity
   parent: [ClothingEyesBase, BaseCommandContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
@@ -354,7 +348,7 @@
   - type: FlashImmunity
 
 - type: entity
-  parent: [ClothingEyesBase, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp, remove ShowSecurityIcons
+  parent: [ClothingEyesBase, ShowSecurityIcons, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
   id: ClothingEyesGlassesNoir
   name: noir-tech glasses
   description: A pair of glasses that simulate what the world looked like before the invention of color.
@@ -373,7 +367,3 @@
     tags:
     - HamsterWearable
     - WhitelistChameleon
-  # Start Dusk Change: Re-add these from ShowSecurityIcons
-  - type: ShowCriminalRecordIcons
-  - type: ShowContrabandDetails
-  # End Dusk Change

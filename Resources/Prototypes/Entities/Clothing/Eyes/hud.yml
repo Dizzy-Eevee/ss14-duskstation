@@ -12,8 +12,10 @@
   abstract: true
   categories: [ HideSpawnMenu ]
   components:
-  - type: ShowJobIcons
-  - type: ShowMindShieldIcons
+  # Start Dusk Change: Kill job icon huds
+  #- type: ShowJobIcons
+  #- type: ShowMindShieldIcons
+  # End Dusk Change
   - type: ShowCriminalRecordIcons
   - type: ShowContrabandDetails
 
@@ -67,7 +69,6 @@
   parent: [ClothingEyesHudBase, ShowSecurityIcons, BaseSecurityContraband]
   id: ClothingEyesHudSecurity
   name: security hud
-  suffix: DO NOT MAP # Dusk Change: Kill SecHud
   description: A heads-up display that scans the humanoids in view and provides accurate data about their ID status and security records.
   components:
   - type: Sprite
@@ -292,7 +293,10 @@
   parent: [ClothingEyesHudSecurity, ClothingHeadEyeBaseFlippable]
   id: ClothingEyesEyepatchHudSecurity
   name: security hud eyepatch
-  description: A heads-up display that scans the humanoids in view and provides accurate data about their ID status and security records. For true patriots.
+  # Start Dusk Change: Description rewrite
+  #description: A heads-up display that scans the humanoids in view and provides accurate data about their ID status and security records. For true patriots.
+  description: A heads-up display that scans the humanoids in view and provides accurate data about their security records. For true patriots.
+  # End Dusk Change
   components:
   - type: Sprite
     sprite: Clothing/Eyes/Hud/secpatch.rsi

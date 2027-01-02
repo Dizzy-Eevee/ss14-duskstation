@@ -96,15 +96,13 @@
   category: construction-category-clothing
   objectType: Item
 
-# Start Dusk Change: Kill SecHud
-#- type: construction
-#  id: ClothingEyesGlassesSecurity
-#  graph: GlassesSecHUD
-#  startNode: start
-#  targetNode: glassesSec
-#  category: construction-category-clothing
-#  objectType: Item
-# End Dusk Change
+- type: construction
+ id: ClothingEyesGlassesSecurity
+ graph: GlassesSecHUD
+ startNode: start
+ targetNode: glassesSec
+ category: construction-category-clothing
+ objectType: Item
 
 - type: construction
   id: ClothingBeltQuiver

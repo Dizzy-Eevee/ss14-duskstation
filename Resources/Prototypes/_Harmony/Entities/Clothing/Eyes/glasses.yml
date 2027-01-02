@@ -1,5 +1,5 @@
 - type: entity
-  parent: [ClothingEyesBase, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp, remove ShowSecurityIcons and ShowMedicalIcons
+  parent: [ClothingEyesBase, ShowSecurityIcons, BaseSecurityContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp, remove ShowMedicalIcons
   id: ClothingEyesGlassesBrigmedicHarmony
   name: brigmedic visor
   description: A unique pair of visors made by the Cybersun branch of the Syndicate, then stolen and upgraded by Nanotrasen for their brigmedics.
@@ -16,10 +16,6 @@
     - WhitelistChameleon
   - type: IdentityBlocker
     coverage: EYES
-  # Start Dusk Change: Re-add these from ShowSecurityIcons
-  - type: ShowCriminalRecordIcons
-  - type: ShowContrabandDetails
-  # End Dusk Change
 
 - type: entity
   parent: [ClothingEyesBase, BaseCargoContraband, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
