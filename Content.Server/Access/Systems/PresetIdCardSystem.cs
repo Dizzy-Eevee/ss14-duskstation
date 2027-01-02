@@ -2,6 +2,7 @@ using Content.Server.Access.Components;
 using Content.Server.GameTicking;
 using Content.Server.Station.Components;
 using Content.Server.Station.Systems;
+using Content.Shared.Access.Components; // DeltaV
 using Content.Shared.Access.Systems;
 using Content.Shared.Roles;
 using Content.Shared.StatusIcon;
@@ -79,10 +80,20 @@ public sealed class PresetIdCardSystem : EntitySystem
 
         _accessSystem.SetAccessToJob(uid, job, extended);
 
-        _cardSystem.TryChangeJobTitle(uid, job.LocalizedName);
+        var card = Comp<IdCardComponent>(uid); // DeltaV
+
+        // Start Dusk Change: DeltaV: only set job title if id card doesnt have one already
+        //_cardSystem.TryChangeJobTitle(uid, job.LocalizedName);
+        if (card.JobTitle == null)
+            _cardSystem.TryChangeJobTitle(uid, job.LocalizedName);
+        // End Dusk Change
         _cardSystem.TryChangeJobDepartment(uid, job);
 
-        if (_prototypeManager.Resolve(job.Icon, out var jobIcon))
+
+        // Start Dusk Change: DeltaV: only set to the job's icon if the id doesn't specify one
+        //if (_prototypeManager.Resolve(job.Icon, out var jobIcon))
+        if (card.JobIcon == "JobIconUnknown" && _prototypeManager.TryIndex(job.Icon, out var jobIcon))
+        // End Dusk Change
             _cardSystem.TryChangeJobIcon(uid, jobIcon);
     }
 }

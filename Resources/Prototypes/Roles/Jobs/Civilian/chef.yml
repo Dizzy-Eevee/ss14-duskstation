@@ -22,7 +22,7 @@
   id: ChefGear
   equipment:
     shoes: ClothingShoesChef
-    id: ChefPDA
+    #id: ChefPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetService # Dusk Change: Headset moved to loadout option
     belt: ClothingBeltChefFilled
   #storage:

@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.Linq;
 using System.Numerics;
+using Content.Server.Access.Systems; // Dusk Change: Alt job titles change announcement text
 using Content.Server.Administration.Managers;
 using Content.Server.Administration.Systems;
 using Content.Server.GameTicking.Events;
@@ -13,6 +14,7 @@ using Content.Shared.Database;
 using Content.Shared.GameTicking;
 using Content.Shared.Humanoid;
 using Content.Shared.Humanoid.Prototypes;
+using Content.Shared.Inventory; // Dusk Change: Alt job titles change announcement text
 using Content.Shared.Mind;
 using Content.Shared.Players;
 using Content.Shared.Preferences;
@@ -35,6 +37,8 @@ namespace Content.Server.GameTicking
         [Dependency] private readonly IAdminManager _adminManager = default!;
         [Dependency] private readonly SharedJobSystem _jobs = default!;
         [Dependency] private readonly AdminSystem _admin = default!;
+        [Dependency] private IdCardSystem _idCard = default!; // Dusk Change: Alt job titles change announcement text
+        [Dependency] private InventorySystem _inventory = default!; // Dusk Change: Alt job titles change announcement text
 
         public static readonly EntProtoId ObserverPrototypeName = "MobObserver";
         public static readonly EntProtoId AdminObserverPrototypeName = "AdminObserver";
@@ -256,6 +260,13 @@ namespace Content.Server.GameTicking
             }
 
             DoSpawn(player, character, station, jobId, silent, out var mob, out var jobPrototype, out var jobName);
+
+            // Start Dusk Change: Get custom job title
+            if (_inventory.TryGetSlotEntity(mob, "id", out var idUid) &&
+                    _idCard.TryGetIdCard(idUid.Value, out var idCard) &&
+                    idCard.Comp.JobTitle != null)
+                jobName = Loc.GetString(idCard.Comp.JobTitle);
+            // End Dusk Change
 
             if (lateJoin && !silent)
             {

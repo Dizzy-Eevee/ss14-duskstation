@@ -24,7 +24,7 @@
   id: LawyerGear
   equipment:
     shoes: ClothingShoesBootsLaceup
-    id: LawyerPDA
+    #id: LawyerPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetSecurity # Dusk Change: Headset moved to loadout option
   inhand:
     # Start Dusk Change - Replace generic briefcase with lawyer's own personal briefcase

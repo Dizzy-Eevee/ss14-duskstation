@@ -42,7 +42,7 @@
   id: WardenGear
   equipment:
     eyes: ClothingEyesGlassesSecurity
-    id: WardenPDA
+    #id: WardenPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetWarden # Harmony # Dusk Change: Headset moved to loadout option
     pocket1: WeaponDisabler # Harmony
   storage:

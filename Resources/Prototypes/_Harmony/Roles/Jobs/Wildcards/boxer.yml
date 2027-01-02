@@ -17,7 +17,7 @@
 - type: startingGear
   id: BoxerGear
   equipment:
-    id: BoxerPDA
+    #id: BoxerPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetService # Dusk Change: Move headsets to loadout
     shoes: ClothingShoesColorRed
     belt: ClothingBeltChampion

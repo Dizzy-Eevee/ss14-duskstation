@@ -20,7 +20,7 @@
     jumpsuit: ClothingUniformJumpsuitSafari
     head: ClothingHeadSafari
     shoes: ClothingShoesColorWhite
-    id: ZookeeperPDA
+    #id: ZookeeperPDA # Dusk Change: PDA in loadout
     # ears: ClothingHeadsetService # Dusk Change: Move headsets to loadout
   #storage:
     #back:

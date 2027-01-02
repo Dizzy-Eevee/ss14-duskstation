@@ -43,6 +43,13 @@
   loadouts:
   - SalvagePDA
   - SeniorSalvagePDA
+  # Start Dusk Change: More PDAs
+  - SalvagePDAMiner
+  - SalvagePDAExcavator
+  - SalvagePDAShipbreaker
+  - SalvagePDAReclaimer
+  - SalvagePDAMercenary
+  # End Dusk Change
 
 # Wildcards
 
