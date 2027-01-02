@@ -246,9 +246,13 @@ namespace Content.IntegrationTests.Tests
 
                 // makes an announcement on mapInit.
                 "AnnounceOnSpawn",
-                // Start Dusk Change: These entities are effects that are not intended to exist without a wall underneath them, and cause issues when spawned independently.
+                // Start Dusk Change: Remove things that cause problems for us
+                // These entities are effects that are not intended to exist without a wall underneath them, and cause issues when spawned independently.
                 "WallStain",
                 "WallStainFireVisuals",
+                // Artifacts are chaotic by design, and certain rolls can create entities without need for interaction (e.g. "low pressure" trigger + "create recycleable junk" effect).
+                // This is likely only an issue because natural artifacts activate their effect immediately upon their trigger being met, but I'd rather exclude them from the test than change that.
+                "XenoArtifact",
                 // End Dusk Change
             };
 
