@@ -265,6 +265,7 @@
   loadouts:
   - QuartermasterPDA
   - QuartermasterPDALogisticsOfficer
+  - QuartermasterPDASalvageTeamLeader
 
 # Cargo Technician exists upstrream
 

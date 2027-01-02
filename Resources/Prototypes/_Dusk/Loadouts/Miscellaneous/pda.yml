@@ -39,6 +39,11 @@
     id: DetectivePDAInspector
 
 - type: loadout
+  id: SecurityPDAPeacekeeper
+  equipment:
+    id: SecurityPDAPeacekeeper
+
+- type: loadout
   id: QuartermasterPDA
   equipment:
     id: QuartermasterPDA
@@ -47,6 +52,11 @@
   id: QuartermasterPDALogisticsOfficer
   equipment:
     id: QuartermasterPDALogisticsOfficer
+
+- type: loadout
+  id: QuartermasterPDASalvageTeamLeader
+  equipment:
+    id: QuartermasterPDASalvageTeamLeader
 
 - type: loadout
   id: CargoPDADeckWorker
